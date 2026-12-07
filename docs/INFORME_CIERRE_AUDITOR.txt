@@ -1,0 +1,175 @@
+================================================================================
+INFORME DE CIERRE PARA AUDITORÍA — ENAHP–IUT | SENIAT 2036
+La nueva arquitectura tributaria y aduanera de Venezuela (Revisión R3)
+================================================================================
+
+1. IDENTIFICACIÓN GENERAL
+--------------------------------------------------------------------------------
+Proyecto            : SENIAT 2036 — La nueva arquitectura tributaria y aduanera
+                      de Venezuela
+Institución         : Escuela Nacional de Administración y Hacienda Pública —
+                      Instituto Universitario de Tecnología (ENAHP–IUT)
+                      Ministerio del Poder Popular de Economía y Finanzas
+Autoría (orden)     : 1) Dr. Félix Naranjo Flores (Director General, ENAHP–IUT)
+                      2) Martin Morfe .°. (Planificación, Gestión y Desarrollo
+                         de Proyectos · Autor, investigador y desarrollador)
+Corte documental    : 6 de diciembre de 2026
+Fecha del informe   : 7 de diciembre de 2026
+Repositorio local   : ~/projects/enahp-seniat-2036
+Remoto configurado  : https://github.com/mmorfe-engineer/enahp-seniat-2036.git
+URL Pages prevista  : https://mmorfe-engineer.github.io/enahp-seniat-2036/
+Contexto privado    : ~/projects/enahp-seniat-2036-context (fuera de Git)
+Naturaleza          : Investigación académica independiente; no constituye
+                      portal oficial del SENIAT ni publicación gubernamental
+                      ratificada.
+
+2. ESTADO DE PUERTAS DE CALIDAD (G0–G5)
+--------------------------------------------------------------------------------
+G0 — Recuperación e integridad       : SUPERADA (PASS)
+     - Paquete maestro R2 verificado con MANIFEST_SHA256.txt: 58/58 OK.
+     - Avances válidos de Codex recuperados y preservados sin alteración.
+     - Ningún otro proyecto o repositorio fue intervenido (incl. CIMAP).
+
+G1 — Dirección artística y diseño    : SUPERADA CON CONTINGENCIA DOCUMENTADA
+     - Paleta R2, tipografía Source Serif 4 / Source Sans 3 autoalojada
+       (woff2 + licencias SIL OFL 1.1) y retícula 12/8/4 (máx. 1320 px).
+     - Cabecera canónica verificada en las 15 páginas HTML:
+       ENAHP–IUT + SENIAT 2036 (izquierda); SENIAT + Venezuela Renace (derecha);
+       navegación principal en segunda fila.
+     - 19 diagramas vectoriales SVG editables + 20 iconos vectoriales SVG +
+       design/TOKENS_R2.json + docs/SISTEMA_DISENO.md.
+     - Contingencia Figma: no existe conector Figma en el entorno; se entrega
+       alternativa vectorial editable completa sin simular archivos Figma.
+
+G2 — Desarrollo científico           : SUPERADA (PASS)
+     - 10 capítulos íntegros correspondientes a las 10 secciones canónicas de
+       la entrevista al Ing. Román Maniglia (02/12/2026, duración 24:58).
+     - 41/41 turnos de habla indexados en site/datos/cobertura.csv, cada uno
+       enlazado a su ancla #turno-XXX en el capítulo y al segundo exacto en
+       YouTube (https://www.youtube.com/watch?v=LJ_hK7-59F0).
+     - 39 afirmaciones clasificadas y trazadas en site/datos/afirmaciones.csv.
+     - 18 series / 304 observaciones conciliadas línea por línea contra
+       venezuela_renace_integral.txt (88 históricas, 18 estimaciones oficiales
+       2025, 198 proyecciones oficiales 2026–2036).
+     - 3 indicadores del Enfoque 4 (95 % bancarización, 98 % transacciones
+       bancarias digitales, 11 % efectivo) presentados con denominadores
+       explícitamente separados.
+     - Menciones ambiguas («3,7 %» en 11:54 y «1.400 millones» en 13:32)
+       documentadas y excluidas deliberadamente de series estadísticas.
+     - Posiciones de la Presidenta Delcy Rodríguez (16/08, 08/10 y 27/11/2026)
+       preservadas explícitamente como paráfrasis suministradas.
+
+G3 — Implementación tecnológica      : SUPERADA (PASS)
+     - 15 páginas HTML estáticas en site/: index.html, datos.html,
+       biblioteca.html, buscar.html, fuentes.html y capitulos/01.html..10.html.
+     - 34 figuras con leyenda obligatoria de 6 campos (19 diagramas SVG +
+       15 gráficas estadísticas SVG construidas desde datos verificados).
+     - 10 tablas comparativas editoriales + tablas de datos desplegables.
+     - Explorador interactivo con 18 series, atajos temáticos, slider por
+       teclado, fila fuente con signo original y descargas CSV/JSON.
+     - Buscador de texto completo (site/datos/busqueda.json, 13 documentos).
+     - Integración audiovisual mediante youtube-nocookie.com con carga diferida,
+       sin reproducción automática, índice de 10 capítulos y enlace alternativo.
+
+G4 — Auditoría integral y pruebas    : SUPERADA (PASS)
+     - tests/test_datos.py : 3/3 OK (hashes públicos, dualidad CSV/JSON y
+       conciliación directa contra venezuela_renace_integral.txt).
+     - tests/check.py      : PASS (15 HTML, 34/34 figuras con figcaption,
+       595 enlaces/anclas internos relativos válidos, 41 turnos, 39
+       afirmaciones, 19 diagramas SVG, 20 iconos SVG, 0 archivos privados).
+     - tests/navegador.mjs + tests/atlas.mjs (Chromium real bajo servidor HTTP
+       local en /enahp-seniat-2036/):
+         * 45/45 renderizados (15 páginas × 1440 / 768 / 390 px)
+         * 0 errores de consola y 0 excepciones JavaScript
+         * 0 respuestas HTTP locales >= 400
+         * 0 desbordamientos horizontales en las 45 combinaciones
+         * 0 imágenes rotas y 0 SVG con NaN/Infinity
+         * Atlas interactivo: 18 series, 304 observaciones y 4 descargas PASS
+         * Buscador, navegación por teclado y saltos de entrevista PASS
+         * Accesibilidad WCAG 2.0 / 2.1 AA (axe-core 4.14.1): 0 violaciones en
+           las 7 páginas auditadas (index, cap. 02, cap. 07, datos, biblioteca,
+           buscar y fuentes)
+         * 13 capturas reales generadas e inspeccionadas en evidencia/
+
+G5 — Consolidación local             : SUPERADA (PASS LOCAL)
+     - README.md, docs/, .github/workflows/pages.yml y 6 archivos de
+       continuidad actualizados.
+     - Commit local base verificado en rama main:
+       16c1e9e87c1ac2d5237515d9a4aa5d2dd4f4d254 (117 archivos).
+
+3. HUELLAS CRYPTOGRÁFICAS (SHA-256) DE ACTIVOS CRÍTICOS VERIFICADOS
+--------------------------------------------------------------------------------
+Datos y matrices:
+  5877a2e8046b87c55903f34e181833d274cee2d5deecac26d8ecea66a7e84338  site/datos/series.csv
+  085acae894a796a6453b39238861f7040a2e51f39ffe05f65d10913bd580f109  site/datos/series.json
+  3f1ab767b1dc0e5bc34dd2e80bfe418b1aa9651c59dcfa40ac4ee4f026a24fe0  site/datos/cobertura.csv
+  f32275c3f0a91d25c8896258ac3f27e1946853293f2853c12cfe0f8868e4b2bd  site/datos/afirmaciones.csv
+
+Logotipos originales (idénticos byte a byte al paquete maestro R2):
+  fb1a443bcd696def0a4c32b0d21eef662465fc620c3bdf5ae25d1f5f7a4d30d4  site/assets/enahp.webp
+  762b2a6e2012565cee7363b06b1aacc3dc3d7bc32f4d9c7262ded3b61c030c07  site/assets/seniat.webp
+  d4760041ce4a6813656467e69459a9b94ebc13ba460069adc5ae9a438bca0e5d  site/assets/venezuela-renace.jpg
+
+Fuente privada de contraste (custodia fuera del repositorio):
+  f6603bb81cc0de0e62fa312fb0bb6ed93db22159c05eb9201c801b6dad887b78  venezuela_renace_integral.txt
+
+4. HALLAZGOS DETECTADOS Y CORREGIDOS DURANTE QA (G4)
+--------------------------------------------------------------------------------
+1) Comillas dobles en atributos font-family de SVG -> corregidas a comillas
+   simples; XML validado 100 % con ElementTree.
+2) Carga diferida y dimensiones intrínsecas en <img> SVG -> añadidos width y
+   height explícitos a los 19 diagramas y decoding="async"; 0 imágenes rotas.
+3) Cortes de palabras en diagramas SVG y márgenes inferiores en figuras 06, 10
+   y 18 -> sustituido corte fijo por textwrap.wrap y ampliados márgenes.
+4) Grilla móvil (390 px) de turnos de entrevista en capitulo.css -> ajustada a
+   una columna de ancho completo.
+5) Alerta axe-core label-content-name-mismatch en índice audiovisual de portada
+   -> corregido espaciado y texto sr-only; 0 violaciones WCAG AA finales.
+6) Compatibilidad de descargas Playwright con Chromium Snap -> configurado
+   downloadsPath en test-results/downloads con limpieza automática.
+
+5. SEGURIDAD, PRIVACIDAD Y RESTRICCIONES DE PUBLICACIÓN
+--------------------------------------------------------------------------------
+- Carpeta 02_FUENTES_PRIVADAS/ aislada fuera del repositorio y listada en
+  .gitignore.
+- Presentaciones PDF/PPTX excluidas del repositorio y de site/ (en custodia
+  editorial hasta aprobación de derechos y revisión de notas del ponente).
+- 0 archivos .pdf, .pptx, .zip, .env, .key o .pem en site/ o en el árbol Git.
+- 0 credenciales, 0 claves API, 0 servicios pagos, 0 dependencias con telemetría.
+- Acciones NO ejecutadas por restricción contractual:
+  * No se ejecutó git push.
+  * No se modificó la visibilidad del repositorio.
+  * No se activó públicamente GitHub Pages.
+
+6. LIMITACIONES REALES DECLARADAS AL AUDITOR
+--------------------------------------------------------------------------------
+1) Figma: sin acceso/conector en el entorno; sustituido por biblioteca vectorial
+   SVG editable + tokens + handoff escrito, sin simulación de archivo Figma.
+2) Video YouTube en vivo: no se efectuó escucha independiente ni reproducción
+   externa abierta desde el entorno aislado de pruebas; se verificó el embed
+   youtube-nocookie, el salto por segundo y el enlace directo original.
+3) Posiciones presidenciales: paráfrasis aportadas por el usuario; no existe
+   texto periodístico íntegro en el corpus para corroboración independiente.
+4) Vigencia normativa: los anuncios de reforma (COT, IVA, ISLR, UT, aranceles,
+   SENIAT App, portal aduanero) se registran como anuncios en discusión, no
+   como normativa vigente al 06/12/2026.
+
+7. PROCEDIMIENTO DE VERIFICACIÓN INDEPENDIENTE Y PUBLICACIÓN AUTORIZADA
+--------------------------------------------------------------------------------
+A) Reproducir auditoría local completa:
+   cd ~/projects/enahp-seniat-2036
+   npm test
+   python3 scripts/servir.py
+   # Inspeccionar en navegador: http://127.0.0.1:8036/enahp-seniat-2036/
+
+B) Publicar únicamente tras autorización expresa del titular:
+   cd ~/projects/enahp-seniat-2036
+   git push -u origin main
+   # En GitHub -> Settings -> Pages -> Source: GitHub Actions
+   # En GitHub -> Actions -> "Verificar y publicar GitHub Pages (manual)" ->
+   # ejecutar Run workflow sobre rama main (despliega exclusivamente site/).
+   # Verificar URL final: https://mmorfe-engineer.github.io/enahp-seniat-2036/
+
+================================================================================
+FIN DEL INFORME DE CIERRE PARA AUDITORÍA
+================================================================================
