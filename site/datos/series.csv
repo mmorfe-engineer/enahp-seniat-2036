@@ -1,0 +1,305 @@
+﻿serie,indicador,anio,valor,unidad,naturaleza,tabla,pagina,linea_fuente_txt,fila_original,transformacion
+non_oil_pct,Ingresos no hidrocarburíferos,2021,6.1,% del PIB,Histórico,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2022,7.6,% del PIB,Histórico,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2023,9.7,% del PIB,Histórico,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2024,10.7,% del PIB,Histórico,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2025,11.1,% del PIB,Estimación oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2026,10.7,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2027,11.8,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2028,12.7,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2029,13.4,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2030,14.4,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2031,15.2,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2032,15.3,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2033,15.3,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2034,15.3,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2035,15.3,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_pct,Ingresos no hidrocarburíferos,2036,15.4,% del PIB,Proyección oficial,29,94,2512,Ingresos distintos de hidrocarburos,transcripción directa
+vat_pct,IVA,2021,3.1,% del PIB,Histórico,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2022,3.4,% del PIB,Histórico,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2023,4.3,% del PIB,Histórico,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2024,4.4,% del PIB,Histórico,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2025,4.0,% del PIB,Estimación oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2026,4.2,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2027,4.6,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2028,5.1,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2029,5.4,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2030,5.9,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2031,6.2,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2032,6.3,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2033,6.3,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2034,6.4,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2035,6.4,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+vat_pct,IVA,2036,6.5,% del PIB,Proyección oficial,29,94,2513,IVA,transcripción directa
+income_pct,ISLR,2021,1.2,% del PIB,Histórico,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2022,1.4,% del PIB,Histórico,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2023,1.7,% del PIB,Histórico,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2024,2.1,% del PIB,Histórico,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2025,1.8,% del PIB,Estimación oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2026,1.8,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2027,2.2,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2028,2.6,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2029,2.8,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2030,3.0,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2031,3.1,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2032,3.1,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2033,3.2,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2034,3.2,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2035,3.2,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+income_pct,ISLR,2036,3.2,% del PIB,Proyección oficial,29,94,2514,Impuesto sobre la renta,transcripción directa
+tariff_pct,Aranceles de importación,2021,0.6,% del PIB,Histórico,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2022,0.8,% del PIB,Histórico,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2023,1.2,% del PIB,Histórico,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2024,1.7,% del PIB,Histórico,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2025,2.1,% del PIB,Estimación oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2026,2.9,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2027,3.2,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2028,3.2,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2029,3.4,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2030,3.6,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2031,3.8,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2032,3.9,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2033,3.8,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2034,3.7,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2035,3.7,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+tariff_pct,Aranceles de importación,2036,3.6,% del PIB,Proyección oficial,29,94,2515,Aranceles de importación,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2021,2.2,Miles de millones de USD equivalentes,Histórico,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2022,4.6,Miles de millones de USD equivalentes,Histórico,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2023,5.8,Miles de millones de USD equivalentes,Histórico,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2024,8.9,Miles de millones de USD equivalentes,Histórico,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2025,10.9,Miles de millones de USD equivalentes,Estimación oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2026,13.2,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2027,16.2,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2028,19.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2029,22.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2030,26.3,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2031,30.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2032,33.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2033,36.0,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2034,38.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2035,41.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+non_oil_usd,Ingresos no hidrocarburíferos,2036,44.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2472,Ingresos distintos de hidrocarburos,transcripción directa
+vat_usd,IVA,2021,1.1,Miles de millones de USD equivalentes,Histórico,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2022,2.0,Miles de millones de USD equivalentes,Histórico,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2023,2.6,Miles de millones de USD equivalentes,Histórico,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2024,3.7,Miles de millones de USD equivalentes,Histórico,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2025,3.9,Miles de millones de USD equivalentes,Estimación oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2026,5.2,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2027,6.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2028,7.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2029,9.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2030,10.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2031,12.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2032,13.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2033,14.8,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2034,16.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2035,17.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+vat_usd,IVA,2036,18.9,Miles de millones de USD equivalentes,Proyección oficial,28,93,2473,IVA,transcripción directa
+income_usd,ISLR,2021,0.4,Miles de millones de USD equivalentes,Histórico,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2022,0.8,Miles de millones de USD equivalentes,Histórico,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2023,1.0,Miles de millones de USD equivalentes,Histórico,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2024,1.7,Miles de millones de USD equivalentes,Histórico,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2025,1.7,Miles de millones de USD equivalentes,Estimación oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2026,2.3,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2027,3.0,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2028,3.9,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2029,4.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2030,5.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2031,6.3,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2032,6.8,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2033,7.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2034,8.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2035,8.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+income_usd,ISLR,2036,9.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2474,Impuesto sobre la renta,transcripción directa
+tariff_usd,Aranceles de importación,2021,0.2,Miles de millones de USD equivalentes,Histórico,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2022,0.5,Miles de millones de USD equivalentes,Histórico,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2023,0.7,Miles de millones de USD equivalentes,Histórico,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2024,1.4,Miles de millones de USD equivalentes,Histórico,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2025,2.1,Miles de millones de USD equivalentes,Estimación oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2026,3.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2027,4.3,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2028,4.8,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2029,5.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2030,6.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2031,7.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2032,8.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2033,9.0,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2034,9.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2035,10.0,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+tariff_usd,Aranceles de importación,2036,10.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2475,Aranceles de importación,transcripción directa
+other_usd,Otros ingresos,2021,0.4,Miles de millones de USD equivalentes,Histórico,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2022,1.2,Miles de millones de USD equivalentes,Histórico,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2023,1.5,Miles de millones de USD equivalentes,Histórico,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2024,2.1,Miles de millones de USD equivalentes,Histórico,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2025,3.2,Miles de millones de USD equivalentes,Estimación oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2026,2.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2027,2.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2028,2.8,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2029,3.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2030,3.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2031,4.0,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2032,4.3,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2033,4.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2034,5.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2035,5.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+other_usd,Otros ingresos,2036,6.0,Miles de millones de USD equivalentes,Proyección oficial,28,93,2476,Otros,transcripción directa
+primary_usd,Saldo primario del sector público,2021,-2.0,Miles de millones de USD equivalentes,Histórico,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2022,-5.3,Miles de millones de USD equivalentes,Histórico,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2023,-2.0,Miles de millones de USD equivalentes,Histórico,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2024,-2.7,Miles de millones de USD equivalentes,Histórico,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2025,-4.0,Miles de millones de USD equivalentes,Estimación oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2026,-3.9,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2027,-4.6,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2028,-4.5,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2029,-3.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2030,-3.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2031,0.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2032,0.4,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2033,0.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2034,1.7,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2035,2.1,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+primary_usd,Saldo primario del sector público,2036,2.9,Miles de millones de USD equivalentes,Proyección oficial,28,93,2490,Saldo primario del sector público,transcripción directa
+exports,Exportaciones de bienes,2019,21.9,Miles de millones de USD,Histórico,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2020,8.7,Miles de millones de USD,Histórico,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2021,15.5,Miles de millones de USD,Histórico,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2022,21.6,Miles de millones de USD,Histórico,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2023,19.7,Miles de millones de USD,Histórico,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2024,25.1,Miles de millones de USD,Histórico,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2025,24.9,Miles de millones de USD,Estimación oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2026,38.4,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2027,40.6,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2028,40.7,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2029,46.6,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2030,51.5,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2031,58.7,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2032,64.3,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2033,69.2,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2034,74.5,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2035,78.6,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+exports,Exportaciones de bienes,2036,82.7,Miles de millones de USD,Proyección oficial,30,95,2551,Exportaciones de bienes,transcripción directa
+imports,Importaciones de bienes,2019,9.9,Miles de millones de USD,Histórico,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2020,11.4,Miles de millones de USD,Histórico,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2021,11.5,Miles de millones de USD,Histórico,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2022,12.8,Miles de millones de USD,Histórico,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2023,13.1,Miles de millones de USD,Histórico,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2024,17.2,Miles de millones de USD,Histórico,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2025,17.5,Miles de millones de USD,Estimación oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2026,35.3,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2027,38.6,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2028,40.9,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2029,44.7,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2030,50.5,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2031,53.2,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2032,58.1,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2033,60.4,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2034,62.1,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2035,63.8,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+imports,Importaciones de bienes,2036,64.9,Miles de millones de USD,Proyección oficial,30,95,2554,Importaciones de bienes,magnitud positiva
+inflation,Inflación anual de cierre,2019,9585.0,%,Histórico,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2020,2960.0,%,Histórico,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2021,686.4,%,Histórico,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2022,234.0,%,Histórico,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2023,190.0,%,Histórico,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2024,48.0,%,Histórico,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2025,475.0,%,Estimación oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2026,309.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2027,72.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2028,32.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2029,28.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2030,25.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2031,24.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2032,24.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2033,24.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2034,24.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2035,24.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+inflation,Inflación anual de cierre,2036,24.0,%,Proyección oficial,27,92,2443,Inflación IPC (Fin per.),transcripción directa
+gdp,PIB nominal,2019,30.0,Miles de millones de USD,Histórico,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2020,17.8,Miles de millones de USD,Histórico,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2021,36.4,Miles de millones de USD,Histórico,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2022,60.4,Miles de millones de USD,Histórico,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2023,59.7,Miles de millones de USD,Histórico,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2024,83.5,Miles de millones de USD,Histórico,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2025,98.1,Miles de millones de USD,Estimación oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2026,122.5,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2027,137.2,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2028,150.4,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2029,167.3,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2030,182.5,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2031,200.9,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2032,217.8,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2033,235.0,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2034,253.4,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2035,271.7,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+gdp,PIB nominal,2036,290.6,Miles de millones de USD,Proyección oficial,27,92,2426,PIB nominal,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2019,39.0,Índice 2012=100,Histórico,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2020,26.5,Índice 2012=100,Histórico,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2021,25.6,Índice 2012=100,Histórico,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2022,29.1,Índice 2012=100,Histórico,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2023,30.6,Índice 2012=100,Histórico,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2024,32.5,Índice 2012=100,Histórico,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2025,34.7,Índice 2012=100,Estimación oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2026,36.3,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2027,38.4,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2028,40.4,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2029,43.2,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2030,45.9,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2031,48.9,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2032,51.6,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2033,54.4,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2034,57.2,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2035,60.1,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_real,PIB real no hidrocarburífero,2036,63.0,Índice 2012=100,Proyección oficial,27,92,2430,PIB real no hidroc.,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2019,7.3,Miles de millones de USD,Histórico,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2020,3.9,Miles de millones de USD,Histórico,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2021,4.8,Miles de millones de USD,Histórico,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2022,6.3,Miles de millones de USD,Histórico,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2023,6.3,Miles de millones de USD,Histórico,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2024,6.7,Miles de millones de USD,Histórico,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2025,7.8,Miles de millones de USD,Estimación oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2026,8.4,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2027,9.1,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2028,9.4,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2029,10.0,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2030,11.3,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2031,12.8,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2032,14.4,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2033,16.2,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2034,18.2,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2035,20.4,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_exports,Exportaciones no hidrocarburíferas,2036,22.9,Miles de millones de USD,Proyección oficial,30,95,2553,No hidrocarburos,transcripción directa
+non_oil_imports,Importaciones no hidrocarburíferas,2019,8.1,Miles de millones de USD,Histórico,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2020,9.8,Miles de millones de USD,Histórico,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2021,11.1,Miles de millones de USD,Histórico,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2022,9.9,Miles de millones de USD,Histórico,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2023,11.6,Miles de millones de USD,Histórico,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2024,14.5,Miles de millones de USD,Histórico,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2025,15.1,Miles de millones de USD,Estimación oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2026,31.9,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2027,36.0,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2028,39.2,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2029,43.9,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2030,49.0,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2031,50.9,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2032,55.2,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2033,56.9,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2034,58.5,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2035,59.6,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+non_oil_imports,Importaciones no hidrocarburíferas,2036,60.7,Miles de millones de USD,Proyección oficial,30,95,2556,No hidrocarburos,magnitud positiva
+fdi,Inversión extranjera directa neta,2019,1.4,Miles de millones de USD,Histórico,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2020,-1.0,Miles de millones de USD,Histórico,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2021,-0.4,Miles de millones de USD,Histórico,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2022,1.8,Miles de millones de USD,Histórico,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2023,-2.1,Miles de millones de USD,Histórico,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2024,-2.5,Miles de millones de USD,Histórico,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2025,-0.8,Miles de millones de USD,Estimación oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2026,2.6,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2027,4.7,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2028,7.4,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2029,10.3,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2030,13.0,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2031,14.3,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2032,15.2,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2033,15.3,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2034,15.4,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2035,15.4,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa
+fdi,Inversión extranjera directa neta,2036,14.8,Miles de millones de USD,Proyección oficial,30,95,2565,"IED, neta",transcripción directa

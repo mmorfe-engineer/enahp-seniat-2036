@@ -1,0 +1,77 @@
+name: Verificar y publicar GitHub Pages (manual)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Auditoría de datos, estructura y navegador
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Instalar dependencias de prueba
+        run: npm ci
+
+      - name: Verificar integridad de datos y estructura estática
+        run: |
+          python3 -m unittest discover -s tests
+          python3 tests/check.py
+
+      - name: Instalar Chromium para pruebas automatizadas
+        run: npx playwright-core install chromium
+
+      - name: Ejecutar pruebas de navegador y accesibilidad WCAG AA
+        run: node tests/navegador.mjs
+
+      - name: Verificar ausencia de archivos privados en site/
+        run: |
+          ! find site -type f \( -iname '*.pdf' -o -iname '*.pptx' -o -iname '*.zip' -o -iname '.env*' \) | grep -q .
+
+      - name: Configurar artefacto de Pages (solo en ejecución manual)
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/configure-pages@v5
+
+      - name: Empaquetar únicamente site/
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: Publicar en GitHub Pages
+    if: github.event_name == 'workflow_dispatch'
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Desplegar artefacto autorizado
+        id: deployment
+        uses: actions/deploy-pages@v4

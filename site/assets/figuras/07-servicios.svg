@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="405" viewBox="0 0 860 405" role="img" aria-labelledby="t d">
+<title id="t">Ecosistema anunciado de servicios digitales y SENIAT App</title>
+<desc id="d">Relación conceptual entre SENIAT App gratuita y opcional, sistemas coexistentes y contingencia ante fallas eléctricas.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="405" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">SERVICIOS DIGITALES · ECOSISTEMA CONCEPTUAL ANUNCIADO</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="64" width="224" height="220" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="64" width="224" height="5" fill="#465369"/>
+<text x="44" y="92" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A">Opciones coexistentes</text>
+<text x="44" y="112" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" fill="#465369">Uso voluntario (07:17 y 22:01)</text>
+<rect x="44" y="128" width="192" height="42" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="56" y="146" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Sistemas administrativos</text>
+<text x="56" y="162" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Software propio o certificado</text>
+<rect x="44" y="178" width="192" height="42" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="56" y="196" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Imprenta digital</text>
+<text x="56" y="212" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Expectativa -80 % costo (17:14)</text>
+<rect x="44" y="228" width="192" height="42" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="56" y="246" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Máquina fiscal</text>
+<text x="56" y="262" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">No obligatoria; sigue permitida</text>
+<rect x="284" y="64" width="320" height="220" fill="#EEF1F8" stroke="#27336B" stroke-width="2"/>
+<rect x="300" y="78" width="198" height="21" rx="2" fill="#27336B"/><text x="399.0" y="92.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#FFFFFF" text-anchor="middle">ANUNCIO · GRATUITA Y OPCIONAL</text>
+<text x="300" y="126" font-family="'Source Serif 4', Georgia, serif" font-size="24" font-weight="600" fill="#27336B">SENIAT App</text>
+<text x="300" y="145" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" fill="#465369">Prevista al aprobarse las leyes (07:17, 09:03)</text>
+<rect x="300" y="160" width="138" height="50" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="310" y="180" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Facturación</text>
+<text x="310" y="197" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#167883">Con modo offline</text>
+<rect x="450" y="160" width="138" height="50" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="460" y="180" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">RIF digital</text>
+<text x="460" y="197" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Acceso integrado</text>
+<rect x="300" y="220" width="138" height="50" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="310" y="240" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Información</text>
+<text x="310" y="257" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Consulta tributaria</text>
+<rect x="450" y="220" width="138" height="50" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="460" y="240" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Movimientos</text>
+<text x="460" y="257" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Transferencias / llave</text>
+<rect x="636" y="64" width="196" height="220" fill="#EAF5F6" stroke="#167883" stroke-width="1.2"/>
+<text x="652" y="92" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#167883">Continuidad operativa</text>
+<rect x="652" y="108" width="164" height="72" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="662" y="128" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883">Sin conectividad</text>
+<text x="662" y="145" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#17243A" text-anchor="start">Emisión offline anunciada</text>
+<text x="662" y="160" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#17243A" text-anchor="start">en teléfono o laptop.</text>
+<rect x="652" y="192" width="164" height="76" fill="#FDF0F2" stroke="#B72038"/>
+<text x="662" y="212" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#B72038">Límite físico</text>
+<text x="662" y="229.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#17243A" text-anchor="start">Fallas eléctricas largas</text>
+<text x="662" y="243.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#17243A" text-anchor="start">sin batería persisten</text>
+<text x="662" y="258.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#17243A" text-anchor="start">como cuello de botella.</text>
+<line x1="252" y1="174" x2="280" y2="174" stroke="#27336B" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="604" y1="174" x2="632" y2="174" stroke="#167883" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+<rect x="28" y="302" width="804" height="54" fill="#F9F8F4" stroke="#C6CCD4"/>
+<text x="44" y="325" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Condiciones de adopción (lectura ENAHP–IUT):</text>
+<text x="44" y="344" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" fill="#465369">La gratuidad elimina el precio de licencia, pero la adopción efectiva depende de dispositivo, energía, alfabetización digital y soporte.</text>
+<line x1="28" y1="369" x2="832" y2="369" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="387" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica (entrevista 07:17, 09:03; Venezuela Renace pol. 1.10 y 2.3) · No representa maqueta ni interfaz oficial.</text>
+</svg>

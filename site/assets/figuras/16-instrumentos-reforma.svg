@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="395" viewBox="0 0 860 395" role="img" aria-labelledby="t d">
+<title id="t">Instrumentos legales en revisión anunciada y mesas de consulta sectorial</title>
+<desc id="d">Relación entre consultas sectoriales, los tres instrumentos en revisión (COT, IVA, ISLR) y los límites de lo anunciado.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="395" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">MARCO NORMATIVO ANUNCIADO · REFORMA FISCAL 2027</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="62" width="236" height="270" fill="#F9F8F4" stroke="#C6CCD4"/>
+<rect x="28" y="62" width="236" height="5" fill="#167883"/>
+<text x="44" y="90" font-family="'Source Serif 4', Georgia, serif" font-size="17.5" font-weight="600" fill="#167883">Mesas de consulta</text>
+<text x="44" y="109" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Relatadas en 04:42 y 08/10/2026</text>
+<text x="44" y="138" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Fedecámaras</text>
+<text x="44" y="162" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Consecomercio</text>
+<text x="44" y="186" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Escuela de Derecho</text>
+<text x="44" y="210" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Escuela de Contadores</text>
+<text x="44" y="234" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Cámaras agroindustriales</text>
+<text x="44" y="258" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Cámaras farmacéuticas</text>
+<text x="44" y="282" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#17243A" text-anchor="start">• Otros sectores productivos</text>
+<line x1="266" y1="196" x2="294" y2="196" stroke="#27336B" stroke-width="2" marker-end="url(#arr-navy)"/>
+<rect x="298" y="62" width="280" height="270" fill="#EEF1F8" stroke="#27336B" stroke-width="1.5"/>
+<rect x="314" y="76" width="194" height="21" rx="2" fill="#27336B"/><text x="411.0" y="90.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#FFFFFF" text-anchor="middle">EN DISCUSIÓN · SIN ALÍCUOTAS</text>
+<text x="314" y="120" font-family="'Source Serif 4', Georgia, serif" font-size="18.5" font-weight="600" fill="#27336B">Tres instrumentos en revisión</text>
+<rect x="314" y="136" width="248" height="52" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="326" y="156" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Código Orgánico Tributario</text>
+<text x="326" y="175" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" fill="#465369">Enfoque no punitivo y actualización UT (12:54)</text>
+<rect x="314" y="198" width="248" height="52" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="326" y="218" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Ley del IVA</text>
+<text x="326" y="237" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" fill="#465369">No se aumenta; rebaja en evaluación (04:42)</text>
+<rect x="314" y="260" width="248" height="52" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="326" y="280" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Ley del ISLR</text>
+<text x="326" y="299" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" fill="#465369">Revisión de cargas para 2027 sin tasa fijada</text>
+<rect x="602" y="62" width="230" height="270" fill="#FDF0F2" stroke="#B72038" stroke-width="1.2"/>
+<text x="618" y="90" font-family="'Source Serif 4', Georgia, serif" font-size="17.5" font-weight="600" fill="#B72038">Frontera documental</text>
+<text x="618" y="110" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#465369">Consultado sin medida anunciada</text>
+<rect x="618" y="126" width="198" height="78" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="628" y="146" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">IGTF y contribución sobre</text>
+<text x="628" y="162" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">pensiones: consultados en</text>
+<text x="628" y="178" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">04:16 sin anuncio concreto</text>
+<text x="628" y="194" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">de modificación en 04:42.</text>
+<rect x="618" y="216" width="198" height="96" fill="#FCF7E2" stroke="#ECC64A"/>
+<text x="628" y="236" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#17243A">Estatus jurídico</text>
+<text x="628" y="254" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Son proyectos en discusión,</text>
+<text x="628" y="270" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">no normas promulgadas ni</text>
+<text x="628" y="286" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">vigentes al 06/12/2026.</text>
+<line x1="28" y1="359" x2="832" y2="359" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="377" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Entrevista (04:16, 04:42, 23:23) y Plan Venezuela Renace (pol. 2.2) · No implica vigencia legal ni nuevas alícuotas.</text>
+</svg>

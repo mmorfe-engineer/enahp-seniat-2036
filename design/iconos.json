@@ -1,0 +1,31 @@
+{
+  "sistema": "ENAHP-IUT | SENIAT 2036 — Iconografía Vectorial Editorial",
+  "grid": "24x24px (legible en 24px y 32px)",
+  "strokeWidth": "1.6px",
+  "strokeCap": "round",
+  "strokeJoin": "round",
+  "licencia": "Original de la investigación ENAHP-IUT (SVG puro sin dependencias externas)",
+  "total": 20,
+  "iconos": [
+    {"id": "tributos", "archivo": "tributos.svg", "concepto": "Administración tributaria / instituciones", "uso": "Encabezados fiscales y secciones institucionales"},
+    {"id": "banca", "archivo": "banca.svg", "concepto": "Banca y sistema financiero", "uso": "Interoperabilidad bancaria y flujos"},
+    {"id": "bases-datos", "archivo": "bases-datos.svg", "concepto": "Bases de datos", "uso": "Arquitectura de registros y cruce"},
+    {"id": "interoperabilidad", "archivo": "interoperabilidad.svg", "concepto": "Interoperabilidad", "uso": "Red SENIAT–Banca–SAREN"},
+    {"id": "comercio", "archivo": "comercio.svg", "concepto": "Comercio exterior", "uso": "Exportaciones, importaciones y aranceles"},
+    {"id": "aduana", "archivo": "aduana.svg", "concepto": "Aduanas", "uso": "Portal aduanero y despacho de carga"},
+    {"id": "registro", "archivo": "registro.svg", "concepto": "Formalización y registro", "uso": "RIF, incorporación y cumplimiento"},
+    {"id": "fuente", "archivo": "fuente.svg", "concepto": "Documentos y fuentes", "uso": "Referencias documentales y trazabilidad"},
+    {"id": "facturacion", "archivo": "facturacion.svg", "concepto": "Facturación", "uso": "Imprenta digital, facturación electrónica y máquinas fiscales"},
+    {"id": "formacion", "archivo": "formacion.svg", "concepto": "Formación profesional (PNF)", "uso": "ENAHP-IUT, currículo y competencias"},
+    {"id": "atencion", "archivo": "atencion.svg", "concepto": "Atención al contribuyente", "uso": "Fiscal asesor, diálogo y orientación"},
+    {"id": "datos", "archivo": "datos.svg", "concepto": "Análisis económico", "uso": "Atlas económico, series y gráficas"},
+    {"id": "legislacion", "archivo": "legislacion.svg", "concepto": "Legislación y normativa", "uso": "COT, Ley del IVA, Ley del ISLR"},
+    {"id": "digital", "archivo": "digital.svg", "concepto": "Transformación digital", "uso": "MODA SENIAT y SENIAT App"},
+    {"id": "fiscal", "archivo": "fiscal.svg", "concepto": "Funcionario fiscal", "uso": "Perfil profesional del fiscal asesor"},
+    {"id": "pagos", "archivo": "pagos.svg", "concepto": "Pagos electrónicos y tributos", "uso": "Enfoque 4, pago móvil y puntos de venta"},
+    {"id": "buscar", "archivo": "buscar.svg", "concepto": "Búsqueda documental", "uso": "Navegación y buscador de texto completo"},
+    {"id": "descarga", "archivo": "descarga.svg", "concepto": "Descarga de datos", "uso": "CSV, JSON y matrices de evidencia"},
+    {"id": "indice", "archivo": "indice.svg", "concepto": "Índice documental", "uso": "Navegación de capítulos y secciones"},
+    {"id": "reproducir", "archivo": "reproducir.svg", "concepto": "Reproducción audiovisual", "uso": "Entrevista integrada y saltos temporales"}
+  ]
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="395" viewBox="0 0 860 395" role="img" aria-labelledby="t d">
+<title id="t">Inflación, brecha cambiaria y actualización de la Unidad Tributaria</title>
+<desc id="d">Separación metodológica de tres fenómenos monetarios abordados en el capítulo 06 y su nivel de evidencia documental.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="395" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">REALIDAD MONETARIA · TRES VARIABLES, TRES MEDICIONES</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="62" width="256" height="278" fill="#EEF1F8" stroke="#27336B" stroke-width="1.2"/>
+<rect x="42" y="76" width="96" height="21" rx="2" fill="#FFFFFF"/><text x="90.0" y="90.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#27336B" text-anchor="middle">VARIABLE 1</text>
+<text x="42" y="118" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A" text-anchor="start">Inflación (IPC fin de</text>
+<text x="42" y="139" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A" text-anchor="start">período)</text>
+<text x="42" y="164" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#465369">QUÉ MIDE:</text>
+<text x="42" y="181" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">Variación porcentual del nivel</text>
+<text x="42" y="197" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">de precios entre cierres</text>
+<text x="42" y="213" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">anuales.</text>
+<text x="42" y="232" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#465369">EVIDENCIA EN EL CORPUS:</text>
+<text x="42" y="249.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Serie verificada en Tabla 27 (p.</text>
+<text x="42" y="264.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">92): 475 % (2025 E) → 72 % (2027</text>
+<text x="42" y="280.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">P) → 24 % (2031–2036 P).</text>
+<rect x="42" y="304" width="228" height="24" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="156.0" y="320" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#27336B" text-anchor="middle">Estatus: Dato oficial del Plan</text>
+<rect x="302" y="62" width="256" height="278" fill="#FDF0F2" stroke="#B72038" stroke-width="1.2"/>
+<rect x="316" y="76" width="96" height="21" rx="2" fill="#FFFFFF"/><text x="364.0" y="90.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#B72038" text-anchor="middle">VARIABLE 2</text>
+<text x="316" y="118" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A" text-anchor="start">Brecha cambiaria y</text>
+<text x="316" y="139" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A" text-anchor="start">cobros en euros</text>
+<text x="316" y="164" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#465369">QUÉ MIDE:</text>
+<text x="316" y="181" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">Diferencial entre referencias</text>
+<text x="316" y="197" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">cambiarias en un mismo momento.</text>
+<text x="316" y="232" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#465369">EVIDENCIA EN EL CORPUS:</text>
+<text x="316" y="249.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Planteada por audiencia (11:21);</text>
+<text x="316" y="264.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">mención ambigua de 3,7 % en</text>
+<text x="316" y="280.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">11:54 sin frecuencia ni serie.</text>
+<rect x="316" y="304" width="228" height="24" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="430.0" y="320" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#B72038" text-anchor="middle">Estatus: Sin serie comparable</text>
+<rect x="576" y="62" width="256" height="278" fill="#EAF5F6" stroke="#167883" stroke-width="1.2"/>
+<rect x="590" y="76" width="96" height="21" rx="2" fill="#FFFFFF"/><text x="638.0" y="90.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#167883" text-anchor="middle">VARIABLE 3</text>
+<text x="590" y="118" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A" text-anchor="start">Unidad Tributaria</text>
+<text x="590" y="139" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A" text-anchor="start">(UT)</text>
+<text x="590" y="164" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#465369">QUÉ MIDE:</text>
+<text x="590" y="181" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">Escala legal de cuenta para</text>
+<text x="590" y="197" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">obligaciones y sanciones</text>
+<text x="590" y="213" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#17243A" text-anchor="start">tributarias.</text>
+<text x="590" y="232" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#465369">EVIDENCIA EN EL CORPUS:</text>
+<text x="590" y="249.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Actualización anunciada en nuevo</text>
+<text x="590" y="264.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">COT (12:54) sin valor, fórmula</text>
+<text x="590" y="280.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">ni calendario publicado.</text>
+<rect x="590" y="304" width="228" height="24" fill="#FFFFFF" stroke="#C6CCD4"/>
+<text x="704.0" y="320" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#167883" text-anchor="middle">Estatus: Reforma anunciada</text>
+<line x1="28" y1="359" x2="832" y2="359" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="377" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Elaboración académica ENAHP–IUT (11:21–12:54; Venezuela Renace tabla 27, párr. 79) · No infiere futuro valor de la UT.</text>
+</svg>

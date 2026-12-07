@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-07T02:29:48.432Z",
+  "baseURL": "http://127.0.0.1:41077/enahp-seniat-2036/",
+  "renders": 45,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedLocalRequests": [],
+  "overflows": [],
+  "brokenImages": [],
+  "invalidSvgs": [],
+  "axeResults": [
+    {
+      "route": "index.html",
+      "passes": 25,
+      "violations": []
+    },
+    {
+      "route": "capitulos/02.html",
+      "passes": 27,
+      "violations": []
+    },
+    {
+      "route": "capitulos/07.html",
+      "passes": 28,
+      "violations": []
+    },
+    {
+      "route": "datos.html",
+      "passes": 31,
+      "violations": []
+    },
+    {
+      "route": "biblioteca.html",
+      "passes": 18,
+      "violations": []
+    },
+    {
+      "route": "buscar.html",
+      "passes": 25,
+      "violations": []
+    },
+    {
+      "route": "fuentes.html",
+      "passes": 18,
+      "violations": []
+    }
+  ],
+  "interactiveChecks": {
+    "atlas": "PASS (18 series, 304 observaciones, teclado, 4 descargas y filtros temáticos)",
+    "search": "PASS (3 resultados para \"discrepancias\")",
+    "interview": "PASS (deep-link 13:32, salto por capítulo 17:04, embed youtube-nocookie)",
+    "keyboard": "PASS (skip link enfocado con Tab)"
+  },
+  "screenshots": [
+    "portada-1440.png",
+    "explorador-1440.png",
+    "biblioteca-1440.png",
+    "cap02-moda-1440.png",
+    "cap03-reforma-1440.png",
+    "cap06-inflacion-1440.png",
+    "cap07-fiscal-asesor-1440.png",
+    "cap09-comercio-1440.png",
+    "portada-768.png",
+    "cap07-fiscal-asesor-768.png",
+    "portada-390.png",
+    "explorador-390.png",
+    "cap07-fiscal-asesor-390.png"
+  ]
+}

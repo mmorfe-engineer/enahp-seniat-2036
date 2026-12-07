@@ -1,0 +1,64 @@
+{
+  "version": "R2",
+  "status": "propuesta para aceptación G1",
+  "colors": {
+    "paper": "#F9F8F4",
+    "white": "#FFFFFF",
+    "ink": "#17243A",
+    "navy": "#27336B",
+    "red": "#B72038",
+    "yellow": "#ECC64A",
+    "teal": "#167883",
+    "line": "#C6CCD4",
+    "muted": "#465369"
+  },
+  "typography": {
+    "display": [
+      "Source Serif 4",
+      "Georgia",
+      "Times New Roman",
+      "serif"
+    ],
+    "body": [
+      "Source Sans 3",
+      "Inter",
+      "system-ui",
+      "sans-serif"
+    ],
+    "numeric": "tabular-nums"
+  },
+  "layout": {
+    "maxWidth": 1320,
+    "columns": [
+      12,
+      8,
+      4
+    ],
+    "testWidths": [
+      1440,
+      768,
+      390
+    ],
+    "space": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "masthead": {
+    "left": [
+      "ENAHP-IUT",
+      "SENIAT 2036 / INVESTIGACIÓN ACADÉMICA"
+    ],
+    "right": [
+      "SENIAT",
+      "Venezuela Renace"
+    ],
+    "nav": "second row"
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" role="img" aria-labelledby="t d">
+<title id="t">Cuatro planos de la dirección económica y fiscal</title>
+<desc id="d">Arquitectura en cuatro niveles: Ejecutivo Nacional, Plan Venezuela Renace, SENIAT y lectura académica de la ENAHP–IUT.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="440" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">ARQUITECTURA CONCEPTUAL · CUATRO PLANOS DIFERENCIADOS</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="58" width="804" height="74" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="58" width="6" height="74" fill="#27336B"/>
+<text x="52" y="104" font-family="'Source Serif 4', Georgia, serif" font-size="26" font-style="italic" fill="#27336B">01</text>
+<rect x="96" y="69" width="152" height="21" rx="2" fill="#FFFFFF"/><text x="172.0" y="83.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#27336B" text-anchor="middle">DIRECCIÓN POLÍTICA</text>
+<text x="260" y="84" font-family="'Source Serif 4', Georgia, serif" font-size="18.5" font-weight="600" fill="#17243A">Ejecutivo Nacional · Presidenta Delcy Rodríguez</text>
+<text x="96" y="108" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" fill="#17243A">Orientación estratégica: reducción de cargas, ampliación de la base y facilitación comercial.</text>
+<text x="816" y="123" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#465369" text-anchor="end">Paráfrasis suministradas (16/08, 08/10, 27/11/2026)</text>
+<line x1="65" y1="132" x2="65" y2="145" stroke="#465369" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="28" y="146" width="804" height="74" fill="#EAF5F6" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="146" width="6" height="74" fill="#167883"/>
+<text x="52" y="192" font-family="'Source Serif 4', Georgia, serif" font-size="26" font-style="italic" fill="#167883">02</text>
+<rect x="96" y="157" width="152" height="21" rx="2" fill="#FFFFFF"/><text x="172.0" y="171.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#167883" text-anchor="middle">MARCO ECONÓMICO</text>
+<text x="260" y="172" font-family="'Source Serif 4', Georgia, serif" font-size="18.5" font-weight="600" fill="#17243A">Plan Venezuela Renace 2026–2036</text>
+<text x="96" y="196" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" fill="#17243A">Hoja de ruta macroeconómica: formalización (pol. 1.8), reforma tributaria (2.2) y digitalización (2.3).</text>
+<text x="816" y="211" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#465369" text-anchor="end">Documento integral, nov. 2026 · Tablas 27–30</text>
+<line x1="65" y1="220" x2="65" y2="233" stroke="#465369" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="28" y="234" width="804" height="74" fill="#FDF0F2" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="234" width="6" height="74" fill="#B72038"/>
+<text x="52" y="280" font-family="'Source Serif 4', Georgia, serif" font-size="26" font-style="italic" fill="#B72038">03</text>
+<rect x="96" y="245" width="152" height="21" rx="2" fill="#FFFFFF"/><text x="172.0" y="259.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#B72038" text-anchor="middle">LÍNEA DISCURSIVA</text>
+<text x="260" y="260" font-family="'Source Serif 4', Georgia, serif" font-size="18.5" font-weight="600" fill="#17243A">SENIAT · Ing. Román Maniglia</text>
+<text x="96" y="284" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" fill="#17243A">Anuncios de gestión: MODA, interoperabilidad, SENIAT App, fiscal asesor y portal aduanero.</text>
+<text x="816" y="299" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#465369" text-anchor="end">Entrevista Noticias Venevisión, 02/12/2026 (24:58)</text>
+<line x1="65" y1="308" x2="65" y2="321" stroke="#465369" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="28" y="322" width="804" height="74" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="322" width="6" height="74" fill="#17243A"/>
+<text x="52" y="368" font-family="'Source Serif 4', Georgia, serif" font-size="26" font-style="italic" fill="#17243A">04</text>
+<rect x="96" y="333" width="152" height="21" rx="2" fill="#FFFFFF"/><text x="172.0" y="347.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#17243A" text-anchor="middle">LECTURA ACADÉMICA</text>
+<text x="260" y="348" font-family="'Source Serif 4', Georgia, serif" font-size="18.5" font-weight="600" fill="#17243A">ENAHP–IUT · Ciencias Fiscales y PNF</text>
+<text x="96" y="372" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" fill="#17243A">Evaluación económica, trazabilidad de datos, límites normativos y adecuación del perfil profesional.</text>
+<text x="816" y="387" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#465369" text-anchor="end">Investigación y recomendaciones docentes</text>
+<line x1="28" y1="404" x2="832" y2="404" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="422" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Diagrama interpretativo ENAHP–IUT · Cada nivel conserva su tipo de evidencia y ámbito de atribución.</text>
+</svg>

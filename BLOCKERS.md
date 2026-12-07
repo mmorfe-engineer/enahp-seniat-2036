@@ -1,0 +1,6 @@
+# Bloqueos y condiciones externas registradas
+
+1. **Conector Figma no disponible:** El entorno actual no dispone de integración ni cuenta activa de Figma. Solución adoptada conforme a la sección 18: entrega de 19 diagramas SVG editables, 20 iconos SVG originales, `design/TOKENS_R2.json` y especificación completa en `docs/SISTEMA_DISENO.md`, sin simular ningún documento Figma.
+2. **Reproducción externa en vivo de YouTube:** En las pruebas automatizadas locales se validó el montaje del reproductor `youtube-nocookie.com/embed/LJ_hK7-59F0`, los saltos por segundo y el enlace directo alternativo, interceptando tráfico externo para determinismo de pruebas; la verificación de reproducción externa en vivo y escucha independiente del video queda registrada como condición externa.
+3. **Presentaciones PDF y PPTX (14 láminas, ejecutiva y Matadora):** Contienen notas del ponente y requieren revisión de derechos y aprobación expresa de los autores antes de copiarse a `site/publicaciones/`. Permanecen excluidas del repositorio y del directorio de despliegue.
+4. **Publicación remota (`git push` y GitHub Pages):** Restringida por contrato (secciones 30 y 39) hasta autorización expresa del responsable del repositorio.

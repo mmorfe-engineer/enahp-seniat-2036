@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="382" viewBox="0 0 860 382" role="img" aria-labelledby="t d">
+<title id="t">Ampliación de la base de contribuyentes y relación con la recaudación</title>
+<desc id="d">Secuencia analítica que distingue incorporación al registro, cumplimiento continuo y capacidad recaudatoria condicionada.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="382" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">LÓGICA FISCAL · AMPLIACIÓN DE BASE VS INTENSIDAD DE CARGA</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="68" width="186" height="156" fill="#EEF1F8" stroke="#27336B" stroke-width="1.2"/>
+<text x="42" y="98" font-family="'Source Serif 4', Georgia, serif" font-size="24" font-style="italic" fill="#27336B">01</text>
+<text x="42" y="124.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Menor barrera de</text>
+<text x="42" y="142.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">entrada</text>
+<text x="42" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Trámites simplificados</text>
+<text x="42" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">y opciones gratuitas de</text>
+<text x="42" y="198" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">facturación.</text>
+<line x1="216" y1="146" x2="231" y2="146" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+<rect x="234" y="68" width="186" height="156" fill="#EAF5F6" stroke="#167883" stroke-width="1.2"/>
+<text x="248" y="98" font-family="'Source Serif 4', Georgia, serif" font-size="24" font-style="italic" fill="#167883">02</text>
+<text x="248" y="124.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Incorporación</text>
+<text x="248" y="142.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">formal</text>
+<text x="248" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Nuevos registros de</text>
+<text x="248" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">pequeños y medianos</text>
+<text x="248" y="198" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">comerciantes.</text>
+<line x1="422" y1="146" x2="437" y2="146" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+<rect x="440" y="68" width="186" height="156" fill="#EAF5F6" stroke="#167883" stroke-width="1.2"/>
+<text x="454" y="98" font-family="'Source Serif 4', Georgia, serif" font-size="24" font-style="italic" fill="#167883">03</text>
+<text x="454" y="124.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Cumplimiento</text>
+<text x="454" y="142.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">continuo</text>
+<text x="454" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Declaración regular y</text>
+<text x="454" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">libros claros según</text>
+<text x="454" y="198" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">actividad real.</text>
+<line x1="628" y1="146" x2="643" y2="146" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+<rect x="646" y="68" width="186" height="156" fill="#FDF0F2" stroke="#B72038" stroke-width="1.2"/>
+<text x="660" y="98" font-family="'Source Serif 4', Georgia, serif" font-size="24" font-style="italic" fill="#B72038">04</text>
+<text x="660" y="124.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Base más amplia</text>
+<text x="660" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Distribución más</text>
+<text x="660" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">equitativa de la carga</text>
+<text x="660" y="198" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">y sostenibilidad</text>
+<text x="660" y="214" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">fiscal.</text>
+<rect x="28" y="244" width="804" height="86" fill="#FCF7E2" stroke="#ECC64A" stroke-width="1.5"/>
+<rect x="44" y="256" width="198" height="21" rx="2" fill="#FFFFFF"/><text x="143.0" y="270.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#17243A" text-anchor="middle">CONTROL CIENTÍFICO ENAHP–IUT</text>
+<text x="256" y="271" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">La relación no es automática ni mecánica</text>
+<text x="44" y="296" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#17243A" text-anchor="start">Bajar alícuotas o trámites no garantiza por sí solo mayor recaudación: el resultado depende del</text>
+<text x="44" y="313" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#17243A" text-anchor="start">crecimiento económico real, la continuidad en las declaraciones y la base imponible efectiva.</text>
+<line x1="28" y1="346" x2="832" y2="346" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="364" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica (entrevista 01:50, 03:14; Venezuela Renace párrs. 55 y 61) · Sin causalidad cuantificada.</text>
+</svg>

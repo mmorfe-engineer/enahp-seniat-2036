@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorador estadístico | SENIAT 2036</title><meta name="description" content="Explore 18 series económicas del Plan Venezuela Renace. Compare períodos, identifique estimaciones y proyecciones y descargue los datos con su procedencia.">
+<meta name="theme-color" content="#F9F8F4"><link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/atlas.css">
+<script defer src="assets/explorer.js"></script><script defer src="assets/site.js"></script></head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap masthead">
+<a class="mast-identity" href="index.html"><img class="enahp" src="assets/enahp.webp" alt="ENAHP–IUT"><span>SENIAT <i>2036</i><small>Investigación en ciencias fiscales</small></span></a>
+<div class="partner-logos"><img src="assets/seniat.webp" alt="SENIAT"><img src="assets/venezuela-renace.jpg" alt="Venezuela Renace"></div></div>
+<div class="nav-rule"><nav class="wrap topnav" aria-label="Navegación principal"><a href="index.html">Portada</a><a href="index.html#capitulos">Investigación</a><a href="index.html#entrevista">Entrevista</a><a href="capitulos/07.html">Fiscal asesor</a><a aria-current="page" href="datos.html">Atlas económico</a><a href="biblioteca.html">Biblioteca</a><a href="fuentes.html">Metodología</a><a class="nav-search" href="buscar.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.2"/><path d="m15 15 6 6"/></svg>Buscar</a></nav></div></header>
+<main id="contenido" class="wrap atlas">
+<section class="atlas-intro">
+<div><p class="atlas-section">Atlas económico <span> / </span> Venezuela Renace</p><h1>Explorador estadístico</h1>
+<p class="atlas-lead">¿Cómo cambia el peso de los ingresos públicos en la economía? Compare los años del Plan y consulte los valores que sustentan cada trayectoria.</p></div>
+<aside aria-label="Inventario del atlas"><strong>18</strong><span>series del Plan</span><p>304 observaciones<br> Tablas 27–30 · pp. 92–95</p></aside></section>
+<div class="atlas-layout">
+<section class="atlas-controls" aria-labelledby="atlas-query"><h2 id="atlas-query">Consulta</h2>
+<div class="atlas-categories" role="group" aria-label="Atajos por categoría económica">
+<button type="button" class="cat-pill" data-serie="non_oil_pct">Política fiscal</button>
+<button type="button" class="cat-pill" data-serie="vat_pct">Tributación</button>
+<button type="button" class="cat-pill" data-serie="inflation">Inflación</button>
+<button type="button" class="cat-pill" data-serie="primary_usd">Finanzas públicas</button>
+<button type="button" class="cat-pill" data-serie="exports">Comercio exterior</button>
+<button type="button" class="cat-pill" data-serie="tariff_usd">Aduanas</button>
+<button type="button" class="cat-pill" data-serie="fdi">Inversión y PIB</button>
+</div>
+<label for="series-select">Indicador y unidad</label><select id="series-select" disabled><option>Cargando series…</option></select>
+<fieldset><legend>Período de comparación</legend><div class="atlas-year-inputs"><div><label for="atlas-start">Desde</label><select id="atlas-start" disabled></select></div><div><label for="atlas-end">Hasta</label><select id="atlas-end" disabled></select></div></div></fieldset>
+<div class="atlas-related"><h3>En la investigación</h3><ul id="atlas-chapters"></ul></div></section>
+<section aria-label="Resultados de la consulta" class="atlas-results">
+<p id="atlas-status" role="status" aria-live="polite">Cargando el atlas…</p>
+<noscript><p>Descargue la base completa en CSV o JSON al final de la página para consultar los datos sin JavaScript.</p></noscript>
+<figure class="atlas-figure" hidden id="atlas-figure">
+<div class="atlas-figure-head"><span class="atlas-section">Figura A1 · Trayectoria anual</span><h2 id="series-title"></h2><p id="series-unit"></p></div>
+<div class="atlas-metrics" id="atlas-metrics"></div>
+<div id="series-chart"></div>
+<div id="atlas-readout" role="status" aria-live="polite"></div>
+<ul class="atlas-legend" aria-label="Naturaleza de los datos"><li><i class="mark-history"></i>Histórico · hasta 2024</li><li><i class="mark-estimate"></i>Estimación · 2025</li><li><i class="mark-projection"></i>Proyección · 2026–2036</li></ul>
+<figcaption><p id="atlas-reading"></p><p id="series-source"></p></figcaption>
+</figure>
+<section id="atlas-detail" hidden>
+<div class="atlas-table-head"><h2>Valores del período</h2><div class="atlas-downloads"><a id="atlas-csv" download>Descargar CSV</a><a id="atlas-json" download>Descargar JSON</a></div></div>
+<table class="atlas-table"><caption id="atlas-caption"></caption><thead><tr><th scope="col">Año</th><th scope="col">Naturaleza</th><th scope="col">Valor</th></tr></thead><tbody id="series-table"></tbody></table>
+<details id="atlas-source"><summary>Consultar la fila del Plan</summary><p id="atlas-source-description"></p><dl id="atlas-source-row"></dl></details>
+</section></section></div>
+<section class="atlas-enfoque" aria-labelledby="enfoque4-heading">
+<p class="atlas-section">Contexto complementario <span> / </span> Plan Venezuela Renace, Enfoque 4 (p. 27)</p>
+<h2 id="enfoque4-heading">Bancarización y digitalización de transacciones (2025)</h2>
+<p>Los tres indicadores del Enfoque 4 poseen denominadores diferentes y por rigor metodológico no se grafican en un mismo eje ni se suman entre sí:</p>
+<dl class="enfoque-cards">
+<div><dt>Tasa de bancarización (cierre 2025)</dt><dd><strong>95 %</strong><span>Cuentas tradicionales, billeteras móviles y Plataforma Patria</span></dd></div>
+<div><dt>Transacciones bancarias digitales (2025)</dt><dd><strong>98 %</strong><span>Sobre el total de transacciones bancarias; pago móvil +70 % interanual</span></dd></div>
+<div><dt>Operaciones de pago en efectivo</dt><dd><strong>11 %</strong><span>Sobre el total de operaciones de pago (en Bs y USD)</span></dd></div>
+</dl>
+<p class="enfoque-source">Fuente: Plan Venezuela Renace (nov. 2026), Enfoque 4, p. 27, líneas 691–693. Análisis desarrollado en el <a href="capitulos/02.html">Capítulo 02 · MODA e interoperabilidad →</a></p>
+</section>
+<section class="atlas-files" aria-labelledby="all-files"><h2 id="all-files">Base completa</h2><p>Las 18 series incluyen la unidad, la tabla, la página y la línea de procedencia. El CSV identifica también la naturaleza de cada observación.</p><div class="atlas-downloads"><a href="datos/series.csv" download>CSV completo</a><a href="datos/series.json" download>JSON completo</a><a href="fuentes.html">Metodología y fuentes</a></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footgrid"><div><strong class="footbrand">SENIAT <i>2036</i></strong><p>Investigación académica en ciencias fiscales</p></div>
+<div><b>Dr. Félix Naranjo Flores</b><p>Director General de la ENAHP–IUT</p></div>
+<div><b>Martin Morfe .°.</b><p>Planificación, Gestión y Desarrollo de Proyectos<br>Autor, investigador y desarrollador de la plataforma</p></div></div>
+<div class="footbase"><p>Escuela Nacional de Administración y Hacienda Pública — Instituto Universitario de Tecnología<br>Ministerio del Poder Popular de Economía y Finanzas</p>
+<nav aria-label="Navegación documental"><a href="fuentes.html">Metodología</a> · <a href="biblioteca.html">Biblioteca</a></nav></div>
+<small>Edición académica independiente del portal oficial del SENIAT. Corte documental del 6 de diciembre de 2026.</small></div></footer>
+</body></html>

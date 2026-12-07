@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="390" viewBox="0 0 860 390" role="img" aria-labelledby="t d">
+<title id="t">MODA SENIAT: modernizar, digitalizar y automatizar</title>
+<desc id="d">Tres ejes de MODA SENIAT según la entrevista (00:41) y su lectura analítica en la ENAHP–IUT.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="390" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">TRÍPODE OPERATIVO · MODA SENIAT (ENTREVISTA 00:41)</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="60" width="256" height="282" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="60" width="256" height="6" fill="#27336B"/>
+<circle cx="62" cy="98" r="19" fill="#27336B"/>
+<text x="62" y="105" font-family="'Source Serif 4', Georgia, serif" font-size="21" font-weight="600" fill="#FFFFFF" text-anchor="middle">M</text>
+<text x="92" y="95" font-family="'Source Serif 4', Georgia, serif" font-size="20" font-weight="600" fill="#17243A">Modernización</text>
+<text x="92" y="113" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#465369">Rediseño del trámite</text>
+<rect x="44" y="132" width="224" height="28" fill="#EEF1F8"/>
+<text x="54" y="150" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#27336B">¿Qué paso sobra?</text>
+<text x="44" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">Elimina fricciones y requisitos</text>
+<text x="44" y="201" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">redundantes antes de digitalizar.</text>
+<text x="44" y="220" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">Ejemplos relatados: vencimiento</text>
+<text x="44" y="239" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">del RIF y duplicidad documental.</text>
+<line x1="44" y1="274" x2="268" y2="274" stroke="#C6CCD4" stroke-width="1"/>
+<text x="44" y="292" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#465369">LÍMITE ANALÍTICO</text>
+<text x="44" y="310.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Sin rediseño, un trámite digital</text>
+<text x="44" y="326.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">reproduce el costo burocrático.</text>
+<rect x="302" y="60" width="256" height="282" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="302" y="60" width="256" height="6" fill="#167883"/>
+<circle cx="336" cy="98" r="19" fill="#167883"/>
+<text x="336" y="105" font-family="'Source Serif 4', Georgia, serif" font-size="21" font-weight="600" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="366" y="95" font-family="'Source Serif 4', Georgia, serif" font-size="20" font-weight="600" fill="#17243A">Digitalización</text>
+<text x="366" y="113" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#465369">Soporte estructurado</text>
+<rect x="318" y="132" width="224" height="28" fill="#EAF5F6"/>
+<text x="328" y="150" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#167883">¿Dónde reside el dato?</text>
+<text x="318" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">Sustituye expedientes en papel</text>
+<text x="318" y="201" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">por registros verificables y</text>
+<text x="318" y="220" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">accesibles (facturación digital,</text>
+<text x="318" y="239" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">portal aduanero, SENIAT App).</text>
+<line x1="318" y1="274" x2="542" y2="274" stroke="#C6CCD4" stroke-width="1"/>
+<text x="318" y="292" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#465369">LÍMITE ANALÍTICO</text>
+<text x="318" y="310.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Requiere conectividad, respaldo</text>
+<text x="318" y="326.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">y calidad del registro de origen.</text>
+<rect x="576" y="60" width="256" height="282" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="576" y="60" width="256" height="6" fill="#B72038"/>
+<circle cx="610" cy="98" r="19" fill="#B72038"/>
+<text x="610" y="105" font-family="'Source Serif 4', Georgia, serif" font-size="21" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="640" y="95" font-family="'Source Serif 4', Georgia, serif" font-size="20" font-weight="600" fill="#17243A">Automatización</text>
+<text x="640" y="113" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#465369">Cruces y agilización</text>
+<rect x="592" y="132" width="224" height="28" fill="#FDF0F2"/>
+<text x="602" y="150" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#B72038">¿Qué se puede contrastar?</text>
+<text x="592" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">Agiliza validación, cruces de</text>
+<text x="592" y="201" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">flujos y detección temprana de</text>
+<text x="592" y="220" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">discrepancias para orientar al</text>
+<text x="592" y="239" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#17243A" text-anchor="start">contribuyente con mayor precisión.</text>
+<line x1="592" y1="274" x2="816" y2="274" stroke="#C6CCD4" stroke-width="1"/>
+<text x="592" y="292" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#465369">LÍMITE ANALÍTICO</text>
+<text x="592" y="310.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Una alerta automática requiere</text>
+<text x="592" y="326.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">criterio humano para interpretarse.</text>
+<line x1="28" y1="354" x2="832" y2="354" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="372" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Síntesis académica ENAHP–IUT · Las definiciones funcionales complementan el enunciado del entrevistado.</text>
+</svg>

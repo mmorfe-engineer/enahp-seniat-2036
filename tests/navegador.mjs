@@ -1,0 +1,281 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { mkdir, rm, writeFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright-core';
+import { verificarAtlas } from './atlas.mjs';
+
+const require = createRequire(import.meta.url);
+const axeSource = require('axe-core').source;
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const EVIDENCE = path.join(ROOT, 'evidencia');
+
+const PAGES = [
+  'index.html',
+  'datos.html',
+  'biblioteca.html',
+  'buscar.html',
+  'fuentes.html',
+  ...Array.from({ length: 10 }, (_, i) => `capitulos/${String(i + 1).padStart(2, '0')}.html`),
+];
+
+const VIEWPORTS = [
+  { name: 'desktop', width: 1440, height: 900 },
+  { name: 'tablet', width: 768, height: 1024 },
+  { name: 'mobile', width: 390, height: 844 },
+];
+
+const AXE_PAGES = [
+  'index.html',
+  'capitulos/02.html',
+  'capitulos/07.html',
+  'datos.html',
+  'biblioteca.html',
+  'buscar.html',
+  'fuentes.html',
+];
+
+const SCREENSHOTS = [
+  { route: 'index.html', vp: 'desktop', file: 'portada-1440.png', fullPage: true },
+  { route: 'index.html', vp: 'tablet', file: 'portada-768.png', fullPage: false },
+  { route: 'index.html', vp: 'mobile', file: 'portada-390.png', fullPage: true },
+  { route: 'capitulos/07.html', vp: 'desktop', file: 'cap07-fiscal-asesor-1440.png', fullPage: true },
+  { route: 'capitulos/07.html', vp: 'tablet', file: 'cap07-fiscal-asesor-768.png', fullPage: false },
+  { route: 'capitulos/07.html', vp: 'mobile', file: 'cap07-fiscal-asesor-390.png', fullPage: true },
+  { route: 'capitulos/02.html', vp: 'desktop', file: 'cap02-moda-1440.png', fullPage: true },
+  { route: 'capitulos/03.html', vp: 'desktop', file: 'cap03-reforma-1440.png', fullPage: true },
+  { route: 'capitulos/06.html', vp: 'desktop', file: 'cap06-inflacion-1440.png', fullPage: true },
+  { route: 'capitulos/09.html', vp: 'desktop', file: 'cap09-comercio-1440.png', fullPage: true },
+  { route: 'datos.html', vp: 'desktop', file: 'explorador-1440.png', fullPage: true },
+  { route: 'datos.html', vp: 'mobile', file: 'explorador-390.png', fullPage: true },
+  { route: 'biblioteca.html', vp: 'desktop', file: 'biblioteca-1440.png', fullPage: true },
+];
+
+function startServer() {
+  return new Promise((resolve, reject) => {
+    const proc = spawn('python3', [path.join(ROOT, 'scripts/servir.py'), '--port', '0'], {
+      cwd: ROOT,
+      stdio: ['ignore', 'pipe', 'pipe'],
+    });
+    let out = '';
+    const timer = setTimeout(() => reject(new Error('Timeout al iniciar servir.py')), 10000);
+    proc.stdout.on('data', chunk => {
+      out += chunk.toString();
+      const match = out.match(/http:\/\/127\.0\.0\.1:\d+\/enahp-seniat-2036\//);
+      if (match) {
+        clearTimeout(timer);
+        resolve({ proc, baseURL: match[0] });
+      }
+    });
+    proc.stderr.on('data', chunk => {
+      // SimpleHTTPRequestHandler logs to stderr; ignore normal 200 logs
+      const msg = chunk.toString();
+      if (/Traceback|Error:/i.test(msg)) {
+        clearTimeout(timer);
+        reject(new Error(msg));
+      }
+    });
+    proc.on('exit', code => {
+      if (code && code !== 0) reject(new Error(`servir.py salió con código ${code}`));
+    });
+  });
+}
+
+async function findExecutable() {
+  const candidates = [
+    process.env.CHROMIUM_PATH,
+    '/snap/bin/chromium',
+    '/usr/bin/chromium',
+    '/usr/bin/chromium-browser',
+    '/usr/bin/google-chrome',
+  ].filter(Boolean);
+  const { access } = await import('node:fs/promises');
+  for (const p of candidates) {
+    try {
+      await access(p);
+      return p;
+    } catch {}
+  }
+  return undefined;
+}
+
+async function run() {
+  const downloadsDir = path.join(ROOT, 'test-results/downloads');
+  await mkdir(EVIDENCE, { recursive: true });
+  await mkdir(downloadsDir, { recursive: true });
+  const { proc, baseURL } = await startServer();
+  const executablePath = await findExecutable();
+  const browser = await chromium.launch({
+    executablePath,
+    downloadsPath: downloadsDir,
+    headless: true,
+    args: ['--no-sandbox', '--disable-dev-shm-usage'],
+  });
+
+  const report = {
+    timestamp: new Date().toISOString(),
+    baseURL,
+    renders: 0,
+    consoleErrors: [],
+    pageErrors: [],
+    failedLocalRequests: [],
+    overflows: [],
+    brokenImages: [],
+    invalidSvgs: [],
+    axeResults: [],
+    interactiveChecks: {},
+    screenshots: [],
+  };
+
+  try {
+    const context = await browser.newContext({ acceptDownloads: true });
+    // Block external youtube iframe network loads so offline/CI stays deterministic
+    await context.route(/^https:\/\/(www\.)?youtube(-nocookie)?\.com\//, route =>
+      route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>YouTube Embed</title>' })
+    );
+
+    const page = await context.newPage();
+    page.on('console', msg => {
+      if (msg.type() === 'error') report.consoleErrors.push({ url: page.url(), text: msg.text() });
+    });
+    page.on('pageerror', err => {
+      report.pageErrors.push({ url: page.url(), text: String(err) });
+    });
+    page.on('response', res => {
+      if (res.url().startsWith(baseURL) && res.status() >= 400) {
+        report.failedLocalRequests.push({ url: res.url(), status: res.status() });
+      }
+    });
+
+    // 1. Matrix of 15 pages x 3 viewports = 45 real renders
+    for (const vp of VIEWPORTS) {
+      await page.setViewportSize({ width: vp.width, height: vp.height });
+      for (const route of PAGES) {
+        const url = new URL(route, baseURL).href;
+        const res = await page.goto(url, { waitUntil: 'networkidle' });
+        assert.equal(res.status(), 200, `HTTP ${res.status()} en ${url}`);
+        if (route === 'datos.html') {
+          await page.waitForSelector('#atlas-figure:not([hidden])');
+        }
+        report.renders += 1;
+
+        const metrics = await page.evaluate(() => {
+          const overflow = document.documentElement.scrollWidth - window.innerWidth;
+          const brokenImgs = [...document.querySelectorAll('img')]
+            .filter(img => !img.complete || img.naturalWidth === 0)
+            .map(img => img.getAttribute('src'));
+          const badSvgs = [...document.querySelectorAll('svg')]
+            .filter(svg => /NaN|Infinity/.test(svg.outerHTML))
+            .map((_, idx) => idx);
+          return { overflow, brokenImgs, badSvgs };
+        });
+
+        if (metrics.overflow > 1) {
+          report.overflows.push({ route, viewport: vp.name, px: metrics.overflow });
+        }
+        if (metrics.brokenImgs.length) {
+          report.brokenImages.push({ route, viewport: vp.name, srcs: metrics.brokenImgs });
+        }
+        if (metrics.badSvgs.length) {
+          report.invalidSvgs.push({ route, viewport: vp.name, count: metrics.badSvgs.length });
+        }
+
+        const shot = SCREENSHOTS.find(s => s.route === route && s.vp === vp.name);
+        if (shot) {
+          await page.screenshot({ path: path.join(EVIDENCE, shot.file), fullPage: shot.fullPage });
+          report.screenshots.push(shot.file);
+        }
+      }
+    }
+
+    // 2. Interactive Atlas verification (18 series, 304 obs, keyboard, downloads)
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await verificarAtlas(page, baseURL);
+    // Also test thematic category pill switching
+    await page.goto(new URL('datos.html', baseURL).href, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#atlas-figure:not([hidden])');
+    await page.locator('.cat-pill[data-serie="inflation"]').click();
+    assert.equal(await page.locator('#series-select').inputValue(), 'inflation');
+    report.interactiveChecks.atlas = 'PASS (18 series, 304 observaciones, teclado, 4 descargas y filtros temáticos)';
+
+    // 3. Interactive Search verification
+    await page.goto(new URL('buscar.html?q=discrepancias', baseURL).href, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#search-results li');
+    const searchCount = await page.locator('#search-results li').count();
+    assert(searchCount >= 3, `Se esperaban >=3 resultados para "discrepancias", hubo ${searchCount}`);
+    report.interactiveChecks.search = `PASS (${searchCount} resultados para "discrepancias")`;
+
+    // 4. Interactive Interview Player & Timestamp deep-link
+    await page.goto(new URL('index.html?t=812#entrevista', baseURL).href, { waitUntil: 'networkidle' });
+    assert.match(await page.locator('#punto-inicio').textContent(), /13:32/);
+    assert.match(await page.locator('#enlace-original').getAttribute('href'), /t=812s/);
+    await page.locator('.audio-index a[data-time="1024"]').click();
+    const iframeSrc = await page.locator('#player iframe').getAttribute('src');
+    assert.match(iframeSrc, /youtube-nocookie\.com\/embed\/LJ_hK7-59F0.*start=1024/);
+    report.interactiveChecks.interview = 'PASS (deep-link 13:32, salto por capítulo 17:04, embed youtube-nocookie)';
+
+    // 5. Keyboard navigation (skip link & focus)
+    await page.goto(new URL('capitulos/07.html', baseURL).href, { waitUntil: 'networkidle' });
+    await page.keyboard.press('Tab');
+    const firstFocus = await page.evaluate(() => document.activeElement?.getAttribute('href'));
+    assert.equal(firstFocus, '#contenido', 'El primer Tab debe enfocar el enlace Saltar al contenido');
+    report.interactiveChecks.keyboard = 'PASS (skip link enfocado con Tab)';
+
+    // 6. Accessibility audit via axe-core (WCAG 2.0 / 2.1 AA)
+    for (const route of AXE_PAGES) {
+      await page.goto(new URL(route, baseURL).href, { waitUntil: 'networkidle' });
+      if (route === 'datos.html') await page.waitForSelector('#atlas-figure:not([hidden])');
+      await page.addScriptTag({ content: axeSource });
+      const results = await page.evaluate(async () => {
+        return await window.axe.run(document, {
+          runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] },
+        });
+      });
+      report.axeResults.push({
+        route,
+        passes: results.passes.length,
+        violations: results.violations.map(v => ({
+          id: v.id,
+          impact: v.impact,
+          help: v.help,
+          nodes: v.nodes.length,
+          targets: v.nodes.slice(0, 3).map(n => n.target),
+        })),
+      });
+    }
+
+    await writeFile(path.join(EVIDENCE, 'qa-navegador.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
+
+    assert.equal(report.consoleErrors.length, 0, `Errores de consola: ${JSON.stringify(report.consoleErrors)}`);
+    assert.equal(report.pageErrors.length, 0, `Errores JS de página: ${JSON.stringify(report.pageErrors)}`);
+    assert.equal(report.failedLocalRequests.length, 0, `Recursos locales fallidos: ${JSON.stringify(report.failedLocalRequests)}`);
+    assert.equal(report.overflows.length, 0, `Desbordamientos horizontales: ${JSON.stringify(report.overflows)}`);
+    assert.equal(report.brokenImages.length, 0, `Imágenes rotas: ${JSON.stringify(report.brokenImages)}`);
+    assert.equal(report.invalidSvgs.length, 0, `SVG con NaN/Infinity: ${JSON.stringify(report.invalidSvgs)}`);
+
+    const totalViolations = report.axeResults.reduce((acc, r) => acc + r.violations.length, 0);
+    if (totalViolations > 0) {
+      console.error('Violaciones axe-core detectadas:', JSON.stringify(report.axeResults.filter(r => r.violations.length), null, 2));
+      process.exitCode = 1;
+    } else {
+      console.log(
+        `PASS navegador.mjs: ${report.renders} renderizados (15 páginas × 3 resoluciones), ` +
+        `0 errores JS/red/overflow/img/svg, ${report.screenshots.length} capturas reales, ` +
+        `0 violaciones WCAG AA (axe-core en ${AXE_PAGES.length} páginas).`
+      );
+    }
+  } finally {
+    await browser.close();
+    proc.kill('SIGTERM');
+    await rm(downloadsDir, { recursive: true, force: true });
+  }
+}
+
+run().catch(err => {
+  console.error(err);
+  process.exit(1);
+});

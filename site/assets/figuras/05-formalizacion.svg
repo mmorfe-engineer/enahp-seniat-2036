@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-labelledby="t d">
+<title id="t">Reducción de barreras burocráticas y costos fijos de entrada</title>
+<desc id="d">Comparación de barreras administrativas previas frente a simplificaciones relatadas o anunciadas para facilitar la formalización.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="380" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">SIMPLIFICACIÓN ADMINISTRATIVA · COSTOS DE CUMPLIMIENTO</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<text x="28" y="68" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#465369">BARRERA PREVIA</text>
+<text x="310" y="68" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#27336B">MEDIDA RELATADA O ANUNCIADA</text>
+<text x="646" y="68" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#167883">EFECTO ECONÓMICO ESPERADO</text>
+<line x1="28" y1="78" x2="832" y2="78" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="90" width="256" height="54" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="90" width="4" height="54" fill="#B72038"/>
+<text x="42" y="112" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Renovación periódica del RIF</text>
+<text x="42" y="131" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Trámite recurrente por vencimiento del registro.</text>
+<line x1="286" y1="117" x2="306" y2="117" stroke="#465369" stroke-width="1.5" marker-end="url(#arr-muted)"/>
+<rect x="310" y="90" width="312" height="54" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
+<text x="322" y="113" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">Eliminación del vencimiento relatada</text>
+<text x="322" y="130" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">(03:14).</text>
+<line x1="624" y1="117" x2="642" y2="117" stroke="#167883" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<rect x="646" y="90" width="186" height="54" fill="#EAF5F6" stroke="#167883" stroke-width="1"/>
+<text x="656" y="113.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">Reduce tiempo</text>
+<text x="656" y="129.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">administrativo</text>
+<text x="656" y="146.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">recurrente</text>
+<rect x="28" y="154" width="256" height="54" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="154" width="4" height="54" fill="#B72038"/>
+<text x="42" y="176" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Máquinas fiscales obligatorias</text>
+<text x="42" y="195" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Desembolso fijo de equipo y homologaciones.</text>
+<line x1="286" y1="181" x2="306" y2="181" stroke="#465369" stroke-width="1.5" marker-end="url(#arr-muted)"/>
+<rect x="310" y="154" width="312" height="54" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
+<text x="322" y="177" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">Retiro de obligatoriedad y multa; uso</text>
+<text x="322" y="194" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">opcional (03:14, 22:01).</text>
+<line x1="624" y1="181" x2="642" y2="181" stroke="#167883" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<rect x="646" y="154" width="186" height="54" fill="#EAF5F6" stroke="#167883" stroke-width="1"/>
+<text x="656" y="177.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">Reduce costo fijo de</text>
+<text x="656" y="193.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">entrada en pymes</text>
+<rect x="28" y="218" width="256" height="54" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="218" width="4" height="54" fill="#B72038"/>
+<text x="42" y="240" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Cartelera fiscal</text>
+<text x="42" y="259" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Exigencia formal física en el establecimiento.</text>
+<line x1="286" y1="245" x2="306" y2="245" stroke="#465369" stroke-width="1.5" marker-end="url(#arr-muted)"/>
+<rect x="310" y="218" width="312" height="54" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
+<text x="322" y="241" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">Eliminación anunciada (síntesis presidencial</text>
+<text x="322" y="258" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">16/08/2026).</text>
+<line x1="624" y1="245" x2="642" y2="245" stroke="#167883" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<rect x="646" y="218" width="186" height="54" fill="#EAF5F6" stroke="#167883" stroke-width="1"/>
+<text x="656" y="241.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">Menor fricción de</text>
+<text x="656" y="257.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">cumplimiento inicial</text>
+<rect x="28" y="282" width="256" height="54" fill="#F9F8F4" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="282" width="4" height="54" fill="#B72038"/>
+<text x="42" y="304" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Costos de facturación</text>
+<text x="42" y="323" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Barrera operativa para pequeños comerciantes.</text>
+<line x1="286" y1="309" x2="306" y2="309" stroke="#465369" stroke-width="1.5" marker-end="url(#arr-muted)"/>
+<rect x="310" y="282" width="312" height="54" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
+<text x="322" y="305" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">Imprenta digital (expectativa -80 % costo) y</text>
+<text x="322" y="322" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#17243A" text-anchor="start">SENIAT App gratis.</text>
+<line x1="624" y1="309" x2="642" y2="309" stroke="#167883" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<rect x="646" y="282" width="186" height="54" fill="#EAF5F6" stroke="#167883" stroke-width="1"/>
+<text x="656" y="305.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">Amplía alternativas sin</text>
+<text x="656" y="321.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="start">fijar nueva alícuota</text>
+<line x1="28" y1="344" x2="832" y2="344" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="362" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Entrevista (03:14, 17:14, 22:01) y síntesis presidencial (16/08/2026) · Alcance normativo sujeto a verificación legal.</text>
+</svg>

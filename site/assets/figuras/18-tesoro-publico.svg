@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="378" viewBox="0 0 860 378" role="img" aria-labelledby="t d">
+<title id="t">Cultura de pago, Tesoro Nacional y financiamiento de bienes públicos</title>
+<desc id="d">Circuito conceptual expuesto por el superintendente sobre confianza tributaria, ingreso al Tesoro y gasto público.</desc>
+<defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
+<rect width="860" height="378" fill="#FFFFFF"/>
+<rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">CIRCUITO FISCAL · CULTURA DE PAGO Y DESTINO DE RECURSOS (15:04–15:43)</text>
+<line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
+<rect x="28" y="70" width="186" height="150" fill="#EEF1F8" stroke="#27336B" stroke-width="1.3"/>
+<text x="42" y="100" font-family="'Source Serif 4', Georgia, serif" font-size="23" font-style="italic" fill="#27336B">01</text>
+<text x="42" y="126.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Confianza y menos</text>
+<text x="42" y="144.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">trabas</text>
+<text x="42" y="168" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Bajar cargas y orientar</text>
+<text x="42" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">al contribuyente</text>
+<text x="42" y="200" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">(15:43).</text>
+<line x1="216" y1="145" x2="231" y2="145" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+<rect x="234" y="70" width="186" height="150" fill="#EAF5F6" stroke="#167883" stroke-width="1.3"/>
+<text x="248" y="100" font-family="'Source Serif 4', Georgia, serif" font-size="23" font-style="italic" fill="#167883">02</text>
+<text x="248" y="126.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Cultura de pago</text>
+<text x="248" y="168" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">«Pagar lo justo» ·</text>
+<text x="248" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">analogía del condominio.</text>
+<line x1="422" y1="145" x2="437" y2="145" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+<rect x="440" y="70" width="186" height="150" fill="#EEF1F8" stroke="#27336B" stroke-width="1.3"/>
+<text x="454" y="100" font-family="'Source Serif 4', Georgia, serif" font-size="23" font-style="italic" fill="#27336B">03</text>
+<text x="454" y="126.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Tesoro Nacional</text>
+<text x="454" y="168" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Cuenta receptora de</text>
+<text x="454" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">ingresos recaudados.</text>
+<line x1="628" y1="145" x2="643" y2="145" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+<rect x="646" y="70" width="186" height="150" fill="#FDF0F2" stroke="#B72038" stroke-width="1.3"/>
+<text x="660" y="100" font-family="'Source Serif 4', Georgia, serif" font-size="23" font-style="italic" fill="#B72038">04</text>
+<text x="660" y="126.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#17243A" text-anchor="start">Gasto público</text>
+<text x="660" y="168" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">Escuelas, servicios,</text>
+<text x="660" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">vialidad y</text>
+<text x="660" y="200" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="400" fill="#465369" text-anchor="start">reconstrucción.</text>
+<rect x="28" y="240" width="804" height="84" fill="#F9F8F4" stroke="#C6CCD4"/>
+<rect x="44" y="252" width="152" height="21" rx="2" fill="#FDF0F2"/><text x="120.0" y="266.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#B72038" text-anchor="middle">LÍMITE DE TRAZABILIDAD</text>
+<text x="208" y="267" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Distinción entre relación discursiva y ejecución presupuestaria</text>
+<text x="44" y="291.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">La entrevista expone el destino general en el Tesoro (incluido Venezuela Renace y reconstrucción</text>
+<text x="44" y="307.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">sísmica). Verificar el destino específico de cada bolívar exige registros de ejecución presupuestaria.</text>
+<line x1="28" y1="342" x2="832" y2="342" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="360" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica ENAHP–IUT · La asignación de recursos corresponde a las autoridades presupuestarias competentes.</text>
+</svg>

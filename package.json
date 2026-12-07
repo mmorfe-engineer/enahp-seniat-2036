@@ -1,0 +1,14 @@
+{
+  "name": "enahp-seniat-2036",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 scripts/servir.py",
+    "test": "python3 -m unittest discover -s tests && python3 tests/check.py && node tests/navegador.mjs",
+    "qa:browser": "node tests/navegador.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright-core": "1.65.2"
+  }
+}
