@@ -1,0 +1,144 @@
+================================================================================
+INFORME 02 — ENTREGA PARA AUDITORÍA INDEPENDIENTE
+ENAHP–IUT | SENIAT 2036 — La nueva arquitectura tributaria y aduanera (R3)
+================================================================================
+
+1. IDENTIFICACIÓN Y CONSOLIDACIÓN DEL REPOSITORIO
+--------------------------------------------------------------------------------
+Documento           : Informe 02 (entrega de paquete maestro y atlas visuales)
+Fecha de emisión    : 7 de diciembre de 2026
+Proyecto            : ENAHP–IUT | SENIAT 2036 (Revisión R3)
+Institución         : Escuela Nacional de Administración y Hacienda Pública —
+                      Instituto Universitario de Tecnología (ENAHP–IUT)
+                      Ministerio del Poder Popular de Economía y Finanzas
+Autoría (orden)     : 1) Dr. Félix Naranjo Flores (Director General, ENAHP–IUT)
+                      2) Martin Morfe .°. (Planificación, Gestión y Desarrollo
+                         de Proyectos · Autor, investigador y desarrollador)
+Repositorio local   : ~/projects/enahp-seniat-2036
+Rama activa         : main
+Commit base         : 16c1e9e87c1ac2d5237515d9a4aa5d2dd4f4d254
+Commit auditado     : 9eeee8c (docs: agregar informe de cierre en texto plano
+                      para auditoría)
+Árbol de trabajo    : Limpio (sin archivos pendientes ni alteraciones en site/)
+Cambios desde 16c1e9e:
+  - docs/INFORME_CIERRE_AUDITOR.txt (+175 líneas)
+  - Ninguna modificación al código de la plataforma, datos, branding o pruebas.
+
+2. PAQUETE MAESTRO DE AUDITORÍA ENTREGADO
+--------------------------------------------------------------------------------
+Archivo             : ENAHP_SENIAT_2036_R3_AUDITORIA_FINAL.zip
+Ruta absoluta       : /home/bitcoinpapa/Descargas/ENAHP_SENIAT_2036_R3_AUDITORIA_FINAL.zip
+Tamaño exacto       : 42.186.837 bytes (40,2 MiB / 41M)
+Total de archivos   : 171 entradas (170 archivos verificados + MANIFEST_SHA256.txt)
+SHA-256 del ZIP     : 331c6f9dd8c33de0c5421647be3f10397b5b9c638e99ccc7b7ed8b775d118d1e
+Destino             : Auditoría independiente de los autores (no es publicación
+                      pública).
+
+Resultado de verificación de integridad del paquete:
+  - Verificación CRC del archivo ZIP (zipfile.testzip())   : OK (171/171)
+  - Descompresión temporal + sha256sum -c MANIFEST_SHA256.txt : 170/170 OK (exit 0)
+  - Control de exclusiones (node_modules, cachés, .git,
+    credenciales, 02_FUENTES_PRIVADAS, PDF/PPTX en custodia)  : 0 archivos prohibidos
+
+3. CONTENIDO EMPAQUETADO EN EL ZIP
+--------------------------------------------------------------------------------
+A) REPOSITORIO/ (exportación limpia mediante git archive HEAD — 118 archivos):
+   - 15 páginas HTML en site/ (index, datos, biblioteca, buscar, fuentes y
+     capitulos/01.html..10.html)
+   - CSS y JavaScript (site.css, atlas.css, capitulo.css, site.js, explorer.js)
+   - 3 logotipos originales (enahp.webp, seniat.webp, venezuela-renace.jpg)
+   - Fuentes autoalojadas Source Serif 4 y Source Sans 3 (woff2 + licencias OFL)
+   - 19 diagramas vectoriales SVG (site/assets/figuras/)
+   - 20 iconos vectoriales SVG (site/assets/iconos/)
+   - 15 gráficas estadísticas SVG integradas en las páginas HTML
+   - Series estadísticas conciliadas (series.csv, series.json)
+   - Matriz de cobertura de la entrevista (cobertura.csv — 41 turnos)
+   - Matriz de afirmaciones y evidencias (afirmaciones.csv — 39 afirmaciones)
+   - Índice documental y buscador (indice.json, busqueda.json)
+   - README.md, design/ (TOKENS_R2.json, figuras.json, iconos.json)
+   - docs/ (SISTEMA_DISENO.md, DATOS.md, INVENTARIO_VISUAL.md,
+     AUDITORIA_INTEGRAL.md, INFORME_CIERRE.md, INFORME_CIERRE_AUDITOR.txt)
+   - scripts/, tests/, evidencia/, .github/workflows/pages.yml
+   - 6 registros de continuidad (PRODUCTION_STATUS.md, DECISION_LOG.md,
+     QUALITY_GATES.md, BLOCKERS.md, NEXT_ACTIONS.md, RECOVERY_PROMPT.md)
+
+B) ATLAS_AUDITORIA/ (4 PDFs construidos desde los recursos reales de la web):
+   - ATLAS_19_DIAGRAMAS.pdf       : 20 páginas (444 KB) — 1 portada + 19 hojas
+                                    horizontales A4 (1 diagrama completo por
+                                    página con título, leyenda y fuente).
+   - ATLAS_15_GRAFICAS.pdf        : 16 páginas (472 KB) — 1 portada + 15 hojas
+                                    horizontales A4 con las 15 gráficas
+                                    estadísticas reales extraídas del DOM vivo.
+   - ATLAS_20_ICONOS.pdf          : 3 páginas (280 KB) — 1 portada + 2 hojas
+                                    con los 20 iconos SVG a 32 px y 20 px.
+   - VISTA_GENERAL_15_PAGINAS.pdf : 16 páginas (3,9 MB) — 1 portada + 15 hojas
+                                    horizontales A4 con encuadre 1440 px y
+                                    vista móvil/panorámica de cada página.
+
+C) CAPTURAS_AUDITORIA/ (45 capturas PNG reales):
+   - escritorio-1440-completo/ : 15 capturas a página completa (1440 px)
+   - escritorio-1440-cabecera/ : 15 capturas de encuadre superior (1440×900 px)
+   - movil-390/                : 12 capturas móviles completas (390 px)
+   - tableta-768/              : 3 capturas tableta (768 px)
+
+D) ESTADO_GIT_Y_PRUEBAS/:
+   - GIT_ESTADO.txt
+   - RESULTADO_PRUEBAS.txt
+   - qa-navegador.json
+
+E) MANIFEST_SHA256.txt (170 sumas SHA-256 verificadas).
+
+4. VERIFICACIÓN FINAL DE PRUEBAS AUTOMATIZADAS
+--------------------------------------------------------------------------------
+Re-ejecución completa de npm test sobre el commit auditado:
+  - tests/test_datos.py : 3/3 OK (18 series, 304 observaciones conciliadas con
+    venezuela_renace_integral.txt; hashes de series.csv y series.json intactos).
+  - tests/check.py      : PASS (15 páginas HTML, 34/34 figuras con figcaption,
+    595 enlaces/anclas internos relativos válidos, 41 turnos de entrevista,
+    39 afirmaciones verificadas, 19 diagramas SVG, 20 iconos SVG, 0 archivos
+    privados en site/).
+  - tests/navegador.mjs + tests/atlas.mjs: PASS (45 renderizados reales en
+    Chromium a 1440 / 768 / 390 px, 0 errores JS/consola/red, 0 desbordamientos,
+    0 imágenes rotas, 0 SVG con NaN/Infinity, 4 descargas validadas y 0
+    violaciones WCAG 2.0/2.1 AA en axe-core en las 7 páginas auditadas).
+
+5. PRODUCTOS PENDIENTES, BLOQUEADOS O NO PROBADOS (DECLARACIÓN EXPRESA)
+--------------------------------------------------------------------------------
+1) Figma: bloqueado por ausencia de conector/sesión Figma en este entorno.
+   Mitigado mediante alternativa vectorial editable (19 diagramas SVG + 20
+   iconos SVG + TOKENS_R2.json + SISTEMA_DISENO.md), sin simular archivos Figma.
+2) Reproducción externa en vivo de YouTube: el embed youtube-nocookie, el salto
+   temporal por segundo y el enlace directo alternativo se validaron en entorno
+   local interceptando tráfico externo; la reproducción en vivo en red abierta
+   queda sujeta a comprobación directa del auditor en navegador.
+3) Presentaciones PDF/PPTX (14 láminas, ejecutiva y Matadora): pendientes de
+   revisión de notas del ponente y aprobación de derechos; permanecen excluidas
+   del repositorio, de site/ y del paquete público.
+4) Publicación remota (git push y GitHub Pages): pendiente de autorización
+   expresa posterior a la auditoría.
+
+6. APERTURA LOCAL PARA INSPECCIÓN HUMANA
+--------------------------------------------------------------------------------
+Procedimiento utilizado : python3 scripts/servir.py --port 8037
+                          (el puerto 8036 se encontraba ocupado localmente)
+Estado verificado       : Activo en segundo plano · HTTP 200 (14.388 bytes)
+URL exacta de acceso    : http://127.0.0.1:8037/enahp-seniat-2036/
+
+Rutas directas recomendadas:
+  - Portada                  : http://127.0.0.1:8037/enahp-seniat-2036/
+  - Cap. 07 (Fiscal asesor)  : http://127.0.0.1:8037/enahp-seniat-2036/capitulos/07.html
+  - Explorador estadístico   : http://127.0.0.1:8037/enahp-seniat-2036/datos.html
+  - Biblioteca documental    : http://127.0.0.1:8037/enahp-seniat-2036/biblioteca.html
+  - Metodología y fuentes    : http://127.0.0.1:8037/enahp-seniat-2036/fuentes.html
+
+7. RESTRICCIONES VERIFICADAS
+--------------------------------------------------------------------------------
+- git push ejecutado                  : NO
+- GitHub Pages activado               : NO
+- Visibilidad del repositorio cambiada: NO
+- Documentación privada publicada     : NO
+- Otros proyectos modificados         : NO
+
+================================================================================
+FIN DEL INFORME 02 — ENTREGA PARA AUDITORÍA INDEPENDIENTE
+================================================================================
