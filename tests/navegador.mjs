@@ -26,7 +26,10 @@ const PAGES = [
 const VIEWPORTS = [
   { name: 'desktop', width: 1440, height: 900 },
   { name: 'tablet', width: 768, height: 1024 },
-  { name: 'mobile', width: 390, height: 844 },
+  { name: 'mobile-430', width: 430, height: 932 },
+  { name: 'mobile-390', width: 390, height: 844 },
+  { name: 'mobile-360', width: 360, height: 800 },
+  { name: 'mobile-320', width: 320, height: 568 },
 ];
 
 const AXE_PAGES = [
@@ -42,19 +45,24 @@ const AXE_PAGES = [
 const SCREENSHOTS = [
   { route: 'index.html', vp: 'desktop', file: 'portada-1440.png', fullPage: true },
   { route: 'index.html', vp: 'tablet', file: 'portada-768.png', fullPage: false },
-  { route: 'index.html', vp: 'mobile', file: 'portada-390.png', fullPage: true },
+  { route: 'index.html', vp: 'mobile-430', file: 'portada-430.png', fullPage: false },
+  { route: 'index.html', vp: 'mobile-390', file: 'portada-390.png', fullPage: true },
+  { route: 'index.html', vp: 'mobile-360', file: 'portada-360.png', fullPage: false },
+  { route: 'index.html', vp: 'mobile-320', file: 'portada-320.png', fullPage: false },
   { route: 'capitulos/01.html', vp: 'desktop', file: 'cap01-direccion-1440.png', fullPage: true },
   { route: 'capitulos/02.html', vp: 'desktop', file: 'cap02-moda-1440.png', fullPage: true },
   { route: 'capitulos/03.html', vp: 'desktop', file: 'cap03-reforma-1440.png', fullPage: true },
   { route: 'capitulos/06.html', vp: 'desktop', file: 'cap06-inflacion-1440.png', fullPage: true },
   { route: 'capitulos/07.html', vp: 'desktop', file: 'cap07-fiscal-asesor-1440.png', fullPage: true },
   { route: 'capitulos/07.html', vp: 'tablet', file: 'cap07-fiscal-asesor-768.png', fullPage: false },
-  { route: 'capitulos/07.html', vp: 'mobile', file: 'cap07-fiscal-asesor-390.png', fullPage: true },
+  { route: 'capitulos/07.html', vp: 'mobile-390', file: 'cap07-fiscal-asesor-390.png', fullPage: true },
+  { route: 'capitulos/07.html', vp: 'mobile-320', file: 'cap07-fiscal-asesor-320.png', fullPage: false },
   { route: 'capitulos/08.html', vp: 'desktop', file: 'cap08-aduanas-1440.png', fullPage: true },
   { route: 'capitulos/09.html', vp: 'desktop', file: 'cap09-comercio-1440.png', fullPage: true },
   { route: 'capitulos/10.html', vp: 'desktop', file: 'cap10-inversion-1440.png', fullPage: true },
   { route: 'datos.html', vp: 'desktop', file: 'explorador-1440.png', fullPage: true },
-  { route: 'datos.html', vp: 'mobile', file: 'explorador-390.png', fullPage: true },
+  { route: 'datos.html', vp: 'mobile-390', file: 'explorador-390.png', fullPage: true },
+  { route: 'datos.html', vp: 'mobile-320', file: 'explorador-320.png', fullPage: false },
   { route: 'biblioteca.html', vp: 'desktop', file: 'biblioteca-1440.png', fullPage: true },
 ];
 
@@ -222,12 +230,39 @@ async function run() {
     assert.match(iframeSrc, /youtube-nocookie\.com\/embed\/LJ_hK7-59F0.*start=1024/);
     report.interactiveChecks.interview = 'PASS (deep-link 13:32, salto por capítulo 17:04, embed youtube-nocookie)';
 
-    // 5. Keyboard navigation (skip link & focus)
+    // 5. Keyboard navigation (skip link & focus) + Mobile drawer + Fullscreen Zoom Lightbox
     await page.goto(new URL('capitulos/07.html', baseURL).href, { waitUntil: 'networkidle' });
     await page.keyboard.press('Tab');
     const firstFocus = await page.evaluate(() => document.activeElement?.getAttribute('href'));
     assert.equal(firstFocus, '#contenido', 'El primer Tab debe enfocar el enlace Saltar al contenido');
     report.interactiveChecks.keyboard = 'PASS (skip link enfocado con Tab)';
+
+    // Mobile 390px: verify collapsible sidebar drawer & fullscreen zoom lightbox on diagrams and charts
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(new URL('capitulos/08.html', baseURL).href, { waitUntil: 'networkidle' });
+    const drawerClosedOnMobile = await page.evaluate(() => !document.querySelector('.sidebar-drawer')?.open);
+    assert.equal(drawerClosedOnMobile, true, 'El índice lateral debe iniciar colapsado en móvil');
+    const zoomBtnsCap08 = await page.locator('.fig-zoom-btn').count();
+    assert.equal(zoomBtnsCap08, 2, 'Cap. 08 debe tener 2 botones de ampliación con zoom');
+    await page.locator('#figura-12 .fig-zoom-btn').click();
+    await page.waitForSelector('dialog.figure-lightbox[open]');
+    assert.equal(await page.locator('#lb-pct').textContent(), '150 %');
+    await page.locator('.lb-btn[data-zoom="in"]').click();
+    assert.equal(await page.locator('#lb-pct').textContent(), '200 %');
+    await page.screenshot({ path: path.join(EVIDENCE, 'lightbox-zoom-390.png'), fullPage: false });
+    report.screenshots.push('lightbox-zoom-390.png');
+    await page.locator('.lb-btn[data-zoom="close"]').click();
+    assert.equal(await page.locator('dialog.figure-lightbox[open]').count(), 0);
+
+    // Verify zoom button on Atlas chart & Portada chart too
+    await page.goto(new URL('datos.html', baseURL).href, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#atlas-figure:not([hidden])');
+    assert.equal(await page.locator('#atlas-figure .fig-zoom-btn').count(), 1);
+    await page.locator('#atlas-figure .fig-zoom-btn').click();
+    await page.waitForSelector('dialog.figure-lightbox[open]');
+    await page.locator('.lb-btn[data-zoom="close"]').click();
+    await page.setViewportSize({ width: 1440, height: 900 });
+    report.interactiveChecks.mobileAndLightbox = 'PASS (índice móvil colapsable + visor fullscreen 150%-200% en diagramas y gráficas)';
 
     // 6. Accessibility audit via axe-core (WCAG 2.0 / 2.1 AA)
     for (const route of AXE_PAGES) {
@@ -315,7 +350,7 @@ async function run() {
       process.exitCode = 1;
     } else {
       console.log(
-        `PASS navegador.mjs: ${report.renders} renderizados (15 páginas × 3 resoluciones), ` +
+        `PASS navegador.mjs: ${report.renders} renderizados (15 páginas × ${VIEWPORTS.length} resoluciones), ` +
         `0 errores JS/red/overflow/img/svg, ${report.screenshots.length} capturas reales, ` +
         `0 violaciones WCAG AA (axe-core en ${AXE_PAGES.length} páginas).`
       );

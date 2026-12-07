@@ -569,13 +569,14 @@ def build_chapter(i):
             f'<li><a{curr} href="{j:02}.html"><span class="sidebar-num">{j:02}</span><span>{escape(m["tema"])}</span></a></li>'
         )
     sidebar = f'''<aside class="sidebar" aria-label="Índice de capítulos">
-<span class="kicker">Diez capítulos · 24:58</span>
+<details class="sidebar-drawer" open>
+<summary><span>Diez capítulos · Cap. {num_str}</span><span class="sidebar-toggle-hint">Abrir / cerrar ▾</span></summary>
 <ol class="sidebar-list">{"".join(side_items)}</ol>
 <div class="sidebar-actions">
 <a href="../index.html?t={meta["segundos"]}#entrevista">▶ Escuchar desde {meta["tiempo"]}</a>
 <a href="../datos.html">↗ Explorador estadístico</a>
 <a href="../buscar.html">↗ Buscar en la investigación</a>
-</div></aside>'''
+</div></details></aside>'''
 
     # Quotes
     quotes_html = []

@@ -68,6 +68,8 @@ def main():
         pos_morfe = text.find("Martin Morfe .°.")
         assert 0 < pos_naranjo < pos_morfe, f"{p}: orden de autoría incorrecto"
         assert "Ministerio del Poder Popular de Economía y Finanzas" in text, f"{p}: falta adscripción institucional"
+        for og in ('property="og:title"', 'property="og:description"', 'property="og:image"', 'name="twitter:card"', 'rel="canonical"'):
+            assert og in text, f"{p}: falta metadato social/SEO {og}"
         for img in aud.imgs:
             assert img.get("alt") is not None and img.get("alt").strip(), f"{p}: imagen sin alt ({img})"
 

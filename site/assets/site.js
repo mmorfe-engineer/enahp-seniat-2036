@@ -119,3 +119,126 @@ if (searchForm) {
   });
   render();
 }
+
+/* Navegación móvil: centrar pestaña activa y colapsar índice lateral en pantallas pequeñas */
+const activeNav = document.querySelector(".topnav a[aria-current]");
+if (activeNav && window.matchMedia("(max-width: 700px)").matches) {
+  activeNav.scrollIntoView({ inline: "center", block: "nearest" });
+}
+
+const sidebarDrawer = document.querySelector(".sidebar-drawer");
+if (sidebarDrawer) {
+  const mq = window.matchMedia("(max-width: 980px)");
+  const syncDrawer = () => { sidebarDrawer.open = !mq.matches; };
+  syncDrawer();
+  mq.addEventListener("change", syncDrawer);
+}
+
+/* Visor a pantalla completa con zoom (100%–300%) para los 19 diagramas y 15 gráficas */
+(() => {
+  const figures = [...document.querySelectorAll("figure.chapter-figure, figure.front-figure, figure#atlas-figure")];
+  if (!figures.length) return;
+
+  const dialog = document.createElement("dialog");
+  dialog.className = "figure-lightbox";
+  dialog.setAttribute("aria-label", "Visor ampliado de figura");
+  dialog.innerHTML =
+    '<div class="lb-bar">' +
+      '<div class="lb-title" id="lb-title"></div>' +
+      '<div class="lb-controls" role="group" aria-label="Controles de zoom">' +
+        '<button type="button" class="lb-btn" data-zoom="out" aria-label="Reducir zoom">−</button>' +
+        '<span class="lb-pct" id="lb-pct" aria-live="polite">100 %</span>' +
+        '<button type="button" class="lb-btn" data-zoom="in" aria-label="Aumentar zoom">+</button>' +
+        '<button type="button" class="lb-btn" data-zoom="reset">Ajustar</button>' +
+        '<button type="button" class="lb-btn lb-close" data-zoom="close" aria-label="Cerrar visor">Cerrar ✕</button>' +
+      '</div>' +
+    '</div>' +
+    '<div class="lb-stage" id="lb-stage" tabindex="0"><div class="lb-canvas" id="lb-canvas"></div></div>' +
+    '<p class="lb-hint">Use + / − para acercar hasta 300 % o deslice para recorrer los detalles.</p>';
+  document.body.append(dialog);
+
+  const lbTitle = dialog.querySelector("#lb-title");
+  const lbPct = dialog.querySelector("#lb-pct");
+  const lbStage = dialog.querySelector("#lb-stage");
+  const lbCanvas = dialog.querySelector("#lb-canvas");
+  let scale = 100;
+  let lastTrigger = null;
+
+  function applyScale(next) {
+    scale = Math.max(100, Math.min(300, next));
+    lbCanvas.style.width = scale + "%";
+    lbPct.textContent = scale + " %";
+  }
+
+  function openFigure(fig, trigger) {
+    const media = fig.querySelector(".figure-media svg, .figure-media img, #series-chart svg, svg.cover-chart");
+    if (!media) return;
+    lastTrigger = trigger || null;
+    const heading = fig.querySelector("h2, h3");
+    lbTitle.textContent = heading ? heading.textContent.trim() : "Figura ampliada";
+    const clone = media.cloneNode(true);
+    if (clone.tagName.toLowerCase() === "svg") {
+      clone.removeAttribute("tabindex");
+      clone.style.width = "100%";
+      clone.style.height = "auto";
+    } else if (clone.tagName.toLowerCase() === "img") {
+      clone.style.width = "100%";
+      clone.style.height = "auto";
+    }
+    lbCanvas.replaceChildren(clone);
+    applyScale(window.matchMedia("(max-width: 700px)").matches ? 150 : 100);
+    if (typeof dialog.showModal === "function") dialog.showModal();
+    else dialog.setAttribute("open", "");
+    lbStage.scrollTo(0, 0);
+  }
+
+  function closeLightbox() {
+    if (dialog.open && typeof dialog.close === "function") dialog.close();
+    else dialog.removeAttribute("open");
+    if (lastTrigger && lastTrigger.isConnected) lastTrigger.focus();
+  }
+
+  dialog.addEventListener("click", event => {
+    const btn = event.target.closest("[data-zoom]");
+    if (btn) {
+      const action = btn.dataset.zoom;
+      if (action === "in") applyScale(scale + 50);
+      else if (action === "out") applyScale(scale - 50);
+      else if (action === "reset") applyScale(100);
+      else if (action === "close") closeLightbox();
+      return;
+    }
+    if (event.target === dialog) closeLightbox();
+  });
+
+  dialog.addEventListener("keydown", event => {
+    if (event.key === "+" || event.key === "=") { event.preventDefault(); applyScale(scale + 50); }
+    else if (event.key === "-") { event.preventDefault(); applyScale(scale - 50); }
+    else if (event.key === "0") { event.preventDefault(); applyScale(100); }
+  });
+
+  lbStage.addEventListener("dblclick", () => applyScale(scale > 100 ? 100 : 200));
+
+  for (const fig of figures) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "fig-zoom-btn";
+    const titleText = fig.querySelector("h2, h3")?.textContent?.trim() || "figura";
+    btn.innerHTML = '<span aria-hidden="true">⤢</span> Ampliar con zoom';
+    btn.setAttribute("aria-label", "Ampliar con zoom: " + titleText);
+    btn.addEventListener("click", () => openFigure(fig, btn));
+
+    const mediaWrap = fig.querySelector(".figure-media") || fig.querySelector("#series-chart") || fig.querySelector("svg.cover-chart");
+    if (mediaWrap) {
+      const bar = document.createElement("div");
+      bar.className = "fig-zoom-bar";
+      bar.append(btn);
+      mediaWrap.after(bar);
+    }
+  }
+})();
+
+/* Indicador discreto de desplazamiento horizontal en tablas anchas */
+for (const box of document.querySelectorAll(".table-scroll")) {
+  box.setAttribute("tabindex", "0");
+}

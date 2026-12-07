@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-07T13:57:49.480Z",
-  "baseURL": "http://127.0.0.1:46365/enahp-seniat-2036/",
-  "renders": 45,
+  "timestamp": "2026-12-07T14:13:45.239Z",
+  "baseURL": "http://127.0.0.1:42241/enahp-seniat-2036/",
+  "renders": 90,
   "consoleErrors": [],
   "pageErrors": [],
   "failedLocalRequests": [],
@@ -12,22 +12,22 @@
   "axeResults": [
     {
       "route": "index.html",
-      "passes": 25,
+      "passes": 26,
       "violations": []
     },
     {
       "route": "capitulos/02.html",
-      "passes": 27,
+      "passes": 30,
       "violations": []
     },
     {
       "route": "capitulos/07.html",
-      "passes": 28,
+      "passes": 30,
       "violations": []
     },
     {
       "route": "datos.html",
-      "passes": 31,
+      "passes": 32,
       "violations": []
     },
     {
@@ -50,7 +50,8 @@
     "atlas": "PASS (18 series, 304 observaciones, teclado, 4 descargas y filtros temáticos)",
     "search": "PASS (3 resultados para \"discrepancias\")",
     "interview": "PASS (deep-link 13:32, salto por capítulo 17:04, embed youtube-nocookie)",
-    "keyboard": "PASS (skip link enfocado con Tab)"
+    "keyboard": "PASS (skip link enfocado con Tab)",
+    "mobileAndLightbox": "PASS (índice móvil colapsable + visor fullscreen 150%-200% en diagramas y gráficas)"
   },
   "screenshots": [
     "portada-1440.png",
@@ -66,8 +67,14 @@
     "cap10-inversion-1440.png",
     "portada-768.png",
     "cap07-fiscal-asesor-768.png",
+    "portada-430.png",
     "portada-390.png",
     "explorador-390.png",
-    "cap07-fiscal-asesor-390.png"
+    "cap07-fiscal-asesor-390.png",
+    "portada-360.png",
+    "portada-320.png",
+    "explorador-320.png",
+    "cap07-fiscal-asesor-320.png",
+    "lightbox-zoom-390.png"
   ]
 }

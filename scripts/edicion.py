@@ -17,19 +17,37 @@ NAV = [
 ]
 
 
+SITE_URL = "https://mmorfe-engineer.github.io/enahp-seniat-2036/"
+OG_IMAGE = SITE_URL + "assets/og-seniat-2036.png"
+
+
 def shell(body, name, title, description, additional=""):
     prefix = "../" if "/" in name else ""
+    canonical = SITE_URL + ("" if name == "index.html" else name)
+    full_title = f"{title} | SENIAT 2036"
     nav = "".join('<a' + (' aria-current="page"' if name == url else '') +
                   f' href="{prefix}{url}">{label}</a>' for label, url in NAV)
     return f'''<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} | SENIAT 2036</title><meta name="description" content="{escape(description, quote=True)}">
-<meta name="theme-color" content="#F9F8F4"><link rel="stylesheet" href="{prefix}assets/site.css">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{escape(full_title)}</title><meta name="description" content="{escape(description, quote=True)}">
+<meta name="theme-color" content="#F9F8F4"><link rel="canonical" href="{escape(canonical, quote=True)}">
+<meta property="og:type" content="{'website' if name == 'index.html' else 'article'}">
+<meta property="og:locale" content="es_VE"><meta property="og:site_name" content="ENAHP–IUT | SENIAT 2036">
+<meta property="og:title" content="{escape(full_title, quote=True)}">
+<meta property="og:description" content="{escape(description, quote=True)}">
+<meta property="og:url" content="{escape(canonical, quote=True)}">
+<meta property="og:image" content="{OG_IMAGE}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ENAHP–IUT | SENIAT 2036 — La nueva arquitectura tributaria y aduanera de Venezuela">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(full_title, quote=True)}">
+<meta name="twitter:description" content="{escape(description, quote=True)}"><meta name="twitter:image" content="{OG_IMAGE}">
+<link rel="preload" href="{prefix}assets/tipos/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{prefix}assets/tipos/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{prefix}assets/site.css">
 {additional}<script defer src="{prefix}assets/site.js"></script></head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="wrap masthead">
-<a class="mast-identity" href="{prefix}index.html"><img class="enahp" src="{prefix}assets/enahp.webp" alt="ENAHP–IUT"><span>SENIAT <i>2036</i><small>Investigación en ciencias fiscales</small></span></a>
-<div class="partner-logos"><img src="{prefix}assets/seniat.webp" alt="SENIAT"><img src="{prefix}assets/venezuela-renace.jpg" alt="Venezuela Renace"></div></div>
+<a class="mast-identity" href="{prefix}index.html"><img class="enahp" src="{prefix}assets/enahp.webp" alt="ENAHP–IUT" width="99" height="50" decoding="async"><span>SENIAT <i>2036</i><small>Investigación en ciencias fiscales</small></span></a>
+<div class="partner-logos"><img src="{prefix}assets/seniat.webp" alt="SENIAT" width="62" height="56" decoding="async"><img src="{prefix}assets/venezuela-renace.jpg" alt="Venezuela Renace" width="83" height="56" decoding="async"></div></div>
 <div class="nav-rule"><nav class="wrap topnav" aria-label="Navegación principal">{nav}<a class="nav-search" href="{prefix}buscar.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.2"/><path d="m15 15 6 6"/></svg>Buscar</a></nav></div></header>
 {body}
 <footer class="footer"><div class="wrap"><div class="footgrid"><div><strong class="footbrand">SENIAT <i>2036</i></strong><p>Investigación académica en ciencias fiscales</p></div>

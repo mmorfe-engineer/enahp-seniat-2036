@@ -49,7 +49,7 @@
 .atlas-metrics div + div { border-left: 1px solid #c6ccd4; padding-left: .8rem; }
 .atlas-metrics small, .atlas-metrics span { display: block; font-size: .84rem; color: #465369; line-height: 1.4; }
 .atlas-metrics strong { display: block; color: #27336b; font: 550 clamp(1.4rem, 3vw, 2.5rem)/1.2 "Source Serif 4", Georgia, serif; margin-block: .15rem; }
-#series-chart svg { display: block; width: 100%; max-width: 100%; height: auto; overflow: visible; }
+#series-chart svg { display: block; width: 100%; max-width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
 #series-chart .axis-label { font: 12px "Source Sans 3", system-ui, sans-serif; fill: #465369; }
 #series-chart .grid { stroke: #d6dbe1; }
 #series-chart .zero { stroke: #667587; }
@@ -81,7 +81,7 @@
 .atlas-categories { display: flex; flex-wrap: wrap; gap: .38rem; margin-bottom: 1rem; }
 .cat-pill {
   border: 1px solid #c6ccd4; background: #ffffff; color: #17243a;
-  font-size: .8rem; font-weight: 650; padding: .28rem .58rem; cursor: pointer;
+  font-size: .84rem; font-weight: 650; padding: .42rem .72rem; min-height: 40px; cursor: pointer;
 }
 .cat-pill:hover, .cat-pill[aria-pressed="true"] {
   border-color: #27336b; background: #27336b; color: #ffffff;
@@ -115,16 +115,21 @@
 }
 @media (max-width: 540px) {
   .atlas-intro { grid-template-columns: 1fr; gap: 1rem; padding-bottom: 1.4rem; }
+  .atlas-intro h1 { font-size: clamp(2rem, 8.8vw, 3rem); }
   .atlas-intro aside { display: flex; gap: .4rem; align-items: baseline; border: none; padding: 0; flex-wrap: wrap; }
   .atlas-intro aside strong { font-size: 1.4rem; }
   .atlas-intro aside p { margin: 0; }
   .atlas-intro aside br { display: none; }
   .atlas-intro aside br:after { content: " · "; }
   .atlas-controls { display: block; }
+  .atlas-controls select { min-height: 44px; font-size: 16px; padding: .6rem .5rem; }
+  .cat-pill { min-height: 44px; font-size: .88rem; }
   .atlas-controls fieldset { margin-top: .8rem; }
-  .atlas-metrics { gap: .35rem; }
-  .atlas-metrics div + div { padding-left: .42rem; }
-  .atlas-metrics small, .atlas-metrics span { font-size: .78rem; }
+  .atlas-metrics { grid-template-columns: repeat(2, minmax(0,1fr)); gap: .6rem; }
+  .atlas-metrics div:nth-child(3) { grid-column: 1 / -1; border-left: 0; border-top: 1px solid #c6ccd4; padding: .5rem 0 0; }
+  .atlas-metrics div + div { padding-left: .5rem; }
+  .atlas-metrics small, .atlas-metrics span { font-size: .8rem; }
+  .atlas-downloads a { min-height: 44px; display: inline-flex; align-items: center; }
 }
 @media print {
   .atlas-intro, .atlas-layout { display: block; }
