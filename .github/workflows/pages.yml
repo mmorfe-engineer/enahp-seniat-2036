@@ -44,7 +44,7 @@ jobs:
           python3 tests/check.py
 
       - name: Instalar Chromium para pruebas automatizadas
-        run: npx playwright-core install chromium
+        run: npx playwright-core install --with-deps chromium
 
       - name: Ejecutar pruebas de navegador y accesibilidad WCAG AA
         run: node tests/navegador.mjs

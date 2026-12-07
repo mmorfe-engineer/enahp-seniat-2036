@@ -1,66 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="410" viewBox="0 0 860 410" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="442" viewBox="0 0 860 442" role="img" aria-labelledby="t d">
 <title id="t">Arquitectura conceptual de bases de datos y detección de discrepancias</title>
 <desc id="d">Tres estratos analíticos para pasar de registros dispersos a una pregunta verificable ante el contribuyente.</desc>
 <defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
-<rect width="860" height="410" fill="#FFFFFF"/>
+<rect width="860" height="442" fill="#FFFFFF"/>
 <rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
 <text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">ARQUITECTURA DE INFORMACIÓN · MODELO ANALÍTICO POR ESTRATOS</text>
 <line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
-<rect x="28" y="60" width="804" height="92" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
-<rect x="28" y="60" width="168" height="92" fill="#27336B"/>
-<text x="44" y="90" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#ECC64A">ESTRATO 1</text>
-<text x="44" y="110" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Fuentes de</text>
-<text x="44" y="128" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">registro dispersas</text>
-<rect x="212" y="74" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="224" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Declaraciones tributarias</text>
-<text x="224" y="114" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">IVA, ISLR, facturas</text>
-<text x="224" y="129" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">emitidas</text>
-<rect x="416" y="74" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="428" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Movimientos financieros</text>
-<text x="428" y="114" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Puntos de venta, pago</text>
-<text x="428" y="129" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">móvil, abonos</text>
-<rect x="620" y="74" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="632" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Registros institucionales</text>
-<text x="632" y="114" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">RIF, SAREN y datos de</text>
-<text x="632" y="129" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">titularidad</text>
-<line x1="514" y1="152" x2="514" y2="167" stroke="#27336B" stroke-width="2" marker-end="url(#arr-muted)"/>
-<rect x="28" y="168" width="804" height="92" fill="#EAF5F6" stroke="#C6CCD4" stroke-width="1"/>
-<rect x="28" y="168" width="168" height="92" fill="#167883"/>
-<text x="44" y="198" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#ECC64A">ESTRATO 2</text>
-<text x="44" y="218" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Normalización y</text>
-<text x="44" y="236" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">contraste</text>
-<text x="44" y="254" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">analítico</text>
-<rect x="212" y="182" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="224" y="204" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Identificación de titular</text>
-<text x="224" y="222" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Separa cuenta personal y</text>
-<text x="224" y="237" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">jurídica</text>
-<rect x="416" y="182" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="428" y="204" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Alineación de período</text>
-<text x="428" y="222" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Vincula fecha de cobro y</text>
-<text x="428" y="237" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">devengo</text>
-<rect x="620" y="182" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="632" y="204" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Clasificación económica</text>
-<text x="632" y="222" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Venta gravada vs préstamo</text>
-<text x="632" y="237" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">o traspaso</text>
-<line x1="514" y1="260" x2="514" y2="275" stroke="#167883" stroke-width="2" marker-end="url(#arr-muted)"/>
-<rect x="28" y="276" width="804" height="92" fill="#FDF0F2" stroke="#C6CCD4" stroke-width="1"/>
-<rect x="28" y="276" width="168" height="92" fill="#B72038"/>
-<text x="44" y="306" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#ECC64A">ESTRATO 3</text>
-<text x="44" y="326" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Pregunta</text>
-<text x="44" y="344" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">verificable y</text>
-<text x="44" y="362" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">documentación</text>
-<rect x="212" y="290" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="224" y="312" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Hipótesis acotada</text>
-<text x="224" y="330" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Precisa la diferencia</text>
-<text x="224" y="345" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">observada</text>
-<rect x="416" y="290" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="428" y="312" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Diálogo institucional</text>
-<text x="428" y="330" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Solicita explicación y</text>
-<text x="428" y="345" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">soporte</text>
-<rect x="620" y="290" width="192" height="64" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
-<text x="632" y="312" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#17243A">Registro de cierre</text>
-<text x="632" y="330" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Aclaración aceptada o</text>
-<text x="632" y="345" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">rectificación</text>
-<line x1="28" y1="374" x2="832" y2="374" stroke="#C6CCD4" stroke-width="1"/>
-<text x="28" y="392" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Elaboración académica ENAHP–IUT (01:50, 20:10, 20:39) · Modelo conceptual, no arquitectura de software en producción.</text>
+<rect x="28" y="58" width="804" height="104" fill="#EEF1F8" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="58" width="174" height="104" fill="#27336B"/>
+<text x="42" y="84" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#ECC64A">ESTRATO 1</text>
+<text x="42" y="104" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Fuentes de</text>
+<text x="42" y="121" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">registro dispersas</text>
+<rect x="216" y="74" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="228" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Declaraciones tributarias</text>
+<text x="228" y="115" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">IVA, ISLR, facturas</text>
+<text x="228" y="130" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">emitidas</text>
+<rect x="418" y="74" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="430" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Movimientos financieros</text>
+<text x="430" y="115" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Puntos de venta, pago</text>
+<text x="430" y="130" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">móvil, abonos</text>
+<rect x="620" y="74" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="632" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Registros institucionales</text>
+<text x="632" y="115" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">RIF, SAREN y datos de</text>
+<text x="632" y="130" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">titularidad</text>
+<line x1="514" y1="162" x2="514" y2="176" stroke="#27336B" stroke-width="2" marker-end="url(#arr-muted)"/>
+<rect x="28" y="178" width="804" height="104" fill="#EAF5F6" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="178" width="174" height="104" fill="#167883"/>
+<text x="42" y="204" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#ECC64A">ESTRATO 2</text>
+<text x="42" y="224" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Normalización y</text>
+<text x="42" y="241" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">contraste</text>
+<text x="42" y="258" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">analítico</text>
+<rect x="216" y="194" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="228" y="216" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Identificación de titular</text>
+<text x="228" y="235" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Separa cuenta personal y</text>
+<text x="228" y="250" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">jurídica</text>
+<rect x="418" y="194" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="430" y="216" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Alineación de período</text>
+<text x="430" y="235" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Vincula fecha de cobro y</text>
+<text x="430" y="250" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">devengo</text>
+<rect x="620" y="194" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="632" y="216" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Clasificación económica</text>
+<text x="632" y="235" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Venta gravada vs préstamo</text>
+<text x="632" y="250" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">o traspaso</text>
+<line x1="514" y1="282" x2="514" y2="296" stroke="#167883" stroke-width="2" marker-end="url(#arr-muted)"/>
+<rect x="28" y="298" width="804" height="104" fill="#FDF0F2" stroke="#C6CCD4" stroke-width="1"/>
+<rect x="28" y="298" width="174" height="104" fill="#B72038"/>
+<text x="42" y="324" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#ECC64A">ESTRATO 3</text>
+<text x="42" y="344" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Pregunta</text>
+<text x="42" y="361" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">verificable y</text>
+<text x="42" y="378" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">documentación</text>
+<rect x="216" y="314" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="228" y="336" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Hipótesis acotada</text>
+<text x="228" y="355" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Precisa la diferencia</text>
+<text x="228" y="370" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">observada</text>
+<rect x="418" y="314" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="430" y="336" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Diálogo institucional</text>
+<text x="430" y="355" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Solicita explicación y</text>
+<text x="430" y="370" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">soporte</text>
+<rect x="620" y="314" width="190" height="72" fill="#FFFFFF" stroke="#C6CCD4" stroke-width="1"/>
+<text x="632" y="336" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Registro de cierre</text>
+<text x="632" y="355" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Aclaración aceptada o</text>
+<text x="632" y="370" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">rectificación</text>
+<line x1="28" y1="406" x2="832" y2="406" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="424" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Elaboración académica ENAHP–IUT (01:50, 20:10, 20:39) · Modelo conceptual, no arquitectura de software en producción.</text>
 </svg>

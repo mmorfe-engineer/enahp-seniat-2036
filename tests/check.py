@@ -132,7 +132,18 @@ def main():
             assert f.suffix.lower() not in forbidden_ext, f"Archivo prohibido en site/: {f}"
             assert "FUENTES_PRIVADAS" not in f.as_posix(), f"Ruta privada en site/: {f}"
 
-    # 8. Cotejo contra fuentes privadas si el directorio hermano está presente
+    # 8. Controles de regresión Adenda R3.1 (OBS-07, OBS-08, OBS-09)
+    cap01_html = (SITE / "capitulos/01.html").read_text(encoding="utf-8")
+    assert "La conductora de Noticias Venevisión" not in cap01_html, "Regresión OBS-07 en Cap. 01"
+    cap10_html = (SITE / "capitulos/10.html").read_text(encoding="utf-8")
+    assert "El desempeño puede evaluarse con un caso documentado" not in cap10_html, "Regresión OBS-09 en Cap. 10"
+    assert "Una agenda formativa con criterios de desempeño" not in cap10_html, "Regresión OBS-09 mancheta en Cap. 10"
+    assert "El fortalecimiento institucional exige nuevas competencias profesionales" in cap10_html, "Falta mancheta OBS-09 en Cap. 10"
+    fig12_svg = (SITE / "assets/figuras/12-discrepancias.svg").read_text(encoding="utf-8")
+    assert "Orientación metodológica para el PNF" in fig12_svg, "Falta ajuste OBS-08 en 12-discrepancias.svg"
+    assert "Criterio metodológico del PNF" not in fig12_svg, "Regresión OBS-08 en 12-discrepancias.svg"
+
+    # 9. Cotejo contra fuentes privadas si el directorio hermano está presente
     transcript = CONTEXT / "02_FUENTES_PRIVADAS/transcripcion_maniglia.md"
     if transcript.exists():
         t_text = transcript.read_text(encoding="utf-8")

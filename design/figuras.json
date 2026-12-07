@@ -148,11 +148,11 @@
     "capitulo": 8,
     "tipo": "Árbol de decisión analítico",
     "titulo": "Gestión de discrepancias y alcance de «libros claros»",
-    "descripcion": "Distingue las posibles causas económicas de una diferencia entre ventas declaradas y flujos financieros antes de determinar si procede aclaración documental o acta sustitutiva.",
-    "lectura": "Parte del contraste entre facturación/declaración y movimientos en cuentas, bifurca tres escenarios económicos posibles y sitúa la sanción como última instancia según lo declarado por el entrevistado.",
+    "descripcion": "Distingue los escenarios analíticos posibles ante una diferencia entre ventas declaradas y flujos financieros, diferenciando aclaración documental, posible rectificación y última instancia sancionatoria conforme a la normativa vigente.",
+    "lectura": "Parte del contraste entre ventas declaradas y movimientos financieros, clasifica tres escenarios analíticos no automáticos e incorpora una orientación metodológica para el PNF.",
     "implicacion": "Evita equiparar automáticamente cualquier abono bancario con un ingreso gravable omitido y fortalece el rigor probatorio del funcionario.",
     "fuente": "Interpretación académica a partir de la entrevista al Ing. Román Maniglia (02/12/2026, 20:10, 20:39 y 20:52).",
-    "naturaleza": "Interpretación académica de las declaraciones (no constituye protocolo normativo vinculante).",
+    "naturaleza": "Orientación analítica e interpretación académica (no constituye resolución automática ni procedimiento vinculante).",
     "alt": "Flujo analítico que contrasta ventas declaradas y flujos financieros, distingue venta gravada, movimiento no gravable y error de declaración, y conduce a aclaración o acta sustitutiva."
   },
   {
@@ -174,9 +174,9 @@
     "capitulo": 10,
     "tipo": "Matriz de competencias profesionales",
     "titulo": "Matriz de nueve competencias del nuevo perfil del fiscal asesor",
-    "descripcion": "Agrupa las nueve áreas de formación recomendadas por la ENAHP–IUT en tres dominios operativos —analítico-tributario, atención institucional y gobernanza profesional— vinculados a evidencias observables de aprendizaje.",
-    "lectura": "Cada fila integra tres competencias complementarias junto con el producto docente verificable que permitiría evaluarlas en el Programa Nacional de Formación.",
-    "implicacion": "Amplía el perfil técnico tradicional sin sustituir el dominio del derecho tributario ni de la técnica contable.",
+    "descripcion": "Agrupa las nueve áreas de competencia recomendadas por la ENAHP–IUT en tres dominios estratégicos —análisis fiscal y de datos, atención institucional y gobernanza profesional— para el fortalecimiento del perfil del fiscal asesor.",
+    "lectura": "Cada fila integra tres competencias complementarias junto con su eje formativo estratégico para la actualización progresiva del Programa Nacional de Formación.",
+    "implicacion": "Amplía las capacidades analíticas, comunicacionales y éticas del funcionario sin sustituir el dominio del derecho tributario ni de la técnica contable.",
     "fuente": "Propuesta académica de la ENAHP–IUT a partir de la entrevista al Ing. Román Maniglia (02/12/2026, 01:50, 13:32 y 20:10–20:52) y cierre del PNF.",
     "naturaleza": "Recomendación académica de la ENAHP–IUT (no instrucción oficial del SENIAT).",
     "alt": "Matriz de tres dominios y nueve competencias: análisis de datos, competencias tributarias y gestión de información; atención institucional, comunicación y criterio profesional; actualización normativa, ética y confidencialidad, y formación permanente."
@@ -187,12 +187,12 @@
     "capitulo": 10,
     "tipo": "Secuencia pedagógica cíclica",
     "titulo": "Ruta propuesta de fortalecimiento del Programa Nacional de Formación (PNF)",
-    "descripcion": "Estructura en cuatro fases iterativas la actualización curricular recomendada por la ENAHP–IUT para acompañar la evolución del perfil del funcionario fiscal y aduanero.",
-    "lectura": "Las fases conectan el balance del perfil trabajado inicialmente en el PNF con casos integrados de tributación y aduanas, evaluación por productos y retroalimentación curricular continua.",
-    "implicacion": "Convierte la transición anunciada en decisiones concretas de diseño académico, instrumentos de evaluación y actualización docente.",
+    "descripcion": "Estructura en cuatro ejes estratégicos continuos la actualización recomendada por la ENAHP–IUT para adecuar progresivamente el Programa Nacional de Formación a las nuevas modalidades de actuación tributaria y aduanera.",
+    "lectura": "Conecta la revisión del perfil inicial con la profundización en análisis de información e interoperabilidad, el criterio jurídico y atención al contribuyente, y la actualización continua.",
+    "implicacion": "Orienta la evolución institucional del PNF sin establecer instrumentos específicos de evaluación curricular no definidos por los autores.",
     "fuente": "Propuesta formativa de la ENAHP–IUT (Dr. Félix Naranjo Flores y Martin Morfe .°.) a partir de la entrevista al Ing. Román Maniglia (02/12/2026).",
     "naturaleza": "Recomendación académica de la ENAHP–IUT.",
-    "alt": "Ruta en cuatro fases cíclicas: 01 Diagnóstico del perfil inicial, 02 Casos integrados tributarios y aduaneros, 03 Evaluación por evidencias observables y 04 Retroalimentación y formación permanente."
+    "alt": "Cuatro fases estratégicas continuas: 01 Revisión del perfil, 02 Análisis e interoperabilidad, 03 Criterio y atención institucional, y 04 Actualización continua."
   },
   {
     "id": 16,

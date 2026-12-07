@@ -1,7 +1,7 @@
 [
   {
     "mancheta": "El punto de partida es la economía que se quiere formalizar",
-    "introduccion": "La conductora de Noticias Venevisión abre la entrevista con una pregunta de alcance nacional. Tras la presentación de Venezuela Renace ante la Asamblea Nacional, ¿qué puede explicar el responsable del SENIAT sobre las perspectivas de crecimiento? El primer turno pertenece enteramente a la periodista. La respuesta que mejor fija el marco de lectura llega al cierre y se recupera aquí con su minuto de origen.",
+    "introduccion": "Esta investigación contextualiza las declaraciones del superintendente del SENIAT, Ing. Román Maniglia, dentro de las orientaciones del Ejecutivo Nacional —encabezado por la Presidenta Delcy Rodríguez— y del marco económico nacional del Plan Venezuela Renace 2026–2036. Desde esta perspectiva, la ENAHP–IUT examina cómo la evolución de la capacidad fiscal interna y el horizonte de recuperación económica redefinen la gestión tributaria y aduanera del país.",
     "programa": "El programa vincula los incentivos a incorporarse a la economía formal con el acceso a servicios y protección social. En el ámbito fiscal propone ampliar la cobertura, moderar las tasas y fortalecer la administración. El horizonte 2026–2036 permite examinar juntos el cambio institucional anunciado y la trayectoria de los ingresos prevista por el Ejecutivo.",
     "referencia": "Venezuela Renace, párrs. 55 y 61, políticas 1.8 y 2.2–2.3, pp. 25 y 27.",
     "orientacion": "La síntesis de la intervención de la Presidenta Delcy Rodríguez en Consecomercio presenta una carga empresarial elevada y plantea extender la base de contribuyentes como vía para aliviarla.",
@@ -17,7 +17,7 @@
       ]
     ],
     "gestion": "Seguir por separado inscripción, primera declaración, continuidad e ingresos permitiría localizar el punto donde la formalización encuentra mayores obstáculos.",
-    "formacion": "El PNF puede pedir al participante que prepare dos notas sobre la misma proyección, una para un funcionario de registro y otra para un analista presupuestario. Cada nota debe identificar el alcance del indicador.",
+    "formacion": "En el Programa Nacional de Formación conviene fortalecer la lectura crítica de cuentas fiscales para distinguir con precisión registros de contribuyentes, base imponible efectiva e ingresos agregados del Gobierno central.",
     "preguntas": [
       "¿Qué evidencia permitiría distinguir a una empresa recién registrada de una empresa que comenzó a declarar?",
       "¿Cómo puede aumentar el monto nominal de un ingreso mientras disminuye temporalmente su participación en el PIB?"
@@ -94,18 +94,19 @@
       "nota": "Elaboración académica a partir del Plan Venezuela Renace (nov. 2026), tablas 27, 28 y 29, pp. 92–94. Naturaleza: datos históricos (2021–2024), estimación oficial (2025) y proyecciones oficiales (2031 y 2036). El agregado no hidrocarburífero corresponde al Gobierno central y no equivale exclusivamente a la recaudación del SENIAT."
     },
     "conclusiones": [
-      "La entrevista del superintendente se comprende dentro de una arquitectura de cuatro niveles —Ejecutivo Nacional, Plan Venezuela Renace, gestión del SENIAT y lectura académica de la ENAHP–IUT— sin mezclar atribuciones ni jerarquías de evidencia.",
+      "Las declaraciones del superintendente del SENIAT se inscriben en una arquitectura de cuatro planos —Ejecutivo Nacional, Plan Venezuela Renace, política tributaria y aduanera, e interpretación académica de la ENAHP–IUT— sin mezclar atribuciones ni jerarquías de evidencia.",
       "El Plan proyecta un incremento de 4,3 puntos porcentuales del PIB en los ingresos distintos de hidrocarburos entre 2025 (11,1 % estimado) y 2036 (15,4 % proyectado), lo que exige distinguir el desempeño económico agregado del alcance específico de la administración tributaria."
     ],
     "referencias": [
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, 00:00–00:42 y 24:35 (duración total 24:58).",
       "Plan Venezuela Renace, noviembre de 2026: párrs. 55 y 61 (pp. 25 y 27); políticas 1.8, 2.2 y 2.3; tablas 27, 28 y 29 (pp. 92–94).",
       "Orientación presidencial ante Consecomercio, 27/11/2026 (paráfrasis suministrada en el corpus)."
-    ]
+    ],
+    "lectura_academica": "Separa el marco macroeconómico del Gobierno central (tablas 28 y 29) de la gestión específica del SENIAT, evitando atribuir al organismo tributario el total de los ingresos no hidrocarburíferos."
   },
   {
     "mancheta": "El cruce de información empieza por saber qué se está comparando",
-    "introduccion": "Maniglia presenta MODA SENIAT como modernización, digitalización y automatización. Al preguntársele por los bancos y el SAREN, describe una búsqueda de información que permita contrastar movimientos y orientar al contribuyente. La distinción importa para una administración que quiere reducir las barreras de entrada a la economía formal.",
+    "introduccion": "El superintendente del SENIAT, Ing. Román Maniglia, presenta MODA SENIAT como un programa de modernización, digitalización y automatización de todos los procesos tributarios. En el plano de la interoperabilidad con el sistema bancario nacional, el SAREN y otras instituciones, plantea contrastar flujos financieros y declaraciones para orientar al contribuyente y reducir barreras de entrada a la economía formal.",
     "programa": "El programa propone facturación electrónica, seguimiento por redes digitales y fortalecimiento de los mecanismos de fiscalización y cobro. En el Enfoque 4 identifica una integración limitada entre redes de pago y administración tributaria, y describe lo que permitiría un protocolo estandarizado. Esa redacción condicional precisa el grado de avance que puede atribuirse al documento.",
     "referencia": "Venezuela Renace, política 2.3, párr. 61 y Enfoque 4, pp. 27–28.",
     "orientacion": "La síntesis presidencial de agosto vincula la simplificación de trámites y la automatización con la eliminación anunciada de la cartelera fiscal.",
@@ -125,7 +126,7 @@
       ]
     ],
     "gestion": "Una mesa de trabajo entre instituciones podría documentar significado, procedencia y fecha de los campos que se contrastan. Así, el funcionario podría explicar qué observó y qué información adicional necesita.",
-    "formacion": "Proponemos un ejercicio con abonos de distinta naturaleza. El participante debe separar hechos, hipótesis y preguntas al contribuyente, justificando qué datos son pertinentes para cada aclaración.",
+    "formacion": "Desde el fortalecimiento institucional se recomienda profundizar en el análisis de flujos financieros y registros administrativos para diferenciar hechos económicos gravados de movimientos no tributables antes de formular requerimientos al contribuyente.",
     "preguntas": [
       "¿Qué permite afirmar el Plan sobre la integración bancaria y qué depende del anuncio de Maniglia?",
       "¿Un aumento de transacciones digitales permite inferir un aumento equivalente de ventas gravadas?"
@@ -199,12 +200,13 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 00:41, 01:22 y 01:50 (capítulo 00:42–03:18).",
       "Plan Venezuela Renace, noviembre de 2026: política 2.3 (párr. 61, p. 27) y Enfoque 4 (pp. 27–28, Providencia SNAT/2024/000121).",
       "Síntesis presidencial sobre simplificación y automatización, 16/08/2026 (paráfrasis suministrada)."
-    ]
+    ],
+    "lectura_academica": "Distingue la huella digital del sistema de pagos (Enfoque 4) de una integración operativa ya concluida y subraya que un abono bancario no constituye automáticamente una venta gravada."
   },
   {
     "mancheta": "El costo de entrar en la formalidad también se paga en trámites",
-    "introduccion": "Antes de hablar de alícuotas, Maniglia menciona la renovación del RIF y el costo de las máquinas fiscales y sus homologaciones. Su argumento relaciona estos requisitos con la decisión de un comerciante pequeño de formalizarse. Luego identifica los tres instrumentos que se revisaban y el proceso de consulta con los sectores.",
-    "programa": "El programa contempla un sistema tributario simplificado y una modernización de los impuestos sobre valor agregado, renta y propiedad. Esa enumeración se refiere al diseño tributario del Plan. En la entrevista los instrumentos en discusión son COT, IVA e ISLR. La pregunta periodística sobre IGTF y pensiones queda sin una medida particular en la respuesta.",
+    "introduccion": "El Ing. Román Maniglia sitúa la simplificación de trámites —en particular la eliminación del vencimiento periódico del RIF y de la obligatoriedad de las máquinas fiscales— como una condición previa para ampliar la formalidad en pequeños y medianos comercios. En paralelo, identifica la revisión en curso del Código Orgánico Tributario, la Ley del IVA y la Ley del ISLR a partir de mesas de consulta con sectores productivos y profesionales.",
+    "programa": "El Plan Venezuela Renace contempla un sistema tributario simplificado y la modernización de los impuestos sobre valor agregado, renta y propiedad. En el discurso del superintendente, los instrumentos en revisión son el COT, el IVA y el ISLR, sin nuevas alícuotas definidas ni medidas anunciadas respecto al IGTF o a la contribución sobre pensiones.",
     "referencia": "Venezuela Renace, párrs. 55 y 61, políticas 1.8 y 2.2, pp. 25 y 27.",
     "orientacion": "La consulta con sectores productivos forma parte de la orientación resumida tras el encuentro con Fedecámaras. Posteriormente, en Consecomercio, la Presidenta relacionó ampliación de la base y alivio de la carga empresarial.",
     "referencia_orientacion": "Paráfrasis suministradas, Fedecámaras, 08/10/2026 y Consecomercio, 27/11/2026.",
@@ -223,7 +225,7 @@
       ]
     ],
     "gestion": "Una evaluación institucional puede distinguir el ahorro por simplificación documental del efecto de una futura reforma de tasas. El primero requiere medir tiempo y gastos de cumplimiento. El segundo exige conocer la norma y la base a la que se aplicaría.",
-    "formacion": "Un caso del PNF podría pedir al fiscal que explique a un emprendimiento cuáles de sus costos se devengan al adquirir un equipo y cuáles dependen de las ventas, documentando el estatus de cada medida anunciada.",
+    "formacion": "Conviene reforzar en el PNF el análisis diferenciado entre costos fijos de cumplimiento, estructura de bases imponibles y seguimiento riguroso de las reformas normativas.",
     "preguntas": [
       "¿Qué costo puede disminuir al ofrecer otro medio de facturación aunque se mantenga la tasa del impuesto?",
       "¿Qué datos faltan para vincular las nuevas inscripciones con mayores ingresos públicos?"
@@ -313,11 +315,12 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 03:14, 04:16 y 04:42 (capítulo 03:18–06:11).",
       "Plan Venezuela Renace, noviembre de 2026: párrs. 55 y 61, políticas 1.8 y 2.2 (pp. 25 y 27); tablas 27, 28 y 29 (pp. 92–94).",
       "Síntesis presidenciales de Fedecámaras (08/10/2026) y Consecomercio (27/11/2026), paráfrasis suministradas."
-    ]
+    ],
+    "lectura_academica": "Distingue los costos fijos de cumplimiento que enfrentan las pequeñas empresas de las alícuotas legales, y registra las reformas del COT, IVA e ISLR como iniciativas en discusión."
   },
   {
     "mancheta": "Facturar con conectividad intermitente",
-    "introduccion": "La pregunta parte de una jornada comercial interrumpida por fallas eléctricas. Maniglia responde con un anuncio dirigido a pequeños y medianos comerciantes. Presenta SENIAT App como una opción gratuita para facturar y acceder a servicios, condiciona el lanzamiento a la salida de las leyes y menciona la posibilidad de trabajar sin conexión.",
+    "introduccion": "Frente al objetivo de ampliar la base de contribuyentes e incorporar a pequeños y medianos comerciantes —incluyendo las dificultades derivadas de la intermitencia eléctrica—, el Ing. Román Maniglia anuncia SENIAT App como una herramienta gratuita y opcional para facturar y acceder a servicios tributarios. Su puesta en marcha queda condicionada a la aprobación de las reformas legales e incorpora capacidad de operación sin conexión.",
     "programa": "La formalización del pequeño negocio se relaciona con los incentivos previstos en la política 1.8. La política 2.3 aporta el contexto de facturación electrónica y la 1.10 contempla ampliar el acceso a infraestructura digital. Los servicios concretos de SENIAT App se describen en los turnos del entrevistado.",
     "referencia": "Venezuela Renace, párrs. 55–56 y 61, políticas 1.8, 1.10 y 2.3, pp. 25 y 27.",
     "orientacion": "La reducción de trámites y la automatización sintetizadas en agosto proporcionan el marco político general de la discusión sobre acceso a servicios.",
@@ -333,7 +336,7 @@
       ]
     ],
     "gestion": "La institución podría identificar en qué momento se abandona un trámite y diferenciar dificultades de conectividad, de uso y de comprensión fiscal. Esa distinción permitiría orientar mejor la asistencia.",
-    "formacion": "Conviene practicar una explicación breve para un contribuyente que ya usa otro sistema y otra para quien intenta emitir su primera factura cuando pierde conexión. Ambas requieren distinguir la expectativa anunciada del servicio verificable.",
+    "formacion": "Se recomienda incorporar el dominio de los canales digitales de facturación y la orientación técnica diferenciada para contribuyentes con sistemas propios o condiciones limitadas de conectividad.",
     "preguntas": [
       "¿Qué barrera aborda la capacidad de facturar sin conexión y cuál permanece si el equipo carece de energía?",
       "¿Qué evidencia mostraría que el acceso voluntario se tradujo en operaciones completadas?"
@@ -399,11 +402,12 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 06:11, 07:17, 09:00 y 09:03.",
       "Plan Venezuela Renace, noviembre de 2026: políticas 1.8, 1.10 y 2.3 (párrs. 55–56 y 61, pp. 25 y 27).",
       "Síntesis presidencial sobre automatización y reducción de trámites, 16/08/2026 (paráfrasis suministrada)."
-    ]
+    ],
+    "lectura_academica": "Diferencia la gratuidad anunciada del servicio de los costos operativos reales de adopción (equipos, respaldo eléctrico, conectividad y alfabetización digital), sin presentar el anuncio como plataforma desplegada."
   },
   {
     "mancheta": "Una misma actividad puede afrontar cargas de varios niveles",
-    "introduccion": "Una consulta del público sobre cobros municipales desplaza la conversación desde la administración nacional hasta la coordinación territorial. Maniglia plantea acordar la armonización con alcaldes y gobernadores. En el mismo intercambio reconoce que desconoce el origen de una deducción bancaria mencionada por la audiencia.",
+    "introduccion": "La coexistencia de tributos nacionales, estadales y municipales incide directamente sobre la carga que afronta el contribuyente formal. En este plano, el Ing. Román Maniglia plantea mesas de armonización tributaria con alcaldes y gobernadores para alinear el alivio de cargas con el proyecto nacional, y asocia la transición hacia 2027 con libros abiertos y una nueva cultura tributaria pro contribuyente.",
     "programa": "La política 2.2 propone ampliar la cobertura, simplificar instrumentos y mantener tasas moderadas. Sirve para discutir la carga acumulada que observa el contribuyente. El detalle de las mesas con autoridades territoriales procede de la entrevista.",
     "referencia": "Venezuela Renace, párr. 61, política 2.2, p. 27.",
     "orientacion": "La síntesis de octubre recoge la orientación de una reforma consultada y la armonización fiscal al servicio de la producción privada. La de noviembre destaca el alivio de la carga empresarial.",
@@ -414,12 +418,12 @@
         "Dos obligaciones pueden gravar bases diferentes, vencer en fechas distintas y recaer sobre la misma actividad. Sumar sus tasas nominales sin identificar las bases produciría un indicador sin significado económico. Además de los pagos, el comerciante soporta el costo de reunir documentos y atender cada calendario."
       ],
       [
-        "El alcance de empezar de cero",
-        "En 11:05 el entrevistado asocia la expresión del público con abrir los libros y construir una cultura de cumplimiento en 2027. El intercambio no fija una amnistía, un programa de condonación ni una tabla municipal uniforme. En una consulta concreta habría que determinar el concepto del cobro y la autoridad competente antes de orientar al contribuyente."
+        "Alcance de la transición hacia 2027",
+        "En el turno de 11:05, el superintendente vincula la idea de empezar de cero con abrir los libros y construir una nueva cultura tributaria en 2027. Esa orientación no establece una amnistía, un programa de condonación ni una tabla municipal uniforme; ante cualquier consulta específica debe identificarse previamente la autoridad competente y el fundamento de cada cobro."
       ]
     ],
     "gestion": "Una investigación territorial podría comparar actividades equivalentes, identificando para cada obligación autoridad, base, período y gasto de cumplimiento. La entrevista no contiene una serie municipal con esos campos.",
-    "formacion": "Para el PNF resulta pertinente trabajar con un calendario comentado de obligaciones. El participante debe detectar si dos pagos corresponden al mismo concepto antes de proponer una explicación al comerciante.",
+    "formacion": "El PNF puede fortalecer la comprensión de competencias tributarias nacionales, estadales y municipales para orientar con rigor sobre concurrencia de obligaciones y autoridades competentes.",
     "preguntas": [
       "¿Qué información permite comparar cargas municipales cuando las bases difieren?",
       "¿Cómo orientaría el fiscal a una persona que observa una deducción bancaria cuyo concepto se desconoce?"
@@ -478,11 +482,12 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 09:28, 09:57, 11:00 y 11:05.",
       "Plan Venezuela Renace, noviembre de 2026: política 2.2 (párr. 61, p. 27).",
       "Síntesis presidenciales ante Fedecámaras (08/10/2026) y Consecomercio (27/11/2026), paráfrasis suministradas."
-    ]
+    ],
+    "lectura_academica": "Advierte que no deben sumarse alícuotas territoriales con bases imponibles distintas y precisa que la concertación con alcaldías y gobernaciones es una orientación anunciada, no una tabla municipal vigente."
   },
   {
     "mancheta": "Tres preguntas monetarias requieren tres medidas distintas",
-    "introduccion": "La conductora reúne los cobros expresados en euros, la brecha entre referencias cambiarias y la reposición de inventarios. Maniglia menciona la estabilización y anuncia una actualización de la unidad tributaria en el marco de un nuevo COT. Es necesario seguir el objeto de cada pregunta para interpretar las cifras que aparecen en la respuesta.",
+    "introduccion": "La referencia de cobros en euros, la brecha cambiaria y la reposición de inventarios plantean tensiones concretas en la valoración de las obligaciones fiscales. Frente a esta realidad monetaria, el Ing. Román Maniglia remite a la trayectoria de estabilización prevista en el Plan Venezuela Renace y anuncia la actualización de la unidad tributaria en el marco del nuevo Código Orgánico Tributario.",
     "programa": "En la fase de normalización el Plan prevé un régimen cambiario claro y unificado. La tabla 27 ofrece una trayectoria de inflación anual de cierre. El texto programático y esa serie sirven para contextualizar la previsibilidad de las obligaciones nominales.",
     "referencia": "Venezuela Renace, párr. 79, p. 33 y tabla 27, p. 92.",
     "orientacion": "Maniglia atribuye a la Presidenta una exposición sobre inflación y estabilización. La entrevista es la fuente de esa referencia indirecta.",
@@ -490,11 +495,11 @@
     "analisis": [
       [
         "Precios, cambio y capacidad de reposición",
-        "La inflación mide la variación de un nivel de precios a lo largo del tiempo. Una brecha cambiaria compara referencias de cambio, generalmente para un mismo momento. Cuando una empresa cobra en bolívares y repone su mercancía con otra referencia puede enfrentar dificultades de caja aun si conoce sus ventas nominales. La pregunta describe esa situación sin aportar cotizaciones que permitan medirla."
+        "La inflación mide la variación de un nivel de precios a lo largo del tiempo. Una brecha cambiaria compara referencias de cambio, generalmente para un mismo momento. Cuando una empresa cobra en bolívares y repone su mercancía con otra referencia puede enfrentar dificultades de caja aun si conoce sus ventas nominales; el corpus describe esta tensión sin aportar series cambiarias que permitan cuantificarla."
       ],
       [
         "Por qué el 3,7 % no entra en la gráfica",
-        "En el turno de 11:54 se mencionan inflación, una brecha y porcentajes de enero y del momento de la entrevista. La atribución de cada cifra, su frecuencia y su base de comparación quedan ambiguas. Por eso el gráfico utiliza exclusivamente la serie identificada como inflación anual de cierre del Plan. Convertir el 3,7 % en un dato anual o una observación de brecha introduciría una clasificación que la evidencia no resuelve."
+        "En el turno de 11:54 se mencionan inflación, una brecha y porcentajes de enero y del cierre reciente. La atribución de cada cifra, su frecuencia y su base de comparación quedan ambiguas. Por eso el gráfico utiliza exclusivamente la serie identificada como inflación anual de cierre del Plan. Convertir el 3,7 % en un dato anual o una observación de brecha introduciría una clasificación que la evidencia no resuelve."
       ],
       [
         "Una unidad de cuenta requiere una regla",
@@ -502,7 +507,7 @@
       ]
     ],
     "gestion": "Al responder una consulta, el personal podría registrar por separado la moneda de pago, la referencia de valoración y el período de la obligación. Esa práctica ayuda a reconocer qué parte de la consulta exige información normativa adicional.",
-    "formacion": "El participante puede clasificar una cifra como variación de precios, diferencial cambiario o escala de cuenta y explicar qué información falta cuando la fuente mezcla esas referencias.",
+    "formacion": "Se recomienda fortalecer la alfabetización monetaria y fiscal para distinguir variaciones de precios, diferenciales cambiarios y unidades legales de cuenta al interpretar obligaciones tributarias.",
     "preguntas": [
       "¿Qué observaciones y fechas permitirían cuantificar una brecha cambiaria?",
       "¿Por qué una proyección de inflación anual resulta insuficiente para calcular el futuro valor de la unidad tributaria?"
@@ -561,35 +566,36 @@
     "referencias": [
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 11:21, 11:54, 12:53 y 12:54 (capítulo 11:28–13:29).",
       "Plan Venezuela Renace, noviembre de 2026: párr. 79 (p. 33) y tabla 27 (p. 92, línea 2443)."
-    ]
+    ],
+    "lectura_academica": "Mantiene separadas inflación anual (Tabla 27), brecha cambiaria (sin serie comparable en el corpus) y Unidad Tributaria (en revisión normativa), excluyendo de los gráficos la mención ambigua de 3,7 %."
   },
   {
     "mancheta": "Del fiscal de campo al fiscal asesor",
-    "introduccion": "Una pregunta sobre recaudación desemboca en el núcleo institucional de esta investigación y del cierre del Programa Nacional de Formación (PNF) planteado por el Dr. Félix Naranjo Flores, Director General de la ENAHP–IUT. Concebido inicialmente hace aproximadamente tres meses con un fuerte componente de actuación de campo —perfil trabajado junto al profesor Miguel Ortiz—, el PNF debe situar ahora a sus participantes frente a la orientación anunciada por el Ing. Román Maniglia: un fiscal que asesora desde el SENIAT apoyado en interoperabilidad, bases de datos y atención institucional.",
+    "introduccion": "La evolución de la recaudación y el sentido del control tributario constituyen el núcleo institucional de esta investigación y del cierre del Programa Nacional de Formación (PNF) planteado por el Dr. Félix Naranjo Flores, Director General de la ENAHP–IUT. Concebido inicialmente hace aproximadamente tres meses con un fuerte componente de actuación de campo —perfil trabajado junto al profesor Miguel Ortiz—, el PNF enfrenta ahora la orientación anunciada por el Ing. Román Maniglia: un fiscal que asesora desde el SENIAT apoyado en interoperabilidad, bases de datos y atención institucional.",
     "programa": "El Plan combina digitalización, seguimiento de la actividad y fortalecimiento de la fiscalización y el cobro. El Enfoque 4 analiza el potencial de contrastar pagos con declaraciones. Esa orientación es compatible con una atención apoyada en información. La entrevista aporta la descripción del trabajo de asesoramiento en sede. El cambio del modo de atención no acredita una derogación de facultades legales.",
     "referencia": "Venezuela Renace, párr. 61, política 2.3 y Enfoque 4, pp. 27–28.",
     "orientacion": "Al explicar la cultura de pago, Maniglia atribuye a la Presidenta un criterio de justicia en la contribución. Se trata de una referencia indirecta de su respuesta, contextualizada por la síntesis presidencial sobre alivio de cargas.",
     "referencia_orientacion": "Entrevista, 15:43 y paráfrasis suministrada, Consecomercio, 27/11/2026.",
     "analisis": [
       [
-        "La información cambia la primera pregunta",
-        "En la explicación de 13:32, mezclar cuentas personales y del negocio dificulta identificar qué representa cada ingreso. Un fiscal asesor necesita reconstruir el hecho económico antes de sacar conclusiones. La distinción entre titular de la cuenta, origen del movimiento, comprobante y período permite formular preguntas más precisas y reduce el riesgo de exigir dos explicaciones para la misma operación."
+        "La información cambia el punto de partida",
+        "En la explicación de 13:32, mezclar cuentas personales y del negocio dificulta identificar qué representa cada ingreso. Un fiscal asesor necesita reconstruir el hecho económico antes de sacar conclusiones. La distinción entre titular de la cuenta, origen del movimiento, comprobante y período permite formular requerimientos precisos y reduce el riesgo de exigir dos explicaciones para la misma operación."
       ],
       [
         "El contribuyente como interlocutor",
-        "En una visita de campo el funcionario puede preguntar a quien atiende el establecimiento qué ocurrió con una venta. En una consulta apoyada en registros, esa información contextual debe recuperarse por otra vía. La tarea profesional consiste en identificar la diferencia observada, escuchar la explicación y dejar constancia de qué documento permite sostenerla. La entrevista no establece un canal obligatorio ni un procedimiento de notificación."
+        "En una visita de campo el funcionario puede verificar directamente en el establecimiento qué ocurrió con una venta. En una atención apoyada en registros, esa información contextual debe recuperarse mediante diálogo técnico documentado. La tarea profesional consiste en identificar la diferencia observada, escuchar la explicación y valorar el soporte documental pertinente, sin que la orientación anunciada sustituya los procedimientos legalmente previstos."
       ],
       [
         "Qué dice la recaudación sobre la confianza",
-        "Maniglia asocia el crecimiento de los últimos cuatro meses con confianza y formalización. Reporta 1.400 millones al cierre de noviembre. La transcripción no identifica la moneda ni proporciona cuatro valores comparables, por lo que no cabe construir una serie ni estimar el efecto causal de la orientación. El saldo primario del sector público presentado más abajo pertenece a otro ámbito, el de los ingresos y gastos públicos antes de intereses."
+        "El Ing. Román Maniglia asocia el crecimiento de los últimos cuatro meses con confianza y formalización, y reporta 1.400 millones al cierre de noviembre. La transcripción no identifica la moneda ni proporciona cuatro valores comparables, por lo que no cabe construir una serie ni estimar un efecto causal. El saldo primario del sector público presentado más abajo pertenece a otro ámbito: el balance agregado de ingresos y gastos públicos antes de intereses."
       ],
       [
         "Del Tesoro a los servicios públicos",
-        "Al preguntársele por el destino del dinero, el superintendente menciona el Tesoro Nacional y funciones de gasto que incluyen servicios y reconstrucción. Su ejemplo del condominio ilustra un problema de contribución colectiva. La trazabilidad de un gasto específico requeriría partidas y ejecución presupuestaria. La relación general expuesta en televisión no permite seguir el destino individual de un pago."
+        "Respecto al destino de los recursos recaudados, el superintendente señala su ingreso a la cuenta del Tesoro Nacional y su asignación hacia funciones de gasto público que incluyen servicios esenciales, infraestructura y reconstrucción del Plan Venezuela Renace. Su analogía del condominio ilustra un problema de contribución colectiva, pero la trazabilidad específica de cada partida exige registros oficiales de ejecución presupuestaria."
       ]
     ],
     "gestion": "Proponemos evaluar la calidad de una atención a partir de la pregunta formulada, la pertinencia del soporte solicitado y la claridad de la respuesta. También conviene distinguir una discrepancia aclarada de una rectificación realizada y de un expediente que requiera revisión posterior.",
-    "formacion": "El PNF puede trabajar con un caso que combine ventas y transferencias personales. El participante documenta la hipótesis inicial, escucha una explicación alternativa y redacta una orientación comprensible. La evaluación considera criterio tributario, lectura de datos y trato institucional, además de la justificación de cualquier gestión posterior.",
+    "formacion": "La transformación del perfil exige integrar análisis de información financiera y tributaria, criterio jurídico, comunicación institucional y ética en el manejo confidencial de datos para acompañar la transición hacia el fiscal asesor.",
     "preguntas": [
       "¿Qué soporte permitiría distinguir una venta de un traspaso entre cuentas del mismo titular?",
       "¿Cómo documentaría el fiscal una discrepancia que queda explicada sin rectificación?",
@@ -672,11 +678,12 @@
       "Plan Venezuela Renace, noviembre de 2026: política 2.3 (párr. 61, p. 27), Enfoque 4 (pp. 27–28) y tabla 28 (p. 93, línea 2490).",
       "Planteamiento institucional del Dr. Félix Naranjo Flores para el cierre del PNF (ENAHP–IUT) y referencia al perfil fiscal trabajado con el profesor Miguel Ortiz.",
       "Síntesis presidencial ante Consecomercio, 27/11/2026 (paráfrasis suministrada)."
-    ]
+    ],
+    "lectura_academica": "Examina el giro operativo hacia el fiscal asesor sin afirmar derogación legal de facultades de fiscalización, y excluye de graficación la mención de 1.400 millones por carecer de unidad monetaria en la transcripción."
   },
   {
     "mancheta": "El expediente de una importación y los libros de un comercio",
-    "introduccion": "El capítulo reúne tres asuntos con evidencias diferentes. Primero aparecen los costos de facturar. Después se describe un portal para la documentación aduanera. Al final Maniglia explica qué entiende por libros claros y cómo concibe la orientación ante una discrepancia. Separar los tres permite estudiar qué costo o decisión pretende cambiar cada anuncio.",
+    "introduccion": "Las declaraciones del Ing. Román Maniglia abarcan aquí tres frentes operativos que deben estudiarse por separado: la expectativa de reducción de costos de facturación interna, el anuncio de un portal de digitalización aduanera para el primer trimestre de 2027 y la definición de «libros claros» para gestionar discrepancias entre ventas declaradas y flujos financieros.",
     "programa": "La conectividad comercial del país aparece en la política 1.9. La política 2.3 desarrolla la modernización tributaria y la facturación electrónica. Las proporciones documentales, el trimestre de lanzamiento del portal y la expectativa sobre el costo de facturación proceden del entrevistado.",
     "referencia": "Venezuela Renace, párrs. 56 y 61, políticas 1.9 y 2.3, pp. 25 y 27.",
     "orientacion": "La simplificación administrativa y la automatización figuran en la síntesis suministrada de la intervención de agosto. El objetivo aduanero específico se presenta en diciembre por boca del superintendente.",
@@ -696,7 +703,7 @@
       ]
     ],
     "gestion": "En aduanas puede medirse la repetición de documentos solicitados y el tiempo de preparación del expediente. En tributación interna puede observarse qué discrepancias quedan explicadas y cuáles requieren rectificación. Los dos conjuntos de resultados tienen unidades y usuarios distintos.",
-    "formacion": "Para el PNF proponemos dos expedientes didácticos independientes, uno de importación y otro de conciliación de ventas. El primero exige identificar duplicidad documental. El segundo exige documentar una diferencia y escuchar al contribuyente antes de clasificarla.",
+    "formacion": "Se recomienda abordar de manera diferenciada la gestión documental aduanera y la conciliación tributaria interna, fortaleciendo las competencias de análisis de discrepancias y atención orientadora al contribuyente.",
     "preguntas": [
       "¿Cuál es el denominador de la meta del 90 % y qué habría que medir para conocer el ahorro de tiempo?",
       "¿Qué información permite distinguir una diferencia explicable de un error en la declaración?"
@@ -767,31 +774,32 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 17:04, 17:14, 17:57, 18:18, 19:55, 20:10, 20:32, 20:39, 20:49 y 20:52.",
       "Plan Venezuela Renace, noviembre de 2026: políticas 1.9 y 2.3 (párrs. 56 y 61, pp. 25 y 27).",
       "Síntesis presidencial sobre simplificación y automatización, 16/08/2026 (paráfrasis suministrada)."
-    ]
+    ],
+    "lectura_academica": "Separa el ahorro esperado en facturación comercial (80 % vía imprenta digital) de la meta documental aduanera (90 % digital / 10 % físico) y de la gestión de discrepancias, evitando confundir trámites internos con operaciones aduaneras."
   },
   {
     "mancheta": "Un arancel, una importación y una factura miden hechos diferentes",
-    "introduccion": "La pregunta por el precio de un vehículo importado comparte turno con otra sobre máquinas fiscales. Maniglia contesta ambas y luego vuelve a las cargas del IVA y del ISLR. El capítulo distingue el valor de los bienes comerciados, la recaudación en frontera y los medios técnicos de facturar ventas internas.",
+    "introduccion": "El comercio exterior y el régimen de facturación interna convergen en este tramo del discurso del Ing. Román Maniglia, por lo que requieren una separación analítica estricta. Este capítulo distingue el valor comercial de exportaciones e importaciones (Tabla 30), la evaluación interinstitucional de los aranceles junto con Finanzas y COMEX, la recaudación aduanera (Tablas 28 y 29) y la aclaración sobre el uso voluntario de las máquinas fiscales.",
     "programa": "Las tablas fiscales 28 y 29 individualizan los ingresos por aranceles en monto y porcentaje del PIB. La tabla 30 registra operaciones de la balanza de pagos, incluidas exportaciones e importaciones de bienes. Estas magnitudes permiten estudiar escenarios de actividad comercial, recaudación y demanda administrativa con unidades y coberturas explícitas.",
     "referencia": "Venezuela Renace, tablas 28, 29 y 30, pp. 93–95.",
     "orientacion": "La orientación de reducir cargas se recoge en la síntesis de Consecomercio. La consulta con las autoridades de Finanzas y COMEX acerca de los aranceles procede de la entrevista.",
     "referencia_orientacion": "Paráfrasis suministrada, Consecomercio, 27/11/2026 y entrevista, 22:01.",
     "analisis": [
       [
-        "El precio de nacionalizar un vehículo",
-        "La pregunta parte de una comparación internacional de precios. Para descomponer el precio final se necesitarían el valor de la mercancía, la partida arancelaria, la base aplicable, gastos logísticos y otros costos. El entrevistado informa que se evalúa qué se puede hacer con los aranceles. No ofrece una tasa para vehículos ni una estimación de traslado al comprador."
+        "Estructura de costos y revisión arancelaria",
+        "Comparar precios internacionales de bienes importados —como vehículos— exige descomponer el valor de la mercancía, la partida arancelaria, la base imponible, los costos logísticos y otros tributos. El superintendente informa que los aranceles se evalúan junto con el Ministerio de Finanzas y COMEX, sin anunciar una rebaja cuantificada ni una estimación de traslado a precios finales."
       ],
       [
         "Qué se observa en las series de comercio",
-        "Las exportaciones representan recursos recibidos por la venta de bienes al exterior. Las importaciones representan compras. El atlas expresa estas últimas en magnitud positiva para comparar su tamaño, conservando la referencia al signo de la tabla 30. Un aumento en valor puede reflejar precio, cantidad o composición. Para estudiar el volumen de trabajo aduanero harían falta registros de operaciones y expedientes."
+        "Las exportaciones representan recursos recibidos por la venta de bienes al exterior y las importaciones representan compras externas. El atlas expresa estas últimas en magnitud positiva para comparar su escala, conservando la referencia al signo de débito de la tabla 30. Un aumento en valor monetario puede reflejar precio, cantidad o composición; evaluar la carga operativa aduanera exigiría registros físicos de operaciones."
       ],
       [
-        "La respuesta sobre máquinas fiscales",
-        "Según Maniglia, un comercio puede seguir usando su equipo. Su declaración se refiere a la obligatoriedad y a las alternativas de facturación. Consultado más tarde sobre futuras alícuotas del IVA y del ISLR, habla de asuntos en evaluación y de expectativas tras escuchar a los sectores. Sin instrumentos aprobados no se puede atribuir una rebaja concreta a una operación determinada."
+        "Uso opcional de máquinas fiscales y revisión tributaria",
+        "El Ing. Román Maniglia aclara que las máquinas fiscales no están suspendidas ni prohibidas: se retira su obligatoriedad y la multa asociada, permitiendo continuar su uso voluntario junto con las alternativas digitales. Respecto a eventuales reducciones de alícuotas en IVA e ISLR, precisa que las opciones permanecen en evaluación junto a las solicitudes sectoriales, sin instrumentos promulgados al corte documental."
       ]
     ],
     "gestion": "Una evaluación arancelaria podría separar insumos, bienes de capital y bienes finales, porque sus efectos sobre costos y producción difieren. El peso de cada categoría y la recaudación por partida exigirían datos adicionales.",
-    "formacion": "El fiscal en formación puede reconstruir por separado el valor de una importación y el ingreso público asociado. Para explicar la facturación posterior debe identificar cuál es la operación interna y qué antecedente normativo sería necesario consultar.",
+    "formacion": "En ciencias fiscales y aduaneras conviene profundizar en la diferenciación entre valor aduanero, política arancelaria por tipo de bien (insumos, capital y finales), ingresos fiscales de frontera y deberes de facturación interna.",
     "preguntas": [
       "¿Cómo podrían aumentar los ingresos arancelarios aun si baja la tasa de algunas partidas?",
       "¿Qué datos pediría para distinguir un cambio de precios de una expansión física del comercio?"
@@ -899,11 +907,12 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 21:13, 22:01, 22:55, 23:23 y 23:58.",
       "Plan Venezuela Renace, noviembre de 2026: tablas 28, 29 y 30 (pp. 93–95).",
       "Síntesis presidencial ante Consecomercio, 27/11/2026 (paráfrasis suministrada)."
-    ]
+    ],
+    "lectura_academica": "Impide confundir el valor comercial en dólares de las importaciones con ingresos fiscales arancelarios o volumen físico de carga, y separa la política arancelaria del uso opcional de máquinas fiscales."
   },
   {
     "mancheta": "Lo que puede pedir un inversionista a una administración previsible",
-    "introduccion": "La última pregunta se dirige al inversionista que duda ante la seguridad jurídica y la carga tributaria. Maniglia remite al Plan Venezuela Renace y a la experiencia para impulsar al país. Su respuesta expresa confianza en un horizonte nacional. La interpretación sobre capacidades del fiscal y actualización del PNF corresponde a la ENAHP–IUT.",
+    "introduccion": "Frente a las expectativas de seguridad jurídica y carga tributaria de inversionistas locales y extranjeros, el Ing. Román Maniglia remite al Plan Venezuela Renace como marco conductor del horizonte económico nacional. A partir de esa orientación y del conjunto de declaraciones estudiadas, la ENAHP–IUT sintetiza las condiciones institucionales de previsibilidad y las nuevas competencias que demanda el fortalecimiento del Programa Nacional de Formación.",
     "programa": "Las etapas de normalización y recuperación vinculan estabilidad macroeconómica, reglas, fortalecimiento institucional e inversión. La tabla 30 ofrece una trayectoria de inversión extranjera directa neta y la 27, un marco de PIB nominal. Al tratarse de magnitudes macroeconómicas, ninguna identifica por sí sola la decisión individual de invertir.",
     "referencia": "Venezuela Renace, párrs. 78–81, pp. 33–34 y tablas 27 y 30, pp. 92 y 95.",
     "orientacion": "En su respuesta final el superintendente atribuye al Ejecutivo la conducción del Plan. El marco político de la entrevista se conserva sin convertir su mensaje en una garantía al inversionista.",
@@ -911,22 +920,26 @@
     "analisis": [
       [
         "Del mensaje de confianza a las condiciones observables",
-        "Una empresa que evalúa invertir necesita saber qué obligaciones tendrá, cómo declarará y dónde podrá aclarar una discrepancia. Esas preguntas traducen la previsibilidad institucional en decisiones de costos y plazos. El mensaje de 24:35 no fija garantías jurídicas específicas, un tratamiento tributario particular ni cronogramas de inversión privada."
+        "Una empresa que evalúa invertir necesita conocer con claridad sus obligaciones, sus canales de declaración y los mecanismos para aclarar discrepancias. Esas condiciones traducen la previsibilidad institucional en decisiones de costos y plazos. El mensaje de 24:35 expresa confianza en el Plan Venezuela Renace sin fijar garantías jurídicas específicas, regímenes tributarios particulares ni cronogramas de inversión privada."
       ],
       [
         "Qué registra una inversión neta",
         "El saldo de inversión extranjera directa en la balanza de pagos es una magnitud neta. Un valor negativo no significa que ninguna empresa invirtiera y una proyección positiva no constituye un proyecto desembolsado. El PIB nominal aporta escala para interpretar el entorno sin sustituir información sobre inversión individual, producción real o empleo."
       ],
       [
-        "Una agenda formativa con criterios de desempeño",
-        "La actualización que propone la ENAHP–IUT parte del fortalecimiento institucional del PNF. Se puede trabajar en tres momentos: reconocer el hecho económico consignado en una operación, contrastarlo con evidencia y explicar al contribuyente una actuación fundada. En cada paso el criterio jurídico orienta qué información es pertinente y qué conclusión admite. El desempeño puede evaluarse con un caso documentado y una devolución escrita al contribuyente."
+        "El fortalecimiento institucional exige nuevas competencias profesionales",
+        [
+          "La actualización del Programa Nacional de Formación debe responder a las nuevas competencias profesionales que demanda la transformación de la administración tributaria y aduanera.",
+          "Desde la perspectiva del fortalecimiento institucional, se recomienda profundizar en el análisis de información tributaria y financiera, la interoperabilidad de datos, el criterio jurídico, la gestión de discrepancias y las capacidades de orientación y asesoramiento al contribuyente.",
+          "Esta evolución formativa permitirá adecuar progresivamente el perfil profesional del fiscal a las nuevas modalidades de actuación institucional anunciadas por el superintendente del SENIAT."
+        ]
       ]
     ],
     "gestion": "Ofrecer información coherente entre puntos de atención y fundamentar las respuestas ayudaría a reducir la incertidumbre administrativa. La relación de esas mejoras con la inversión requeriría estudios que controlen otros factores económicos.",
-    "formacion": "Proponemos identificar las competencias actuales, diseñar casos tributarios y aduaneros, observar la actuación del participante y revisar los contenidos del PNF a partir de las dificultades encontradas. Se trata de una recomendación académica.",
+    "formacion": "Desde el fortalecimiento institucional, se recomienda actualizar progresivamente el PNF en torno a nueve áreas de competencia: análisis de datos, competencias tributarias, gestión de información, atención institucional, comunicación, criterio profesional, actualización normativa, ética y confidencialidad, y formación permanente.",
     "preguntas": [
-      "¿Qué evidencia permitiría evaluar la previsibilidad de la atención que recibe un inversionista?",
-      "¿Cómo demostraría un participante del PNF que puede orientar al contribuyente y documentar su criterio tributario?"
+      "¿Qué condiciones administrativas observables fortalecen la previsibilidad tributaria para el inversionista local y extranjero?",
+      "¿Cómo se articulan el dominio jurídico tributario y el análisis de información financiera en el perfil del fiscal asesor?"
     ],
     "citas": [
       [
@@ -994,6 +1007,7 @@
       "Entrevista al Ing. Román Maniglia, Noticias Venevisión, 02/12/2026, turnos 23:59, 24:35 y 24:56.",
       "Plan Venezuela Renace, noviembre de 2026: párrs. 78–81 (pp. 33–34) y tablas 27 y 30 (pp. 92 y 95).",
       "Recomendaciones académicas de cierre del PNF, ENAHP–IUT (Dr. Félix Naranjo Flores y Martin Morfe .°.)."
-    ]
+    ],
+    "lectura_academica": "Contextualiza las trayectorias macroeconómicas de IED neta y PIB nominal sin presentarlas como desembolsos comprometidos, y delimita las propuestas para el PNF como recomendaciones académicas estratégicas de la ENAHP–IUT."
   }
 ]

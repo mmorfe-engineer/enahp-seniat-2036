@@ -10,7 +10,7 @@
 <text x="92" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">Fiscal asesor</text>
 <text x="92" y="144" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#ECC64A" text-anchor="middle">Desde el SENIAT</text>
 <rect x="28" y="212" width="128" height="134" fill="#167883"/>
-<text x="92" y="272" font-family="'Source Serif 4', Georgia, serif" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">Contribuyente</text>
+<text x="92" y="272" font-family="'Source Serif 4', Georgia, serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Contribuyente</text>
 <text x="92" y="294" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="middle">Comercio / Pyme</text>
 <rect x="156" y="62" width="676" height="134" fill="#EEF1F8" stroke="#C6CCD4"/>
 <rect x="156" y="212" width="676" height="134" fill="#EAF5F6" stroke="#C6CCD4"/>
@@ -27,7 +27,7 @@
 <line x1="318" y1="129" x2="334" y2="129" stroke="#27336B" stroke-width="1.8" marker-end="url(#arr-navy)"/>
 <path d="M411 178 V226" stroke="#167883" stroke-width="1.8" marker-end="url(#arr-teal)"/>
 <rect x="338" y="230" width="312" height="98" fill="#FFFFFF" stroke="#167883" stroke-width="1.2"/>
-<rect x="348" y="238" width="152" height="21" rx="2" fill="#EAF5F6"/><text x="424.0" y="252.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#167883" text-anchor="middle">03 · ACLARACIÓN Y SOPORTE</text>
+<rect x="348" y="238" width="176" height="21" rx="2" fill="#EAF5F6"/><text x="436.0" y="252.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#167883" text-anchor="middle">03 · ACLARACIÓN Y SOPORTE</text>
 <text x="348" y="276" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#17243A" text-anchor="start">Aporta contexto económico (traspaso, préstamo o venta)</text>
 <text x="348" y="293" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#17243A" text-anchor="start">o reconoce error y presenta acta sustitutiva (20:39).</text>
 <path d="M580 230 V182" stroke="#27336B" stroke-width="1.8" marker-end="url(#arr-navy)"/>

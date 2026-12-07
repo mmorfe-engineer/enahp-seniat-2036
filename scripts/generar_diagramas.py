@@ -195,10 +195,10 @@ def fig03():
         body.append(f'<circle cx="{cx}" cy="158" r="3.5" fill="{TEAL}"/>')
 
     # Central Hub SENIAT
-    body.append(f'<rect x="130" y="210" width="600" height="74" fill="{NAVY_SOFT}" stroke="{NAVY}" stroke-width="1.8"/>')
-    body.append(badge(148, 224, "Protocolo conceptual", WHITE, NAVY, 146))
-    body.append(f'<text x="308" y="240" font-family="{SERIF}" font-size="21" font-weight="600" fill="{NAVY}">SENIAT · Contraste y cruce de información</text>')
-    body.append(f'<text x="148" y="268" font-family="{SANS}" font-size="13.5" fill="{INK}">Contrasta declaraciones tributarias frente a flujos financieros y registros para evidenciar diferencias.</text>')
+    body.append(f'<rect x="92" y="210" width="676" height="74" fill="{NAVY_SOFT}" stroke="{NAVY}" stroke-width="1.8"/>')
+    body.append(badge(110, 224, "Protocolo conceptual", WHITE, NAVY, 152))
+    body.append(f'<text x="276" y="240" font-family="{SERIF}" font-size="19.5" font-weight="600" fill="{NAVY}">SENIAT · Contraste y cruce de información</text>')
+    body.append(f'<text x="110" y="268" font-family="{SANS}" font-size="13.2" fill="{INK}">Contrasta declaraciones tributarias frente a flujos financieros y registros para evidenciar diferencias.</text>')
 
     # Output branches
     body.append(f'<path d="M310 284 V308 H220 V318" fill="none" stroke="{NAVY}" stroke-width="1.8" marker-end="url(#arr-navy)"/>')
@@ -224,7 +224,7 @@ def fig03():
 
 # 04 — Arquitectura conceptual de bases de datos
 def fig04():
-    w, h = 860, 410
+    w, h = 860, 442
     strata = [
         ("ESTRATO 1", "Fuentes de registro dispersas", NAVY, NAVY_SOFT,
          [("Declaraciones tributarias", "IVA, ISLR, facturas emitidas"),
@@ -240,20 +240,20 @@ def fig04():
           ("Registro de cierre", "Aclaración aceptada o rectificación")]),
     ]
     body = []
-    y = 60
+    y = 58
     for idx, (tag, title, col, bg, boxes) in enumerate(strata):
-        body.append(f'<rect x="28" y="{y}" width="804" height="92" fill="{bg}" stroke="{LINE}" stroke-width="1"/>')
-        body.append(f'<rect x="28" y="{y}" width="168" height="92" fill="{col}"/>')
-        body.append(f'<text x="44" y="{y+30}" font-family="{SANS}" font-size="11" font-weight="700" letter-spacing="1" fill="{YELLOW}">{tag}</text>')
-        body.append(text_lines(44, y + 50, wrap_lines(title, 18), size=14.5, leading=18, fill=WHITE, weight="700"))
+        body.append(f'<rect x="28" y="{y}" width="804" height="104" fill="{bg}" stroke="{LINE}" stroke-width="1"/>')
+        body.append(f'<rect x="28" y="{y}" width="174" height="104" fill="{col}"/>')
+        body.append(f'<text x="42" y="{y+26}" font-family="{SANS}" font-size="11" font-weight="700" letter-spacing="1" fill="{YELLOW}">{tag}</text>')
+        body.append(text_lines(42, y + 46, wrap_lines(title, 18), size=13.5, leading=17, fill=WHITE, weight="700"))
         for j, (bt, bd) in enumerate(boxes):
-            bx = 212 + j * 204
-            body.append(f'<rect x="{bx}" y="{y+14}" width="192" height="64" fill="{WHITE}" stroke="{LINE}" stroke-width="1"/>')
-            body.append(f'<text x="{bx+12}" y="{y+36}" font-family="{SANS}" font-size="13" font-weight="700" fill="{INK}">{escape(bt)}</text>')
-            body.append(text_lines(bx + 12, y + 54, wrap_lines(bd, 26), size=11.5, leading=15, fill=MUTED))
+            bx = 216 + j * 202
+            body.append(f'<rect x="{bx}" y="{y+16}" width="190" height="72" fill="{WHITE}" stroke="{LINE}" stroke-width="1"/>')
+            body.append(f'<text x="{bx+12}" y="{y+38}" font-family="{SANS}" font-size="12.8" font-weight="700" fill="{INK}">{escape(bt)}</text>')
+            body.append(text_lines(bx + 12, y + 57, wrap_lines(bd, 25), size=11.5, leading=15, fill=MUTED))
         if idx < 2:
-            body.append(f'<line x1="514" y1="{y+92}" x2="514" y2="{y+107}" stroke="{col}" stroke-width="2" marker-end="url(#arr-muted)"/>')
-        y += 108
+            body.append(f'<line x1="514" y1="{y+104}" x2="514" y2="{y+118}" stroke="{col}" stroke-width="2" marker-end="url(#arr-muted)"/>')
+        y += 120
 
     return svg_wrap(
         w, h,
@@ -267,7 +267,7 @@ def fig04():
 
 # 05 — Reducción de barreras burocráticas
 def fig05():
-    w, h = 860, 380
+    w, h = 860, 422
     rows = [
         ("Renovación periódica del RIF", "Trámite recurrente por vencimiento del registro.",
          "Eliminación del vencimiento relatada (03:14).", "Reduce tiempo administrativo recurrente", NAVY),
@@ -284,21 +284,21 @@ def fig05():
         f'<text x="646" y="68" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="{TEAL}">EFECTO ECONÓMICO ESPERADO</text>',
         f'<line x1="28" y1="78" x2="832" y2="78" stroke="{LINE}" stroke-width="1"/>',
     ]
-    y = 90
+    y = 88
     for barrera, desc, medida, efecto, col in rows:
-        body.append(f'<rect x="28" y="{y}" width="256" height="54" fill="{PAPER}" stroke="{LINE}" stroke-width="1"/>')
-        body.append(f'<rect x="28" y="{y}" width="4" height="54" fill="{RED}"/>')
-        body.append(f'<text x="42" y="{y+22}" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{INK}">{escape(barrera)}</text>')
-        body.append(f'<text x="42" y="{y+41}" font-family="{SANS}" font-size="11.5" fill="{MUTED}">{escape(desc)}</text>')
-        body.append(f'<line x1="286" y1="{y+27}" x2="306" y2="{y+27}" stroke="{MUTED}" stroke-width="1.5" marker-end="url(#arr-muted)"/>')
+        body.append(f'<rect x="28" y="{y}" width="256" height="66" fill="{PAPER}" stroke="{LINE}" stroke-width="1"/>')
+        body.append(f'<rect x="28" y="{y}" width="4" height="66" fill="{RED}"/>')
+        body.append(f'<text x="42" y="{y+24}" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{INK}">{escape(barrera)}</text>')
+        body.append(text_lines(42, y + 42, wrap_lines(desc, 36), size=11.5, leading=15, fill=MUTED))
+        body.append(f'<line x1="286" y1="{y+33}" x2="306" y2="{y+33}" stroke="{MUTED}" stroke-width="1.5" marker-end="url(#arr-muted)"/>')
 
-        body.append(f'<rect x="310" y="{y}" width="312" height="54" fill="{NAVY_SOFT}" stroke="{LINE}" stroke-width="1"/>')
-        body.append(text_lines(322, y + 23, wrap_lines(medida, 44), size=12.5, leading=17, fill=INK, weight="600"))
-        body.append(f'<line x1="624" y1="{y+27}" x2="642" y2="{y+27}" stroke="{TEAL}" stroke-width="1.5" marker-end="url(#arr-teal)"/>')
+        body.append(f'<rect x="310" y="{y}" width="312" height="66" fill="{NAVY_SOFT}" stroke="{LINE}" stroke-width="1"/>')
+        body.append(text_lines(322, y + 26, wrap_lines(medida, 42), size=12.5, leading=17, fill=INK, weight="600"))
+        body.append(f'<line x1="624" y1="{y+33}" x2="642" y2="{y+33}" stroke="{TEAL}" stroke-width="1.5" marker-end="url(#arr-teal)"/>')
 
-        body.append(f'<rect x="646" y="{y}" width="186" height="54" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1"/>')
-        body.append(text_lines(656, y + 23, wrap_lines(efecto, 24), size=12, leading=16.5, fill=TEAL, weight="700"))
-        y += 64
+        body.append(f'<rect x="646" y="{y}" width="186" height="66" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1"/>')
+        body.append(text_lines(656, y + 21, wrap_lines(efecto, 22), size=11.8, leading=15.5, fill=TEAL, weight="700"))
+        y += 74
 
     return svg_wrap(
         w, h,
@@ -386,7 +386,7 @@ def fig07():
 
         # Right box: Operational contingency
         f'<rect x="636" y="64" width="196" height="220" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1.2"/>',
-        f'<text x="652" y="92" font-family="{SERIF}" font-size="17" font-weight="600" fill="{TEAL}">Continuidad operativa</text>',
+        f'<text x="650" y="92" font-family="{SERIF}" font-size="15.5" font-weight="600" fill="{TEAL}">Continuidad operativa</text>',
         f'<rect x="652" y="108" width="164" height="72" fill="{WHITE}" stroke="{LINE}"/>',
         f'<text x="662" y="128" font-family="{SANS}" font-size="12" font-weight="700" fill="{TEAL}">Sin conectividad</text>',
         text_lines(662, 145, ["Emisión offline anunciada", "en teléfono o laptop."], size=11.5, leading=15, fill=INK),
@@ -469,7 +469,7 @@ def fig09():
         f'<text x="92" y="144" font-family="{SANS}" font-size="11.5" fill="{YELLOW}" text-anchor="middle">Desde el SENIAT</text>',
 
         f'<rect x="28" y="212" width="128" height="134" fill="{TEAL}"/>',
-        f'<text x="92" y="272" font-family="{SERIF}" font-size="18" font-weight="600" fill="{WHITE}" text-anchor="middle">Contribuyente</text>',
+        f'<text x="92" y="272" font-family="{SERIF}" font-size="16" font-weight="600" fill="{WHITE}" text-anchor="middle">Contribuyente</text>',
         f'<text x="92" y="294" font-family="{SANS}" font-size="11.5" fill="{WHITE}" text-anchor="middle">Comercio / Pyme</text>',
 
         # Lane backgrounds
@@ -491,7 +491,7 @@ def fig09():
 
     # Step 3 (Contribuyente)
     body.append(f'<rect x="338" y="230" width="312" height="98" fill="{WHITE}" stroke="{TEAL}" stroke-width="1.2"/>')
-    body.append(badge(348, 238, "03 · Aclaración y soporte", TEAL_SOFT, TEAL, 152))
+    body.append(badge(348, 238, "03 · Aclaración y soporte", TEAL_SOFT, TEAL, 176))
     body.append(text_lines(348, 276, [
         "Aporta contexto económico (traspaso, préstamo o venta)",
         "o reconoce error y presenta acta sustitutiva (20:39)."
@@ -615,60 +615,63 @@ def fig11():
     )
 
 
-# 12 — Gestión de discrepancias y libros claros
+# 12 — Gestión de discrepancias y libros claros (OBS-08 remediada)
 def fig12():
-    w, h = 860, 415
+    w, h = 860, 456
     body = [
-        # Left inputs
-        f'<rect x="28" y="70" width="210" height="68" fill="{NAVY_SOFT}" stroke="{NAVY}" stroke-width="1.3"/>',
-        f'<text x="44" y="96" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{NAVY}">Ventas declaradas</text>',
-        f'<text x="44" y="116" font-family="{SANS}" font-size="12" fill="{INK}">«Libros claros» = declarar lo vendido</text>',
+        # Left inputs (widened & wrapped cleanly with >= 14px padding)
+        f'<rect x="28" y="66" width="224" height="82" fill="{NAVY_SOFT}" stroke="{NAVY}" stroke-width="1.3"/>',
+        f'<text x="42" y="92" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{NAVY}">Ventas declaradas</text>',
+        text_lines(42, 112, ["«Libros claros»: declarar", "las ventas reales efectuadas."], size=11.8, leading=16, fill=INK),
 
-        f'<rect x="28" y="164" width="210" height="68" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1.3"/>',
-        f'<text x="44" y="190" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{TEAL}">Flujos financieros</text>',
-        f'<text x="44" y="210" font-family="{SANS}" font-size="12" fill="{INK}">Puntos de venta y movimientos bancarios</text>',
+        f'<rect x="28" y="168" width="224" height="82" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1.3"/>',
+        f'<text x="42" y="194" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{TEAL}">Flujos financieros</text>',
+        text_lines(42, 214, ["Puntos de venta, pago móvil", "y movimientos bancarios."], size=11.8, leading=16, fill=INK),
 
-        # Converge to diamond/decision node
-        f'<path d="M238 104 H270 V152 H292" fill="none" stroke="{NAVY}" stroke-width="1.6"/>',
-        f'<path d="M238 198 H270 V152 H292" fill="none" stroke="{TEAL}" stroke-width="1.6" marker-end="url(#arr-navy)"/>',
+        # Converge to central analytical decision node
+        f'<path d="M252 107 H272 V158 H286" fill="none" stroke="{NAVY}" stroke-width="1.6"/>',
+        f'<path d="M252 209 H272 V158 H286" fill="none" stroke="{TEAL}" stroke-width="1.6" marker-end="url(#arr-navy)"/>',
 
-        f'<rect x="296" y="106" width="186" height="92" fill="{WHITE}" stroke="{INK}" stroke-width="1.8"/>',
-        badge(312, 118, "Contraste", YELLOW_SOFT, INK, 82),
-        f'<text x="312" y="156" font-family="{SERIF}" font-size="17" font-weight="600" fill="{INK}">¿Existe diferencia?</text>',
-        f'<text x="312" y="178" font-family="{SANS}" font-size="12" fill="{MUTED}">Clasificar origen y período</text>',
+        f'<rect x="290" y="110" width="176" height="96" fill="{WHITE}" stroke="{INK}" stroke-width="1.8"/>',
+        badge(304, 122, "Contraste", YELLOW_SOFT, INK, 84),
+        f'<text x="304" y="160" font-family="{SERIF}" font-size="16.5" font-weight="600" fill="{INK}">¿Existe diferencia?</text>',
+        text_lines(304, 179, ["Clasificar origen, titular", "y período económico."], size=11.5, leading=15, fill=MUTED),
 
-        # 3 branches right
-        f'<path d="M482 132 H516 V92 H534" fill="none" stroke="{TEAL}" stroke-width="1.6" marker-end="url(#arr-teal)"/>',
-        f'<path d="M482 152 H534" fill="none" stroke="{NAVY}" stroke-width="1.6" marker-end="url(#arr-navy)"/>',
-        f'<path d="M482 172 H516 V246 H534" fill="none" stroke="{RED}" stroke-width="1.6" marker-end="url(#arr-red)"/>',
+        # 3 branches right (analytical scenarios — NOT automatic administrative resolutions)
+        f'<path d="M466 136 H490 V94 H504" fill="none" stroke="{TEAL}" stroke-width="1.6" marker-end="url(#arr-teal)"/>',
+        f'<path d="M466 158 H504" fill="none" stroke="{NAVY}" stroke-width="1.6" marker-end="url(#arr-navy)"/>',
+        f'<path d="M466 180 H490 V260 H504" fill="none" stroke="{RED}" stroke-width="1.6" marker-end="url(#arr-red)"/>',
 
-        # Branch 1
-        f'<rect x="538" y="64" width="294" height="66" fill="{TEAL_SOFT}" stroke="{TEAL}"/>',
-        f'<text x="552" y="86" font-family="{SANS}" font-size="13" font-weight="700" fill="{TEAL}">A. Movimiento no gravable aclarado</text>',
-        text_lines(552, 104, ["Préstamo, traspaso propio o reintegro", "soportado → cierre sin rectificación."], size=11.8, leading=15, fill=INK),
+        # Scenario A
+        f'<rect x="508" y="62" width="324" height="72" fill="{TEAL_SOFT}" stroke="{TEAL}"/>',
+        f'<text x="522" y="84" font-family="{SANS}" font-size="12.6" font-weight="700" fill="{TEAL}">A. Movimiento no gravable (hipótesis aclarada)</text>',
+        text_lines(522, 102, ["Préstamo, traspaso propio o reintegro soportado;", "cierre analítico sin presumir infracción."], size=11.4, leading=15, fill=INK),
 
-        # Branch 2
-        f'<rect x="538" y="142" width="294" height="66" fill="{NAVY_SOFT}" stroke="{NAVY}"/>',
-        f'<text x="552" y="164" font-family="{SANS}" font-size="13" font-weight="700" fill="{NAVY}">B. Error de declaración reconocido</text>',
-        text_lines(552, 182, ["Aclaración ante el SENIAT y presentación", "de acta sustitutiva (entrevista 20:39)."], size=11.8, leading=15, fill=INK),
+        # Scenario B
+        f'<rect x="508" y="144" width="324" height="72" fill="{NAVY_SOFT}" stroke="{NAVY}"/>',
+        f'<text x="522" y="166" font-family="{SANS}" font-size="12.6" font-weight="700" fill="{NAVY}">B. Error de declaración (orientación declarada)</text>',
+        text_lines(522, 184, ["Aclaración ante el SENIAT y posible acta sustitutiva", "(20:39), conforme al procedimiento aplicable."], size=11.4, leading=15, fill=INK),
 
-        # Branch 3
-        f'<rect x="538" y="220" width="294" height="66" fill="{RED_SOFT}" stroke="{RED}"/>',
-        f'<text x="552" y="242" font-family="{SANS}" font-size="13" font-weight="700" fill="{RED}">C. Incumplimiento no subsanado</text>',
-        text_lines(552, 260, ["«La última opción será la multa» (20:52).", "Sujeto a procedimientos y garantías legales."], size=11.8, leading=15, fill=INK),
+        # Scenario C
+        f'<rect x="508" y="226" width="324" height="72" fill="{RED_SOFT}" stroke="{RED}"/>',
+        f'<text x="522" y="248" font-family="{SANS}" font-size="12.6" font-weight="700" fill="{RED}">C. Diferencia no subsanada (última instancia)</text>',
+        text_lines(522, 266, ["«La última opción será la multa» (20:52), sujeta", "a garantías y procedimientos del marco legal."], size=11.4, leading=15, fill=INK),
 
-        # Bottom note
-        f'<rect x="28" y="308" width="804" height="58" fill="{PAPER}" stroke="{LINE}"/>',
-        f'<text x="44" y="331" font-family="{SANS}" font-size="12.5" font-weight="700" fill="{INK}">Criterio metodológico del PNF:</text>',
-        f'<text x="44" y="350" font-family="{SANS}" font-size="12.5" fill="{MUTED}">Separar cuentas personales y jurídicas (13:32) y clasificar cada ingreso por soporte evita confundir movimientos bancarios con ventas omitidas.</text>',
+        # Bottom note — OBS-08 exact phrasing & 2-line clean wrap
+        f'<rect x="28" y="318" width="804" height="82" fill="{PAPER}" stroke="{LINE}"/>',
+        f'<text x="44" y="341" font-family="{SANS}" font-size="12.8" font-weight="700" fill="{INK}">Orientación metodológica para el PNF:</text>',
+        text_lines(44, 362, [
+            "Separar cuentas personales y jurídicas (13:32) y clasificar cada abono según su soporte evita confundir movimientos",
+            "bancarios con ventas omitidas. Las salidas del árbol representan escenarios analíticos, no resoluciones automáticas."
+        ], size=11.8, leading=17, fill=MUTED),
     ]
     return svg_wrap(
         w, h,
         "Gestión de discrepancias y alcance de libros claros",
-        "Flujo analítico desde el contraste entre ventas declaradas y movimientos bancarios hacia aclaración, acta sustitutiva o sanción.",
+        "Árbol analítico desde el contraste entre ventas declaradas y flujos financieros hacia escenarios de aclaración, posible rectificación o última instancia legal.",
         "\n".join(body),
-        "Árbol analítico · «libros claros» y gestión de errores (20:10–20:52)",
-        "Interpretación académica ENAHP–IUT · No sustituye procedimientos administrativos ni disposiciones del COT."
+        "Árbol analítico · «libros claros» y gestión de discrepancias (20:10–20:52)",
+        "Interpretación académica ENAHP–IUT · Escenarios de orientación analítica, no resoluciones administrativas automáticas."
     )
 
 
@@ -715,7 +718,7 @@ def fig13():
     )
 
 
-# 14 — Matriz de 9 competencias del fiscal asesor
+# 14 — Matriz de 9 competencias del fiscal asesor (alineada con OBS-09)
 def fig14():
     w, h = 860, 445
     domains = [
@@ -723,17 +726,17 @@ def fig14():
          [("1. Alfabetización y análisis de datos", "Lectura de series, cruces y anomalías."),
           ("2. Competencias tributarias", "Dominio de COT, IVA, ISLR y aduanas."),
           ("3. Gestión de información", "Trazabilidad de fuentes, fechas y soportes.")],
-         "Evidencia PNF: Informe técnico de conciliación que separa hechos, hipótesis y soporte."),
+         "Eje estratégico PNF: profundizar el análisis de información financiera, tributaria e interoperabilidad."),
         ("DOMINIO II", "Atención y criterio profesional", TEAL, TEAL_SOFT,
-         [("4. Atención institucional", "Conducción de entrevistas y orientación."),
+         [("4. Atención institucional", "Orientación y acompañamiento técnico."),
           ("5. Comunicación efectiva", "Explicación clara al contribuyente."),
-          ("6. Criterio profesional", "Valorar contexto económico antes de calificar.")],
-         "Evidencia PNF: Guion de consulta y devolución escrita comprensible para el contribuyente."),
+          ("6. Criterio profesional", "Valorar contexto económico y jurídico.")],
+         "Eje estratégico PNF: fortalecer la gestión de discrepancias y el asesoramiento institucional."),
         ("DOMINIO III", "Gobernanza, ética y evolución", RED, RED_SOFT,
          [("7. Actualización normativa", "Seguimiento de reformas y providencias."),
           ("8. Ética y confidencialidad", "Resguardo de datos bancarios y reserva fiscal."),
           ("9. Formación permanente", "Adaptación a cambios tecnológicos y aduaneros.")],
-         "Evidencia PNF: Protocolo de reserva de datos y actualización comentada de caso normativo."),
+         "Eje estratégico PNF: sostener el rigor jurídico, la confidencialidad de datos y la actualización continua."),
     ]
     body = []
     y = 60
@@ -760,18 +763,18 @@ def fig14():
     )
 
 
-# 15 — Ruta de fortalecimiento del PNF
+# 15 — Ruta de fortalecimiento del PNF (alineada con OBS-09 y sin desborde)
 def fig15():
-    w, h = 860, 360
+    w, h = 860, 365
     phases = [
         ("FASE 01", "Revisión del perfil", NAVY, NAVY_SOFT,
          ["Contrastación del diseño", "inicial de campo (PNF)", "con la orientación de", "asesoría y análisis digital."]),
-        ("FASE 02", "Casos integrados", TEAL, TEAL_SOFT,
-         ["Expedientes didácticos", "separados: conciliación", "tributaria interna y", "expediente aduanero."]),
-        ("FASE 03", "Evaluación por evidencia", RED, RED_SOFT,
-         ["Rúbricas sobre informe", "de cruce, entrevista de", "aclaración y orientación", "escrita fundamentada."]),
-        ("FASE 04", "Actualización continua", INK, PAPER,
-         ["Retroalimentación del", "currículo al aprobarse", "reformas (COT/IVA/ISLR)", "y desplegarse portales."]),
+        ("FASE 02", "Análisis y datos", TEAL, TEAL_SOFT,
+         ["Profundización en", "información tributaria,", "flujos financieros e", "interoperabilidad de datos."]),
+        ("FASE 03", "Criterio y asesoría", RED, RED_SOFT,
+         ["Fortalecimiento del", "criterio jurídico, gestión", "de discrepancias y", "atención al contribuyente."]),
+        ("FASE 04", "Mejora continua", INK, PAPER,
+         ["Adecuación progresiva", "del PNF ante reformas", "(COT, IVA, ISLR) y", "nuevas plataformas."]),
     ]
     body = []
     pw = 186
@@ -781,8 +784,8 @@ def fig15():
         body.append(f'<rect x="{x}" y="68" width="{pw}" height="186" fill="{bg}" stroke="{col}" stroke-width="1.4"/>')
         body.append(f'<rect x="{x}" y="68" width="{pw}" height="28" fill="{col}"/>')
         body.append(f'<text x="{x+pw/2}" y="86" font-family="{SANS}" font-size="11.5" font-weight="700" letter-spacing="1" fill="{WHITE}" text-anchor="middle">{tag}</text>')
-        body.append(f'<text x="{x+14}" y="122" font-family="{SERIF}" font-size="17" font-weight="600" fill="{INK}">{escape(title)}</text>')
-        body.append(text_lines(x + 14, 148, lines, size=12.5, leading=18, fill=MUTED))
+        body.append(f'<text x="{x+14}" y="122" font-family="{SERIF}" font-size="15.5" font-weight="600" fill="{INK}">{escape(title)}</text>')
+        body.append(text_lines(x + 14, 148, lines, size=12.2, leading=18, fill=MUTED))
         if i < 3:
             body.append(f'<line x1="{x+pw+2}" y1="160" x2="{x+pw+gap-3}" y2="160" stroke="{INK}" stroke-width="1.8" marker-end="url(#arr-navy)"/>')
 
@@ -826,7 +829,7 @@ def fig16():
         # Column 2: 3 instrumentos en revisión
         f'<rect x="298" y="62" width="280" height="270" fill="{NAVY_SOFT}" stroke="{NAVY}" stroke-width="1.5"/>',
         badge(314, 76, "En discusión · sin alícuotas", NAVY, WHITE, 194),
-        f'<text x="314" y="120" font-family="{SERIF}" font-size="18.5" font-weight="600" fill="{NAVY}">Tres instrumentos en revisión</text>',
+        f'<text x="314" y="120" font-family="{SERIF}" font-size="16.8" font-weight="600" fill="{NAVY}">Tres instrumentos en revisión</text>',
 
         f'<rect x="314" y="136" width="248" height="52" fill="{WHITE}" stroke="{LINE}"/>',
         f'<text x="326" y="156" font-family="{SANS}" font-size="13.5" font-weight="700" fill="{INK}">Código Orgánico Tributario</text>',
@@ -949,7 +952,7 @@ def fig18():
 
 # 19 — Condiciones de inversión y previsibilidad institucional
 def fig19():
-    w, h = 860, 395
+    w, h = 860, 412
     pillars = [
         ("Reglas tributarias claras", "Normas estables y publicadas sin incertidumbre interpretativa.", NAVY),
         ("Simplicidad de cumplimiento", "Trámites digitales, menos barreras y costos previsibles.", TEAL),
@@ -970,17 +973,17 @@ def fig19():
     for i, (pt, pd, col) in enumerate(pillars):
         x = 28 + i * (pw + gap)
         cx = x + pw / 2
-        body.append(f'<line x1="{cx}" y1="124" x2="{cx}" y2="152" stroke="{col}" stroke-width="1.6" marker-end="url(#arr-muted)"/>')
-        body.append(f'<rect x="{x}" y="156" width="{pw}" height="106" fill="{PAPER}" stroke="{LINE}"/>')
-        body.append(f'<rect x="{x}" y="156" width="{pw}" height="4" fill="{col}"/>')
-        body.append(text_lines(x + 12, 182, wrap_lines(pt, 19), size=13.5, leading=17.5, fill=INK, weight="700"))
-        body.append(text_lines(x + 12, 220, wrap_lines(pd, 24), size=11.8, leading=15.5, fill=MUTED))
-        body.append(f'<line x1="{cx}" y1="262" x2="{cx}" y2="288" stroke="{col}" stroke-width="1.6" marker-end="url(#arr-muted)"/>')
+        body.append(f'<line x1="{cx}" y1="124" x2="{cx}" y2="150" stroke="{col}" stroke-width="1.6" marker-end="url(#arr-muted)"/>')
+        body.append(f'<rect x="{x}" y="154" width="{pw}" height="122" fill="{PAPER}" stroke="{LINE}"/>')
+        body.append(f'<rect x="{x}" y="154" width="{pw}" height="4" fill="{col}"/>')
+        body.append(text_lines(x + 12, 179, wrap_lines(pt, 19), size=13.5, leading=17, fill=INK, weight="700"))
+        body.append(text_lines(x + 12, 217, wrap_lines(pd, 24), size=11.6, leading=15.5, fill=MUTED))
+        body.append(f'<line x1="{cx}" y1="276" x2="{cx}" y2="302" stroke="{col}" stroke-width="1.6" marker-end="url(#arr-muted)"/>')
 
     # Bottom outcome bar
-    body.append(f'<rect x="28" y="292" width="804" height="58" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1.4"/>')
-    body.append(f'<text x="44" y="316" font-family="{SERIF}" font-size="17.5" font-weight="600" fill="{TEAL}">Decisión del inversionista local y extranjero (evaluación observable)</text>')
-    body.append(f'<text x="44" y="337" font-family="{SANS}" font-size="12.5" fill="{INK}">El mensaje de confianza abre expectativas, pero la inversión depende de seguridad jurídica, desempeño institucional y variables macroeconómicas.</text>')
+    body.append(f'<rect x="28" y="306" width="804" height="60" fill="{TEAL_SOFT}" stroke="{TEAL}" stroke-width="1.4"/>')
+    body.append(f'<text x="44" y="330" font-family="{SERIF}" font-size="17.5" font-weight="600" fill="{TEAL}">Decisión del inversionista local y extranjero (evaluación observable)</text>')
+    body.append(f'<text x="44" y="351" font-family="{SANS}" font-size="12.5" fill="{INK}">El mensaje de confianza abre expectativas, pero la inversión depende de seguridad jurídica, desempeño institucional y variables macroeconómicas.</text>')
 
     return svg_wrap(
         w, h,

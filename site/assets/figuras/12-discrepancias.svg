@@ -1,41 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="415" viewBox="0 0 860 415" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="456" viewBox="0 0 860 456" role="img" aria-labelledby="t d">
 <title id="t">Gestión de discrepancias y alcance de libros claros</title>
-<desc id="d">Flujo analítico desde el contraste entre ventas declaradas y movimientos bancarios hacia aclaración, acta sustitutiva o sanción.</desc>
+<desc id="d">Árbol analítico desde el contraste entre ventas declaradas y flujos financieros hacia escenarios de aclaración, posible rectificación o última instancia legal.</desc>
 <defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
-<rect width="860" height="415" fill="#FFFFFF"/>
+<rect width="860" height="456" fill="#FFFFFF"/>
 <rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
-<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">ÁRBOL ANALÍTICO · «LIBROS CLAROS» Y GESTIÓN DE ERRORES (20:10–20:52)</text>
+<text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">ÁRBOL ANALÍTICO · «LIBROS CLAROS» Y GESTIÓN DE DISCREPANCIAS (20:10–20:52)</text>
 <line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
-<rect x="28" y="70" width="210" height="68" fill="#EEF1F8" stroke="#27336B" stroke-width="1.3"/>
-<text x="44" y="96" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#27336B">Ventas declaradas</text>
-<text x="44" y="116" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" fill="#17243A">«Libros claros» = declarar lo vendido</text>
-<rect x="28" y="164" width="210" height="68" fill="#EAF5F6" stroke="#167883" stroke-width="1.3"/>
-<text x="44" y="190" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#167883">Flujos financieros</text>
-<text x="44" y="210" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" fill="#17243A">Puntos de venta y movimientos bancarios</text>
-<path d="M238 104 H270 V152 H292" fill="none" stroke="#27336B" stroke-width="1.6"/>
-<path d="M238 198 H270 V152 H292" fill="none" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-navy)"/>
-<rect x="296" y="106" width="186" height="92" fill="#FFFFFF" stroke="#17243A" stroke-width="1.8"/>
-<rect x="312" y="118" width="82" height="21" rx="2" fill="#FCF7E2"/><text x="353.0" y="132.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#17243A" text-anchor="middle">CONTRASTE</text>
-<text x="312" y="156" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A">¿Existe diferencia?</text>
-<text x="312" y="178" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" fill="#465369">Clasificar origen y período</text>
-<path d="M482 132 H516 V92 H534" fill="none" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-teal)"/>
-<path d="M482 152 H534" fill="none" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-navy)"/>
-<path d="M482 172 H516 V246 H534" fill="none" stroke="#B72038" stroke-width="1.6" marker-end="url(#arr-red)"/>
-<rect x="538" y="64" width="294" height="66" fill="#EAF5F6" stroke="#167883"/>
-<text x="552" y="86" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#167883">A. Movimiento no gravable aclarado</text>
-<text x="552" y="104" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Préstamo, traspaso propio o reintegro</text>
-<text x="552" y="119" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">soportado → cierre sin rectificación.</text>
-<rect x="538" y="142" width="294" height="66" fill="#EEF1F8" stroke="#27336B"/>
-<text x="552" y="164" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#27336B">B. Error de declaración reconocido</text>
-<text x="552" y="182" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Aclaración ante el SENIAT y presentación</text>
-<text x="552" y="197" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">de acta sustitutiva (entrevista 20:39).</text>
-<rect x="538" y="220" width="294" height="66" fill="#FDF0F2" stroke="#B72038"/>
-<text x="552" y="242" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#B72038">C. Incumplimiento no subsanado</text>
-<text x="552" y="260" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">«La última opción será la multa» (20:52).</text>
-<text x="552" y="275" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Sujeto a procedimientos y garantías legales.</text>
-<rect x="28" y="308" width="804" height="58" fill="#F9F8F4" stroke="#C6CCD4"/>
-<text x="44" y="331" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17243A">Criterio metodológico del PNF:</text>
-<text x="44" y="350" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" fill="#465369">Separar cuentas personales y jurídicas (13:32) y clasificar cada ingreso por soporte evita confundir movimientos bancarios con ventas omitidas.</text>
-<line x1="28" y1="379" x2="832" y2="379" stroke="#C6CCD4" stroke-width="1"/>
-<text x="28" y="397" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica ENAHP–IUT · No sustituye procedimientos administrativos ni disposiciones del COT.</text>
+<rect x="28" y="66" width="224" height="82" fill="#EEF1F8" stroke="#27336B" stroke-width="1.3"/>
+<text x="42" y="92" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#27336B">Ventas declaradas</text>
+<text x="42" y="112" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">«Libros claros»: declarar</text>
+<text x="42" y="128" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">las ventas reales efectuadas.</text>
+<rect x="28" y="168" width="224" height="82" fill="#EAF5F6" stroke="#167883" stroke-width="1.3"/>
+<text x="42" y="194" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#167883">Flujos financieros</text>
+<text x="42" y="214" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">Puntos de venta, pago móvil</text>
+<text x="42" y="230" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#17243A" text-anchor="start">y movimientos bancarios.</text>
+<path d="M252 107 H272 V158 H286" fill="none" stroke="#27336B" stroke-width="1.6"/>
+<path d="M252 209 H272 V158 H286" fill="none" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-navy)"/>
+<rect x="290" y="110" width="176" height="96" fill="#FFFFFF" stroke="#17243A" stroke-width="1.8"/>
+<rect x="304" y="122" width="84" height="21" rx="2" fill="#FCF7E2"/><text x="346.0" y="136.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#17243A" text-anchor="middle">CONTRASTE</text>
+<text x="304" y="160" font-family="'Source Serif 4', Georgia, serif" font-size="16.5" font-weight="600" fill="#17243A">¿Existe diferencia?</text>
+<text x="304" y="179" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">Clasificar origen, titular</text>
+<text x="304" y="194" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#465369" text-anchor="start">y período económico.</text>
+<path d="M466 136 H490 V94 H504" fill="none" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-teal)"/>
+<path d="M466 158 H504" fill="none" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-navy)"/>
+<path d="M466 180 H490 V260 H504" fill="none" stroke="#B72038" stroke-width="1.6" marker-end="url(#arr-red)"/>
+<rect x="508" y="62" width="324" height="72" fill="#EAF5F6" stroke="#167883"/>
+<text x="522" y="84" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.6" font-weight="700" fill="#167883">A. Movimiento no gravable (hipótesis aclarada)</text>
+<text x="522" y="102" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.4" font-weight="400" fill="#17243A" text-anchor="start">Préstamo, traspaso propio o reintegro soportado;</text>
+<text x="522" y="117" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.4" font-weight="400" fill="#17243A" text-anchor="start">cierre analítico sin presumir infracción.</text>
+<rect x="508" y="144" width="324" height="72" fill="#EEF1F8" stroke="#27336B"/>
+<text x="522" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.6" font-weight="700" fill="#27336B">B. Error de declaración (orientación declarada)</text>
+<text x="522" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.4" font-weight="400" fill="#17243A" text-anchor="start">Aclaración ante el SENIAT y posible acta sustitutiva</text>
+<text x="522" y="199" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.4" font-weight="400" fill="#17243A" text-anchor="start">(20:39), conforme al procedimiento aplicable.</text>
+<rect x="508" y="226" width="324" height="72" fill="#FDF0F2" stroke="#B72038"/>
+<text x="522" y="248" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.6" font-weight="700" fill="#B72038">C. Diferencia no subsanada (última instancia)</text>
+<text x="522" y="266" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.4" font-weight="400" fill="#17243A" text-anchor="start">«La última opción será la multa» (20:52), sujeta</text>
+<text x="522" y="281" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.4" font-weight="400" fill="#17243A" text-anchor="start">a garantías y procedimientos del marco legal.</text>
+<rect x="28" y="318" width="804" height="82" fill="#F9F8F4" stroke="#C6CCD4"/>
+<text x="44" y="341" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.8" font-weight="700" fill="#17243A">Orientación metodológica para el PNF:</text>
+<text x="44" y="362" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">Separar cuentas personales y jurídicas (13:32) y clasificar cada abono según su soporte evita confundir movimientos</text>
+<text x="44" y="379" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">bancarios con ventas omitidas. Las salidas del árbol representan escenarios analíticos, no resoluciones automáticas.</text>
+<line x1="28" y1="420" x2="832" y2="420" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="438" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica ENAHP–IUT · Escenarios de orientación analítica, no resoluciones administrativas automáticas.</text>
 </svg>

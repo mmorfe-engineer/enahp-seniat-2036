@@ -5,7 +5,7 @@
 ![Documentación](https://img.shields.io/badge/Investigaci%C3%B3n-10%20cap%C3%ADtulos%20%7C%2018%20series%20%7C%20304%20obs.-167883)
 ![Biblioteca visual](https://img.shields.io/badge/Visualizaci%C3%B3n-19%20diagramas%20SVG%20%7C%2020%20iconos-B72038)
 ![Pruebas locales](https://img.shields.io/badge/QA%20local-Playwright%20%7C%20axe--core%20%7C%20unittest-17243A)
-![Publicación](https://img.shields.io/badge/GitHub%20Pages-Preparado%20(despliegue%20manual)-465369)
+![Publicación](https://img.shields.io/badge/GitHub%20Pages-Publicado-167883)
 
 > **Investigación académica en ciencias fiscales, fortalecimiento institucional y formación profesional.**  
 > Edición académica independiente; no es un portal oficial del SENIAT ni una publicación gubernamental ratificada.  
@@ -154,6 +154,7 @@ La batería ejecuta sucesivamente:
 - [`docs/INVENTARIO_VISUAL.md`](docs/INVENTARIO_VISUAL.md) — Inventario de los 19 diagramas SVG, 15 gráficas estadísticas y 20 iconos.
 - [`docs/AUDITORIA_INTEGRAL.md`](docs/AUDITORIA_INTEGRAL.md) — Resultados verificados de auditoría científica, visual, tecnológica y de privacidad.
 - [`docs/INFORME_CIERRE.md`](docs/INFORME_CIERRE.md) — Informe ejecutivo de cierre e instrucciones finales de publicación.
+- [`docs/MATRIZ_CUMPLIMIENTO_R3_1.md`](docs/MATRIZ_CUMPLIMIENTO_R3_1.md) — Matriz de cumplimiento de la Adenda de Remediación R3.1 (OBS-07, OBS-08 y OBS-09).
 
 ---
 
@@ -163,4 +164,4 @@ La batería ejecuta sucesivamente:
 - **Martin Morfe .°.** — Planificación, Gestión y Desarrollo de Proyectos · Autor, investigador y desarrollador de la plataforma.
 - **Institución:** Escuela Nacional de Administración y Hacienda Pública — Instituto Universitario de Tecnología (ENAHP–IUT) · Ministerio del Poder Popular de Economía y Finanzas.
 - **Fuentes principales:** Entrevista de Noticias Venevisión al Ing. Román Maniglia (`https://www.youtube.com/watch?v=LJ_hK7-59F0`, 02/12/2026, 24:58), Plan *Venezuela Renace* (noviembre de 2026) y síntesis suministradas de posiciones presidenciales (16/08, 08/10 y 27/11/2026).
-- **Estado del proyecto:** Producción local completa (G0–G5 verificados). Las fuentes privadas y las presentaciones PDF/PPTX permanecen excluidas del repositorio. La publicación remota en `https://mmorfe-engineer.github.io/enahp-seniat-2036/` queda preparada mediante despliegue manual en GitHub Actions, sujeta a autorización expresa del titular del repositorio.
+- **Estado del proyecto:** Producción R3.1 verificada y publicada en GitHub Pages: https://mmorfe-engineer.github.io/enahp-seniat-2036/ (las fuentes privadas y las presentaciones PDF/PPTX permanecen excluidas del repositorio).

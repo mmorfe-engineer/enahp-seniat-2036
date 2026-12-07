@@ -603,8 +603,12 @@ def build_chapter(i):
     anal_list = cap["analisis"]
     v_idx = 0
     for a_idx, (heading, paragraph) in enumerate(anal_list):
+        if isinstance(paragraph, list):
+            p_html = "".join(f"<p>{escape(p)}</p>" for p in paragraph)
+        else:
+            p_html = f"<p>{escape(paragraph)}</p>"
         body_blocks.append(
-            f'<section class="chapter-section"><h2>{escape(heading)}</h2><p>{escape(paragraph)}</p></section>'
+            f'<section class="chapter-section"><h2>{escape(heading)}</h2>{p_html}</section>'
         )
         if v_idx < len(visuals):
             body_blocks.append(visuals[v_idx])
@@ -669,7 +673,7 @@ def build_chapter(i):
 <section class="context-band" aria-label="Contexto institucional y programático">
 <div class="context-cell plan"><span class="eyebrow">Plan Venezuela Renace</span><p>{escape(cap["programa"])}</p><span class="context-ref">{escape(cap["referencia"])}</span></div>
 <div class="context-cell presidencia"><span class="eyebrow">Orientación presidencial</span><p>{escape(cap["orientacion"])}</p><span class="context-ref">{escape(cap["referencia_orientacion"])}</span></div>
-<div class="context-cell academia"><span class="eyebrow">Lectura académica · ENAHP–IUT</span><p>Este capítulo distingue las declaraciones del superintendente, el marco del Plan y las implicaciones analíticas para el funcionario fiscal, sin asumir vigencia normativa no acreditada.</p><span class="context-ref">Corte documental: 06/12/2026</span></div>
+<div class="context-cell academia"><span class="eyebrow">Lectura académica · ENAHP–IUT</span><p>{escape(cap.get("lectura_academica", ""))}</p><span class="context-ref">Corte documental: 06/12/2026</span></div>
 </section>
 
 {"".join(body_blocks)}

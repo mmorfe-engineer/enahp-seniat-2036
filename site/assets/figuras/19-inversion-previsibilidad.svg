@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="395" viewBox="0 0 860 395" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="412" viewBox="0 0 860 412" role="img" aria-labelledby="t d">
 <title id="t">Previsibilidad tributaria, clima de inversión y horizonte Venezuela Renace</title>
 <desc id="d">Mapa conceptual que conecta el marco de Venezuela Renace con cuatro pilares de previsibilidad administrativa para la inversión.</desc>
 <defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
-<rect width="860" height="395" fill="#FFFFFF"/>
+<rect width="860" height="412" fill="#FFFFFF"/>
 <rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
 <text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">CLIMA DE INVERSIÓN · CONDICIONES INSTITUCIONALES OBSERVABLES</text>
 <line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
@@ -10,44 +10,44 @@
 <rect x="44" y="72" width="148" height="21" rx="2" fill="#27336B"/><text x="118.0" y="86.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#FFFFFF" text-anchor="middle">HORIZONTE 2026–2036</text>
 <text x="204" y="88" font-family="'Source Serif 4', Georgia, serif" font-size="19" font-weight="600" fill="#27336B">Plan Venezuela Renace · Estabilización y recuperación</text>
 <text x="44" y="112" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" fill="#17243A">Marco macroeconómico invocado en el mensaje final al inversionista (24:35; párrs. 78–81, tablas 27 y 30).</text>
-<line x1="122.5" y1="124" x2="122.5" y2="152" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<rect x="28" y="156" width="189" height="106" fill="#F9F8F4" stroke="#C6CCD4"/>
-<rect x="28" y="156" width="189" height="4" fill="#27336B"/>
-<text x="40" y="182.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Reglas tributarias</text>
-<text x="40" y="199.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">claras</text>
-<text x="40" y="220.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">Normas estables y</text>
-<text x="40" y="235.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">publicadas sin</text>
-<text x="40" y="251.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">incertidumbre</text>
-<text x="40" y="266.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">interpretativa.</text>
-<line x1="122.5" y1="262" x2="122.5" y2="288" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<line x1="327.5" y1="124" x2="327.5" y2="152" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<rect x="233" y="156" width="189" height="106" fill="#F9F8F4" stroke="#C6CCD4"/>
-<rect x="233" y="156" width="189" height="4" fill="#167883"/>
-<text x="245" y="182.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Simplicidad de</text>
-<text x="245" y="199.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">cumplimiento</text>
-<text x="245" y="220.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">Trámites digitales,</text>
-<text x="245" y="235.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">menos barreras y costos</text>
-<text x="245" y="251.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">previsibles.</text>
-<line x1="327.5" y1="262" x2="327.5" y2="288" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<line x1="532.5" y1="124" x2="532.5" y2="152" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<rect x="438" y="156" width="189" height="106" fill="#F9F8F4" stroke="#C6CCD4"/>
-<rect x="438" y="156" width="189" height="4" fill="#27336B"/>
-<text x="450" y="182.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Criterio uniforme</text>
-<text x="450" y="220.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">Respuestas consistentes</text>
-<text x="450" y="235.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">entre oficinas y</text>
-<text x="450" y="251.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">funcionarios.</text>
-<line x1="532.5" y1="262" x2="532.5" y2="288" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<line x1="737.5" y1="124" x2="737.5" y2="152" stroke="#B72038" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<rect x="643" y="156" width="189" height="106" fill="#F9F8F4" stroke="#C6CCD4"/>
-<rect x="643" y="156" width="189" height="4" fill="#B72038"/>
-<text x="655" y="182.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Aclaración fundada</text>
-<text x="655" y="220.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">Resolución oportuna y</text>
-<text x="655" y="235.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">documentada de</text>
-<text x="655" y="251.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#465369" text-anchor="start">discrepancias.</text>
-<line x1="737.5" y1="262" x2="737.5" y2="288" stroke="#B72038" stroke-width="1.6" marker-end="url(#arr-muted)"/>
-<rect x="28" y="292" width="804" height="58" fill="#EAF5F6" stroke="#167883" stroke-width="1.4"/>
-<text x="44" y="316" font-family="'Source Serif 4', Georgia, serif" font-size="17.5" font-weight="600" fill="#167883">Decisión del inversionista local y extranjero (evaluación observable)</text>
-<text x="44" y="337" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" fill="#17243A">El mensaje de confianza abre expectativas, pero la inversión depende de seguridad jurídica, desempeño institucional y variables macroeconómicas.</text>
-<line x1="28" y1="359" x2="832" y2="359" stroke="#C6CCD4" stroke-width="1"/>
-<text x="28" y="377" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica ENAHP–IUT (23:59–24:35; Venezuela Renace párrs. 78–81) · No constituye garantía jurídica ni promesa de flujos.</text>
+<line x1="122.5" y1="124" x2="122.5" y2="150" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="28" y="154" width="189" height="122" fill="#F9F8F4" stroke="#C6CCD4"/>
+<rect x="28" y="154" width="189" height="4" fill="#27336B"/>
+<text x="40" y="179" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Reglas tributarias</text>
+<text x="40" y="196" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">claras</text>
+<text x="40" y="217.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">Normas estables y</text>
+<text x="40" y="232.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">publicadas sin</text>
+<text x="40" y="248.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">incertidumbre</text>
+<text x="40" y="263.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">interpretativa.</text>
+<line x1="122.5" y1="276" x2="122.5" y2="302" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<line x1="327.5" y1="124" x2="327.5" y2="150" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="233" y="154" width="189" height="122" fill="#F9F8F4" stroke="#C6CCD4"/>
+<rect x="233" y="154" width="189" height="4" fill="#167883"/>
+<text x="245" y="179" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Simplicidad de</text>
+<text x="245" y="196" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">cumplimiento</text>
+<text x="245" y="217.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">Trámites digitales,</text>
+<text x="245" y="232.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">menos barreras y costos</text>
+<text x="245" y="248.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">previsibles.</text>
+<line x1="327.5" y1="276" x2="327.5" y2="302" stroke="#167883" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<line x1="532.5" y1="124" x2="532.5" y2="150" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="438" y="154" width="189" height="122" fill="#F9F8F4" stroke="#C6CCD4"/>
+<rect x="438" y="154" width="189" height="4" fill="#27336B"/>
+<text x="450" y="179" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Criterio uniforme</text>
+<text x="450" y="217.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">Respuestas consistentes</text>
+<text x="450" y="232.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">entre oficinas y</text>
+<text x="450" y="248.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">funcionarios.</text>
+<line x1="532.5" y1="276" x2="532.5" y2="302" stroke="#27336B" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<line x1="737.5" y1="124" x2="737.5" y2="150" stroke="#B72038" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="643" y="154" width="189" height="122" fill="#F9F8F4" stroke="#C6CCD4"/>
+<rect x="643" y="154" width="189" height="4" fill="#B72038"/>
+<text x="655" y="179" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A" text-anchor="start">Aclaración fundada</text>
+<text x="655" y="217.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">Resolución oportuna y</text>
+<text x="655" y="232.5" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">documentada de</text>
+<text x="655" y="248.0" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.6" font-weight="400" fill="#465369" text-anchor="start">discrepancias.</text>
+<line x1="737.5" y1="276" x2="737.5" y2="302" stroke="#B72038" stroke-width="1.6" marker-end="url(#arr-muted)"/>
+<rect x="28" y="306" width="804" height="60" fill="#EAF5F6" stroke="#167883" stroke-width="1.4"/>
+<text x="44" y="330" font-family="'Source Serif 4', Georgia, serif" font-size="17.5" font-weight="600" fill="#167883">Decisión del inversionista local y extranjero (evaluación observable)</text>
+<text x="44" y="351" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" fill="#17243A">El mensaje de confianza abre expectativas, pero la inversión depende de seguridad jurídica, desempeño institucional y variables macroeconómicas.</text>
+<line x1="28" y1="376" x2="832" y2="376" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="394" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Interpretación académica ENAHP–IUT (23:59–24:35; Venezuela Renace párrs. 78–81) · No constituye garantía jurídica ni promesa de flujos.</text>
 </svg>

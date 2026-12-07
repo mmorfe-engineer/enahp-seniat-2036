@@ -20,7 +20,7 @@
 <line x1="266" y1="196" x2="294" y2="196" stroke="#27336B" stroke-width="2" marker-end="url(#arr-navy)"/>
 <rect x="298" y="62" width="280" height="270" fill="#EEF1F8" stroke="#27336B" stroke-width="1.5"/>
 <rect x="314" y="76" width="194" height="21" rx="2" fill="#27336B"/><text x="411.0" y="90.2" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#FFFFFF" text-anchor="middle">EN DISCUSIÓN · SIN ALÍCUOTAS</text>
-<text x="314" y="120" font-family="'Source Serif 4', Georgia, serif" font-size="18.5" font-weight="600" fill="#27336B">Tres instrumentos en revisión</text>
+<text x="314" y="120" font-family="'Source Serif 4', Georgia, serif" font-size="16.8" font-weight="600" fill="#27336B">Tres instrumentos en revisión</text>
 <rect x="314" y="136" width="248" height="52" fill="#FFFFFF" stroke="#C6CCD4"/>
 <text x="326" y="156" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#17243A">Código Orgánico Tributario</text>
 <text x="326" y="175" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.8" fill="#465369">Enfoque no punitivo y actualización UT (12:54)</text>

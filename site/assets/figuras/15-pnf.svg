@@ -1,49 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="365" viewBox="0 0 860 365" role="img" aria-labelledby="t d">
 <title id="t">Ruta propuesta de fortalecimiento del Programa Nacional de Formación</title>
 <desc id="d">Secuencia pedagógica en cuatro fases con retroalimentación continua para actualizar el PNF.</desc>
 <defs><marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#27336B"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#167883"/></marker><marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#B72038"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1.5L8.5 5L1 8.5Z" fill="#465369"/></marker></defs>
-<rect width="860" height="360" fill="#FFFFFF"/>
+<rect width="860" height="365" fill="#FFFFFF"/>
 <rect x="28" y="22" width="22" height="3.5" fill="#B72038"/>
 <text x="58" y="28" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#465369">RESPUESTA ACADÉMICA · HOJA DE RUTA DEL PNF</text>
 <line x1="28" y1="42" x2="832" y2="42" stroke="#17243A" stroke-width="1.5"/>
 <rect x="28" y="68" width="186" height="186" fill="#EEF1F8" stroke="#27336B" stroke-width="1.4"/>
 <rect x="28" y="68" width="186" height="28" fill="#27336B"/>
 <text x="121.0" y="86" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">FASE 01</text>
-<text x="42" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A">Revisión del perfil</text>
-<text x="42" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Contrastación del diseño</text>
-<text x="42" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">inicial de campo (PNF)</text>
-<text x="42" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">con la orientación de</text>
-<text x="42" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">asesoría y análisis digital.</text>
+<text x="42" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="15.5" font-weight="600" fill="#17243A">Revisión del perfil</text>
+<text x="42" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">Contrastación del diseño</text>
+<text x="42" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">inicial de campo (PNF)</text>
+<text x="42" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">con la orientación de</text>
+<text x="42" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">asesoría y análisis digital.</text>
 <line x1="216" y1="160" x2="231" y2="160" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
 <rect x="234" y="68" width="186" height="186" fill="#EAF5F6" stroke="#167883" stroke-width="1.4"/>
 <rect x="234" y="68" width="186" height="28" fill="#167883"/>
 <text x="327.0" y="86" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">FASE 02</text>
-<text x="248" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A">Casos integrados</text>
-<text x="248" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Expedientes didácticos</text>
-<text x="248" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">separados: conciliación</text>
-<text x="248" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">tributaria interna y</text>
-<text x="248" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">expediente aduanero.</text>
+<text x="248" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="15.5" font-weight="600" fill="#17243A">Análisis y datos</text>
+<text x="248" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">Profundización en</text>
+<text x="248" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">información tributaria,</text>
+<text x="248" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">flujos financieros e</text>
+<text x="248" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">interoperabilidad de datos.</text>
 <line x1="422" y1="160" x2="437" y2="160" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
 <rect x="440" y="68" width="186" height="186" fill="#FDF0F2" stroke="#B72038" stroke-width="1.4"/>
 <rect x="440" y="68" width="186" height="28" fill="#B72038"/>
 <text x="533.0" y="86" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">FASE 03</text>
-<text x="454" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A">Evaluación por evidencia</text>
-<text x="454" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Rúbricas sobre informe</text>
-<text x="454" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">de cruce, entrevista de</text>
-<text x="454" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">aclaración y orientación</text>
-<text x="454" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">escrita fundamentada.</text>
+<text x="454" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="15.5" font-weight="600" fill="#17243A">Criterio y asesoría</text>
+<text x="454" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">Fortalecimiento del</text>
+<text x="454" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">criterio jurídico, gestión</text>
+<text x="454" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">de discrepancias y</text>
+<text x="454" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">atención al contribuyente.</text>
 <line x1="628" y1="160" x2="643" y2="160" stroke="#17243A" stroke-width="1.8" marker-end="url(#arr-navy)"/>
 <rect x="646" y="68" width="186" height="186" fill="#F9F8F4" stroke="#17243A" stroke-width="1.4"/>
 <rect x="646" y="68" width="186" height="28" fill="#17243A"/>
 <text x="739.0" y="86" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">FASE 04</text>
-<text x="660" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="17" font-weight="600" fill="#17243A">Actualización continua</text>
-<text x="660" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">Retroalimentación del</text>
-<text x="660" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">currículo al aprobarse</text>
-<text x="660" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">reformas (COT/IVA/ISLR)</text>
-<text x="660" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#465369" text-anchor="start">y desplegarse portales.</text>
+<text x="660" y="122" font-family="'Source Serif 4', Georgia, serif" font-size="15.5" font-weight="600" fill="#17243A">Mejora continua</text>
+<text x="660" y="148" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">Adecuación progresiva</text>
+<text x="660" y="166" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">del PNF ante reformas</text>
+<text x="660" y="184" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">(COT, IVA, ISLR) y</text>
+<text x="660" y="202" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12.2" font-weight="400" fill="#465369" text-anchor="start">nuevas plataformas.</text>
 <path d="M740 254 V288 H121 V260" fill="none" stroke="#167883" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr-teal)"/>
 <rect x="260" y="274" width="340" height="26" fill="#FFFFFF" stroke="#167883"/>
 <text x="430" y="291" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#167883" text-anchor="middle">Ciclo continuo de mejora curricular (ENAHP–IUT)</text>
-<line x1="28" y1="324" x2="832" y2="324" stroke="#C6CCD4" stroke-width="1"/>
-<text x="28" y="342" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Recomendación académica de los autores (Dr. Félix Naranjo Flores y Martin Morfe .°.) · No constituye norma oficial del SENIAT.</text>
+<line x1="28" y1="329" x2="832" y2="329" stroke="#C6CCD4" stroke-width="1"/>
+<text x="28" y="347" font-family="'Source Sans 3', Inter, system-ui, sans-serif" font-size="11.5" fill="#465369">Recomendación académica de los autores (Dr. Félix Naranjo Flores y Martin Morfe .°.) · No constituye norma oficial del SENIAT.</text>
 </svg>

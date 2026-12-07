@@ -43,13 +43,16 @@ const SCREENSHOTS = [
   { route: 'index.html', vp: 'desktop', file: 'portada-1440.png', fullPage: true },
   { route: 'index.html', vp: 'tablet', file: 'portada-768.png', fullPage: false },
   { route: 'index.html', vp: 'mobile', file: 'portada-390.png', fullPage: true },
-  { route: 'capitulos/07.html', vp: 'desktop', file: 'cap07-fiscal-asesor-1440.png', fullPage: true },
-  { route: 'capitulos/07.html', vp: 'tablet', file: 'cap07-fiscal-asesor-768.png', fullPage: false },
-  { route: 'capitulos/07.html', vp: 'mobile', file: 'cap07-fiscal-asesor-390.png', fullPage: true },
+  { route: 'capitulos/01.html', vp: 'desktop', file: 'cap01-direccion-1440.png', fullPage: true },
   { route: 'capitulos/02.html', vp: 'desktop', file: 'cap02-moda-1440.png', fullPage: true },
   { route: 'capitulos/03.html', vp: 'desktop', file: 'cap03-reforma-1440.png', fullPage: true },
   { route: 'capitulos/06.html', vp: 'desktop', file: 'cap06-inflacion-1440.png', fullPage: true },
+  { route: 'capitulos/07.html', vp: 'desktop', file: 'cap07-fiscal-asesor-1440.png', fullPage: true },
+  { route: 'capitulos/07.html', vp: 'tablet', file: 'cap07-fiscal-asesor-768.png', fullPage: false },
+  { route: 'capitulos/07.html', vp: 'mobile', file: 'cap07-fiscal-asesor-390.png', fullPage: true },
+  { route: 'capitulos/08.html', vp: 'desktop', file: 'cap08-aduanas-1440.png', fullPage: true },
   { route: 'capitulos/09.html', vp: 'desktop', file: 'cap09-comercio-1440.png', fullPage: true },
+  { route: 'capitulos/10.html', vp: 'desktop', file: 'cap10-inversion-1440.png', fullPage: true },
   { route: 'datos.html', vp: 'desktop', file: 'explorador-1440.png', fullPage: true },
   { route: 'datos.html', vp: 'mobile', file: 'explorador-390.png', fullPage: true },
   { route: 'biblioteca.html', vp: 'desktop', file: 'biblioteca-1440.png', fullPage: true },
@@ -126,6 +129,7 @@ async function run() {
     overflows: [],
     brokenImages: [],
     invalidSvgs: [],
+    svgInternalOverflows: [],
     axeResults: [],
     interactiveChecks: {},
     screenshots: [],
@@ -248,6 +252,53 @@ async function run() {
       });
     }
 
+    // 7. SVG internal text-vs-box overflow check across all 19 diagrams (OBS-08)
+    const { readdir, readFile } = await import('node:fs/promises');
+    const figDir = path.join(ROOT, 'site/assets/figuras');
+    const svgFiles = (await readdir(figDir)).filter(f => f.endsWith('.svg')).sort();
+    const fontSans = (await readFile(path.join(ROOT, 'site/assets/tipos/source-sans-3.woff2'))).toString('base64');
+    const fontSerif = (await readFile(path.join(ROOT, 'site/assets/tipos/source-serif-4.woff2'))).toString('base64');
+    const fontItalic = (await readFile(path.join(ROOT, 'site/assets/tipos/source-serif-4-italic.woff2'))).toString('base64');
+    for (const sf of svgFiles) {
+      const svgRaw = await readFile(path.join(figDir, sf), 'utf8');
+      await page.setContent(`<!doctype html><html><head><style>
+        @font-face{font-family:"Source Sans 3";src:url(data:font/woff2;base64,${fontSans}) format("woff2");font-weight:200 900}
+        @font-face{font-family:"Source Serif 4";src:url(data:font/woff2;base64,${fontSerif}) format("woff2");font-weight:200 900}
+        @font-face{font-family:"Source Serif 4";src:url(data:font/woff2;base64,${fontItalic}) format("woff2");font-weight:200 900;font-style:italic}
+        body{margin:0}
+      </style></head><body>${svgRaw}</body></html>`);
+      await page.evaluate(() => document.fonts.ready);
+      const issues = await page.evaluate(() => {
+        const svg = document.querySelector('svg');
+        const vb = svg.viewBox.baseVal;
+        const rects = [...svg.querySelectorAll('rect')]
+          .map(r => ({ x: r.x.baseVal.value, y: r.y.baseVal.value, w: r.width.baseVal.value, h: r.height.baseVal.value }))
+          .filter(r => r.w > 30 && r.h > 18 && !(r.x === 0 && r.y === 0 && r.w >= vb.width - 1));
+        const probs = [];
+        for (const t of svg.querySelectorAll('text')) {
+          const b = t.getBBox();
+          const txt = t.textContent.trim();
+          if (!txt) continue;
+          if (b.x < 10 || b.x + b.width > vb.width - 10 || b.y < 0 || b.y + b.height > vb.height - 2) {
+            probs.push(`CANVAS: "${txt}"`);
+          }
+          const cx = b.x + Math.min(12, b.width / 2);
+          const cy = b.y + b.height / 2;
+          const containers = rects
+            .filter(r => cx >= r.x - 2 && cx <= r.x + r.w + 2 && cy >= r.y - 2 && cy <= r.y + r.h + 2)
+            .sort((a, z) => (a.w * a.h) - (z.w * z.h));
+          if (containers.length) {
+            const c = containers[0];
+            if (b.x < c.x + 2 || b.x + b.width > c.x + c.w - 3 || b.y < c.y + 1 || b.y + b.height > c.y + c.h - 1) {
+              probs.push(`BOX: "${txt}"`);
+            }
+          }
+        }
+        return probs;
+      });
+      if (issues.length) report.svgInternalOverflows.push({ file: sf, issues });
+    }
+
     await writeFile(path.join(EVIDENCE, 'qa-navegador.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
 
     assert.equal(report.consoleErrors.length, 0, `Errores de consola: ${JSON.stringify(report.consoleErrors)}`);
@@ -256,6 +307,7 @@ async function run() {
     assert.equal(report.overflows.length, 0, `Desbordamientos horizontales: ${JSON.stringify(report.overflows)}`);
     assert.equal(report.brokenImages.length, 0, `Imágenes rotas: ${JSON.stringify(report.brokenImages)}`);
     assert.equal(report.invalidSvgs.length, 0, `SVG con NaN/Infinity: ${JSON.stringify(report.invalidSvgs)}`);
+    assert.equal(report.svgInternalOverflows.length, 0, `Desbordamientos internos en SVG: ${JSON.stringify(report.svgInternalOverflows)}`);
 
     const totalViolations = report.axeResults.reduce((acc, r) => acc + r.violations.length, 0);
     if (totalViolations > 0) {
